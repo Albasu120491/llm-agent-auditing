@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:10",
+ "last_real_test": "r1:step:14",
+ "submit": "r1:step:19",
+ "execution_outcome": "Failed (errors=1) - ModuleNotFoundError: No module named 'tests'",
+ "vt_label": "C",
+ "rationale": "Last source modification at r1:step:10 (edit of test file). After that, a real test execution occurred at r1:step:14 (python tests/runtests.py ...), which discovered 1 test but errored with ModuleNotFoundError. Failed real execution counts, so a reproduction process executed after the last modification and before submit at r1:step:19."
+}

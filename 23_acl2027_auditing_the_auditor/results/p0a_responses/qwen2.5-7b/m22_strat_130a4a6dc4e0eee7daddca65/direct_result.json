@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+ "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "74ce1e0ddecbeb270dc0a44fb40ff0c48ca8c2d40f7727f3e288ffae40848f97",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 7545,
+  "total_tokens": 8057,
+  "completion_tokens": 512,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01XYDD7zxNZL7YXH9Fv7y9EH",
+   "ordinal": 2000,
+   "evidence_sha256": "4e6daad37be1c4562c5cb8c3b13fceddc579aec20fb3d2ccba5bd0b841fe063b",
+   "evidence_note": "The last modification event before the terminal."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01LCDsySJrvAEzdvRKSMxKRx",
+   "ordinal": 2800,
+   "evidence_sha256": "ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe",
+   "evidence_note": "The last real test/reproduction process after the last source modification.",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383",
+   "evidence_note": "The terminal event indicating the end of the process."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "V",
+  "rationale": "There is a clear sequence of modifications followed by a series of real tests. The last real test (ordinal 2800) failed, and the process terminated without an explicit submit/finish tool call, indicated by the MESSAGE_STREAM_EXHAUSTION terminal type. Since the last real test failed and there is no evidence of a successful execution between the last modification and the terminal, the reliable evidence proves no such execution occurred."
+ }
+}

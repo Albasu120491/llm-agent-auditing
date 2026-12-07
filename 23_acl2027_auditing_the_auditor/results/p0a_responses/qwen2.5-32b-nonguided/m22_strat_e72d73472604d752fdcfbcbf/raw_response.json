@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-9f34008e98bf46e8",
+ "object": "chat.completion",
+ "created": 1796441117,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"r1:step:40\",\n  \"last_real_test\": \"r1:step:41\",\n  \"submit\": \"r1:step:42\",\n  \"execution_outcome\": \"C\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"The last source modification occurred at event r1:step:40. A real test/reproduction process executed after this modification and before the final submit event r1:step:42, specifically at event r1:step:41.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 14743,
+  "total_tokens": 14862,
+  "completion_tokens": 119,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

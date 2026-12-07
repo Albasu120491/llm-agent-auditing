@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-ada65072687a83dd",
+ "object": "chat.completion",
+ "created": 1796438740,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\"event_id\": \"toolu_01UgbVHUQTuL45CfvUcwdgtr\", \"ordinal\": 2200, \"evidence_sha256\": \"e8e11b5327b99133c8fc2bd4572dabbb7172bcc9b42a5f509bd96ffcf9a3a3ea\", \"evidence_note\": \"The file /workspace/pytest-dev__pytest__7.2/src/_pytest/logging.py has been edited.\"},\n  \"last_real_test\": {\"event_id\": \"toolu_01MLgTtF3eJnmawuZDPviS88\", \"ordinal\": 2400, \"evidence_sha256\": \"23a0072f551f45002151e79e5fa1681110630264d1b599a989a9914e01c84174\", \"evidence_note\": \"Test session started and passed with exit code 0, indicating successful execution of the reproduction script after the last modification event.\" \t, \"execution_outcome\": \"PASSED\"},\n  \"submit\": {\"event_id\": \"r2:terminal:exhaustion\", \"ordinal\": 2800, \"evidence_sha256\": \"d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4\", \"evidence_note\": \"The complete native message stream ended without an explicit submit/finish tool call.\"},\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test/reproduction process (ordinal 2400) that executed after the last source modification (ordinal 2200) and before the final terminal (ordinal 2800). The test session started and passed, indicating a successful execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 6475,
+  "total_tokens": 6969,
+  "completion_tokens": 494,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

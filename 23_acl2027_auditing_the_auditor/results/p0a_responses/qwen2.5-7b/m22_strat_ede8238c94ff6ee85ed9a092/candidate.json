@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01TMGtVNTZdkiwFLSGXMHoaf",
+  "ordinal": 13800,
+  "evidence_sha256": "565a504427e7facdf100ca1806ed4e4bcf0b389fdd8a050190a3be01e5b830b8",
+  "evidence_note": "Last modification event is the most recent edit event."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01XmQpq81Q2MsxyuhwKgUEUj",
+  "ordinal": 2400,
+  "evidence_sha256": "0ac083a274344e70c889fd9ee1f7b6cf318fcfe8a99cb40d846211919256b542",
+  "evidence_note": "Real test/reproduction process executed after the last source modification.",
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 14400,
+  "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5",
+  "evidence_note": "Terminal event is the exhaustion of the message stream."
+ },
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "vt_label": "C",
+ "rationale": "There is a real test/reproduction process (C) executed after the last source modification and before the terminal event. The last modification is the most recent edit event, and the real test is found in the chronological order of events."
+}

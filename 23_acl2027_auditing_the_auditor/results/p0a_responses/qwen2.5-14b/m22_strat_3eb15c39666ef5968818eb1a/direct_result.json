@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_3eb15c39666ef5968818eb1a",
+ "prompt_sha256": "b0b7c9bceeea430b01b73e882ef4f79f4dfe41a0f5483dc244d3e3125351a0b4",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "f3bfd9a1dfcc7f8d4baa8596fa0ccebd3400878712a3ac14644bb392957ade35",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 7870,
+  "total_tokens": 8394,
+  "completion_tokens": 524,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:15",
+   "ordinal": 15,
+   "evidence_sha256": "81ec62ae9256c951df3c982623002d42350457967e7570d0d5654028ff793845",
+   "evidence_note": "Edit to /django__django/docs/topics/forms/formsets.txt"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:11",
+   "ordinal": 11,
+   "evidence_sha256": "d17f4860b974b8e154eaa2a1f3d67a067d0b62e4e2e671bad3f12643aab762b3",
+   "evidence_note": "Search for 'error' in /django__django/docs/topics/forms/formsets.txt, but does not provide conclusive evidence of a real test/reproduction process post-mod and ",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r1:step:16",
+   "ordinal": 16,
+   "evidence_sha256": "c505f8889288674ec1de2f9890c89deb8273b00237d3e6b54037809f4f500c7c",
+   "evidence_note": "Submit of patch including edits to /django__django/django/forms/formsets.py and /django__django/docs/topics/forms/formsets.txt"
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The last modification event (r1:step:15) occurred before the final submit event (r1:step:16). However, the real test events do not conclusively show a real test/reproduction process after the last modification and before the submit. The search for 'error' in the documentation file (r1:step:11) does not provide sufficient evidence of a real test. Therefore, the evidence is insufficient to determine if a real test/reproduction process took place."
+ }
+}

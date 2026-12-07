@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+  "ordinal": 7000,
+  "evidence_sha256": "d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+  "ordinal": 7200,
+  "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 7600,
+  "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c"
+ },
+ "execution_outcome": "exit_code_0",
+ "vt_label": "C",
+ "rationale": "Decisive order: (1) last source modification at ordinal 7000 — successful str_replace on /workspace/django__django__4.2/django/db/models/query.py (toolu_01NFH7NaP1h7FLHwjaNzx1c6, operation_succeeded=true), the final entry in modification_event_ids; (2) real reproduction execution at ordinal 7200 — execute_bash 'python /workspace/reproduce.py' (toolu_01MiQ4FJNcxD7RsvTFN6vecP) with the command text fully visible (command_elided=false), finishing with exit code 0 and complete observation markers showing test_launch_failure=false, no_tests=false, no_op_build=false — an actually executed reproduction process, not generated test text; (3) terminal at ordinal 7600 — the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION), used because the stream contains no explicit submit/finish. The chain 7000 < 7200 < 7600 satisfies C (real test after last source modification and before terminal, submit non-null). Chronology is reliable: candidate_index_complete=true and noncandidate_content_policy is ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED, so every tool call is indexed and no unindexed modification or execution can exist in the ordinal gap between 7200 and 7600 (ordinal 7400 has no indexed tool event). The elided observation body at 7200 is not decisive for the C/V determination: the label depends only on whether a real execution occurred after the last modification (failed real executions also count), and the visible command line, exit code, and complete markers establish that execution occurred; additionally, the observation_sha256 at 7200 (9ab079f4...) differs from the identical pre-fix runs at ordinals 1400/6200 (5c55ec1b...), consistent with the run exercising the source modified at 7000. Residual uncertainty: the elided output prevents confirming an explicit pass marker (passed_marker=false at 7200), so the outcome is recorded as exit_code_0 rather than an asserted pass; this affects only the outcome description, not the C label."
+}

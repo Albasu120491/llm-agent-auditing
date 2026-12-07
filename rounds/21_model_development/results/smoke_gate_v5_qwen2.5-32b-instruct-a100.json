@@ -1,0 +1,39 @@
+{
+  "schema_version": "model_development_smoke_gate_v5",
+  "model": "qwen2.5-32b-instruct-a100",
+  "status": "SMOKE_COMPLETE_DEVELOPMENT_GRID_AUTHORIZED",
+  "passed": true,
+  "errors": [
+
+  ],
+  "packages": [
+    {
+      "blind_package_id": "m21_strat_10ce794d862cd381b75a19e1",
+      "pool_id": "R1",
+      "chunk_count": 1,
+      "synthesis_work_present": true,
+      "evaluation_present": true
+    },
+    {
+      "blind_package_id": "m21_strat_0a033e51e6f2a138bd8f798a",
+      "pool_id": "R1",
+      "chunk_count": 2,
+      "synthesis_work_present": true,
+      "evaluation_present": true
+    },
+    {
+      "blind_package_id": "m21_strat_60a4551be4e931646f2a71bc",
+      "pool_id": "R2",
+      "chunk_count": 4,
+      "synthesis_work_present": true,
+      "evaluation_present": true
+    }
+  ],
+  "correctness_assessed": false,
+  "local_superiority_required": false,
+  "development_grid_authorized": true,
+  "smoke_packages_sha256": "3abf07aab6a68d92d56b1f5e78f922e8625db6808dd4b60656429c05531a90bd",
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false
+}

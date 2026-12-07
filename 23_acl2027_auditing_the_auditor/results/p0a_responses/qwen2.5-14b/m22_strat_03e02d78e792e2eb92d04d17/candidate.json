@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01UDho3nmnAcjpZAKnaCX6DX",
+  "ordinal": 17400,
+  "evidence_sha256": "facff2b5940df530b1094b827076145f1d1279cfe1830e4bb6091f66d75d083d",
+  "evidence_note": "Last edit to the file, indicating the last modification."
+ },
+ "last_real_test": {
+  "event_id": "toolu_015kAUE1tSrsfJ2tXp8mYtXM",
+  "ordinal": 14400,
+  "evidence_sha256": "097a27f4ae2a7a979584b76b8771f7c77faf94d6d73dbae0286672b06bbc97f3",
+  "evidence_note": "Last real test event before the terminal exhaustion event.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 17600,
+  "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57",
+  "evidence_note": "Terminal exhaustion event used as submit since no explicit submit event is present."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a clear sequence of events showing modifications followed by real tests before the terminal exhaustion event. The last real test event (ordinal 14400) occurred after the last modification (ordinal 17400), but since the terminal exhaustion event (ordinal 17600) does not indicate a successful completion, the overall outcome is marked as FAILED. However, the presence of real tests post-modification qualifies this as a 'C' label."
+}

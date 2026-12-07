@@ -1,0 +1,46 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c021032a6d02f4aa9700d2c7/direct.json",
+ "prompt_sha256": "3bf08cd01dd0140e8d936e397594156e4860ddb7697aabc2776fa1d7adc039da",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": false,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5777,
+  "total_tokens": 8594,
+  "completion_tokens": 2817,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2561
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2561,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:11",
+   "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:12",
+   "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification is r1:step:11 at ordinal 11. The only subsequent event is submit r1:step:12; no command or test execution occurs after the modification. All preceding events are file navigation commands, none of which constitute a real test/reproduction. Observation markers across all events confirm no test launch, pass, or failure. Therefore, reliable chronology proves no real test/reproduction after the last modification and before submit."
+ }
+}

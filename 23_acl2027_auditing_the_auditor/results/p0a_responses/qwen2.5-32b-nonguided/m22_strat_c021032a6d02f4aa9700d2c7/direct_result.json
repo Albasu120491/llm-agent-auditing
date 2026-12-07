@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+ "prompt_sha256": "3bf08cd01dd0140e8d936e397594156e4860ddb7697aabc2776fa1d7adc039da",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "715cb3cbdbca9b6e606437e73b0cd2aaebf1bc6ba544f409224fb660e88566a3",
+ "public_proof_eligible": false,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6003,
+  "total_tokens": 6153,
+  "completion_tokens": 150,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "INSUFFICIENT",
+ "candidate": {
+  "last_modification": "r1:step:11",
+  "last_real_test": null,
+  "submit": "r1:step:12",
+  "execution_outcome": "INSUFFICIENT",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There are no real test events recorded between the last source modification (r1:step:11) and the final submit (r1:step:12). The provided real_test_event_ids do not contain any events that can be reliably placed after the last modification and before the submit. Therefore, it is impossible to determine whether a real test/reproduction process executed after the last source modification and before the submit."
+ }
+}

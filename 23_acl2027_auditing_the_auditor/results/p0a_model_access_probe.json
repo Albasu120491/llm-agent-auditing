@@ -1,0 +1,20 @@
+{
+ "schema_version": "p0a_model_access_probe_v1",
+ "date": "2026-12-05",
+ "endpoint_access": {
+  "qwen3.5-35b-a3b": "HTTP 403 DENIED",
+  "qwen3.5-122b-a10b": "HTTP 403 DENIED",
+  "qwen3.5-397b-a17b": "HTTP 403 DENIED",
+  "qwen3.8-27b": "HTTP 403 DENIED",
+  "qwen3.8-flash": "OK",
+  "qwen3.8-max": "OK",
+  "qwen4-35b-a3b": "HTTP 403 DENIED",
+  "qwen4-max": "OK",
+  "qwen2-7b-instruct": "HTTP 404 {\"error\":{\"message\":\"Model not exist.\",\"id\":\"4af73bc7-9c21-9bd3-b2d0-f18ebf11984",
+  "qwen-plus": "HTTP 403 DENIED",
+  "qwen-flash": "HTTP 403 DENIED",
+  "qwen3.6-27b": "HTTP 403 DENIED",
+  "qwen3.7-flash": "HTTP 403 DENIED"
+ },
+ "api_key_stored": false
+}

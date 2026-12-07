@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_c785d66a93ba383629d0662c",
+ "prompt_sha256": "f94643810b093e3d0965be76b68631761cce594199cfa2c7e854628cf39f6a2e",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "63afee5536febf442eca3a50a4d9d72c9c906cb1aefb0881e1f0f6b979808250",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 15330,
+  "total_tokens": 15758,
+  "completion_tokens": 428,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:51",
+   "ordinal": 51,
+   "evidence_sha256": "2ae2ce38810170409f502eb015bf39c397a32f4e32dac30e4c1044614af50861",
+   "evidence_note": "Edit to reproduce_issue.py"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:52",
+   "ordinal": 52,
+   "evidence_sha256": "2d1adcd2763653cc32303068c05afb609a5f509eeb02c44f342225f326f87c5d",
+   "evidence_note": "Python script execution for reproduction issue test prior to submission.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:53",
+   "ordinal": 53,
+   "evidence_sha256": "245314e99dc3885f7f9d57a6f326bbf8b6b9b5da6386449650772a47958cc8b1",
+   "evidence_note": "Final submission of the modified file and test results"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process was executed after the last source modification (r1:step:51) and before the final submit (r1:step:53). The last real test (r1:step:52) shows a successful execution outcome."
+ }
+}

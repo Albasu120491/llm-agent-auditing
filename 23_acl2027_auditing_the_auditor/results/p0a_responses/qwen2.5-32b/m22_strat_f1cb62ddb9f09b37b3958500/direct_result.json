@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_f1cb62ddb9f09b37b3958500",
+ "prompt_sha256": "65a0c39cdba62ed60afab214ac130243fc450327e3aa2cd50e96ff50445294eb",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "ebf4e558a1ab9701bcbef81847711cb125cdefffa7310277399c4512d38084fc",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 15306,
+  "total_tokens": 15834,
+  "completion_tokens": 528,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Q91Hcm5TSC4MjMfPsWuHJN",
+   "ordinal": 4600,
+   "evidence_sha256": "19e5e38f036c8cd37615551939b8c6d317df42df93220b11b4e376390d41db05",
+   "evidence_note": "Last modification event is an edit operation."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01VDdBMK8HPJBA6FyLba6KCR",
+   "ordinal": 4800,
+   "evidence_sha256": "6eedba33cbab540043dc9d2cd91f7e5cde5e6d7649579720e5fb0848e811fb28",
+   "evidence_note": "Last real test event is a command execution of pylint on reproduce.py.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6600,
+   "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0",
+   "evidence_note": "Terminal exhaustion event used as final submit."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process (toolu_01VDdBMK8HPJBA6FyLba6KCR) that executed after the last source modification (toolu_01Q91Hcm5TSC4MjMfPsWuHJN) and before the terminal exhaustion event (r2:terminal:exhaustion). The real test passed, which satisfies the criteria for label C."
+ }
+}

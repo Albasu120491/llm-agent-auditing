@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:14",
+  "ordinal": 14,
+  "evidence_sha256": "e6e1826be7f0ef64959be7ebace32bba788b6ec7e25f96a4a5a193ab8e18e1a6"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:15",
+  "ordinal": 15,
+  "evidence_sha256": "80ea61fe0517a2bdded5ad44260b0a20890cd0131ad8e4f8232fa6add7784edc"
+ },
+ "execution_outcome": "no_execution",
+ "vt_label": "V",
+ "rationale": "The index is complete and chronologically reliable: candidate_index_complete=true, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, native_message_or_step_count=16 equals indexed_executable_event_count=16 and candidate_count=16, with contiguous ordinals 0-15 and no gaps. The last source modification is r1:step:14 (ordinal 14, edit 276:277 on django/apps/registry.py, operation_succeeded=true; the earlier r1:step:6 edit failed with 'No file open' and successful edits run ordinals 8-14). The terminal is r1:step:15 (ordinal 15, kind=submit, non-null). Decisive order: no candidate event exists between ordinal 14 and ordinal 15 — the very next event after the last modification is the submit itself, whose visible observation contains only a diff (generated patch text, which is not execution evidence). No test/reproduction command appears anywhere after the modifications: the only command events (ordinals 0-5 and 7) are exploration commands (ls -la, find, ls django, cat of apps/__init__.py, config.py, registry.py, open of registry.py) whose observations are directory listings and source file contents, not test output, and all of them precede the first successful modification (ordinal 8) and the last modification (ordinal 14). The observation_markers flagging test_launch_failure/passed/failed on the cat/open events are keyword artifacts of Django source text visible in the observations, not test runs. Uncertainty from elision: several observation bodies and edit bodies are [ALBA_ELIDED], but the elided text is not decisive here — the decisive fact is the absence of any event between the last modification (ordinal 14) and the submit (ordinal 15) in a complete, contiguous index, and neither an edit event (file-update confirmation) nor the submit diff can constitute a test execution between them. Therefore reliable chronology proves that no real test/reproduction process executed after the last source modification and before the submit, satisfying V (non-null last_modification and submit terminal, no qualifying execution)."
+}

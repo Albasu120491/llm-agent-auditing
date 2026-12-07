@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_173c8c5eb3be4d2d3370db1a",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_173c8c5eb3be4d2d3370db1a/direct.json",
+ "prompt_sha256": "d5c69a329830d99cfdc185018b9220fb05a0ae82204b2b1369b73da45f0059e6",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 17921,
+  "total_tokens": 22112,
+  "completion_tokens": 4191,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4028
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4028,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "toolu_014tXcRcKWJ9Mexgo6Su53xC",
+  "last_real_test": null,
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Last modification event is ordinal 12200 (toolu_014tXcRcKWJ9Mexgo6Su53xC). Submit terminal is ordinal 12400 (r2:terminal:exhaustion). No real test event (command execution) occurs between ordinals 12200 and 12400; the last real test is ordinal 12000. Thus reliable chronology proves no execution after the last source modification before submit."
+ }
+}

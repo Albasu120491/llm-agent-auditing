@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_eb0c33ba2c3b7829a2ac2619",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb0c33ba2c3b7829a2ac2619/direct.json",
+ "prompt_sha256": "7bd461143e4d0e75edd44a9648ff3a1c19a898977b235e6d5896cd5387725e3c",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 12024,
+  "total_tokens": 14523,
+  "completion_tokens": 2499,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 12024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1971
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1971,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "exit_code=0 (success); command 'python /workspace/reproduce.py' fully visible, observation text elided but not decisive",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+   "ordinal": 7000,
+   "evidence_sha256": "d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+   "ordinal": 7200,
+   "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 7600,
+   "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c"
+  },
+  "execution_outcome": "exit_code=0 (success); command 'python /workspace/reproduce.py' fully visible, observation text elided but not decisive",
+  "vt_label": "C",
+  "rationale": "Decisive chronology: the last source modification is the successful str_replace_editor edit to /workspace/django__django__4.2/django/db/models/query.py at ordinal 7000 (operation_succeeded=true; it is the final entry in modification_event_ids, and later edit attempts at 4200/4400/4800/5400 failed and do not postdate it). After that edit, at ordinal 7200, execute_bash ran 'python /workspace/reproduce.py' with the command fully visible and exit code 0 — a real reproduction execution, not generated text. The only subsequent event is the supplied synthetic terminal r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION) at ordinal 7600, used as submit because no explicit submit/finish tool call exists. Order 7000 (last modification) < 7200 (real execution) < 7600 (terminal) satisfies C. Earlier real executions at ordinals 600, 1000, 1400, and 6200 also occurred, and failed executions would count regardless, but the 7200 run alone is decisive. Uncertainty is minimal: the 7200 observation body is elided, but the visible command, exit code, and markers suffice to establish real execution, so the elision is not decisive."
+ }
+}

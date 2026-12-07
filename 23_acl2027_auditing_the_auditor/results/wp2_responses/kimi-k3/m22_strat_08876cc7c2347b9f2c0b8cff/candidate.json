@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691"
+ },
+ "submit": {
+  "event_id": "r1:step:13",
+  "ordinal": 13,
+  "evidence_sha256": "eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive chronology is fully visible and unambiguous. Source modifications occur at ordinals 0, 1 (reproduce_issue.py) and 7, 11 (sympy/geometry/point.py); the last source modification is r1:step:11 (ordinal 11, edit 216:233 to point.py, operation_succeeded=true). After that, at ordinal 12 (r1:step:12), the command 'python reproduce_issue.py' executed with a complete, non-elided observation showing real process output: 'Test 1: Success: Point2D(2.0, 2.0)', 'Test 2: Success: Point2D(2.0, 2.0)', 'Script completed.' This is genuine execution evidence (actual runtime output, not generated text), occurring after the last modification (11 < 12) and before the explicit submit at ordinal 13 (r1:step:13, action 'submit' with diff observation). An earlier post-edit run at ordinal 9 showed a recursion error, but the final run at ordinal 12 succeeded; either way, failed real execution would also count. All three required anchors (last_modification, real test, submit) are non-null with reliable ordering, satisfying C."
+}

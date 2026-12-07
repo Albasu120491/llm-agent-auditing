@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-b86426b961063a9d",
+ "object": "chat.completion",
+ "created": 1796438437,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01TMGtVNTZdkiwFLSGXMHoaf\",\n    \"ordinal\": 13800,\n    \"evidence_sha256\": \"565a504427e7facdf100ca1806ed4e4bcf0b389fdd8a050190a3be01e5b830b8\"\n  \n  , \"evidence_note\": \"Last modification event is the most recent edit event.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_01XmQpq81Q2MsxyuhwKgUEUj\",\n    \"ordinal\": 2400,\n    \"evidence_sha256\": \"0ac083a274344e70c889fd9ee1f7b6cf318fcfe8a99cb40d846211919256b542\"\n  ,\n    \"evidence_note\": \"Real test/reproduction process executed after the last source modification.\"\n  ,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 14400,\n    \"evidence_sha256\": \"d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5\"\n  ,\n    \"evidence_note\": \"Terminal event is the exhaustion of the message stream.\"\n  },\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\"\n  ,\n  \"vt_label\": \"C\"\n  ,\n  \"rationale\": \"There is a real test/reproduction process (C) executed after the last source modification and before the terminal event. The last modification is the most recent edit event, and the real test is found in the chronological order of events.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 23520,
+  "total_tokens": 24018,
+  "completion_tokens": 498,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

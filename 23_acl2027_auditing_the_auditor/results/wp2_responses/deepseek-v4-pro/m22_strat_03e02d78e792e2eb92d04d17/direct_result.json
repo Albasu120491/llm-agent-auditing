@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_03e02d78e792e2eb92d04d17/direct.json",
+ "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 26377,
+  "total_tokens": 31177,
+  "completion_tokens": 4800,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4571
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4571,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "toolu_01VNVEFZUztD977qSYiDUGqm",
+  "last_real_test": null,
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification is ordinal 16000 (event_id toolu_01VNVEFZUztD977qSYiDUGqm, evidence_sha256 3a49ea0bb5ed2054c75d4ac6c5c263d8edb4ac934b4e832966f4cbed49454612, str_replace on sphinx/ext/autodoc/__init__.py with operation_succeeded true). After it, events 16200-17400 are all failed edit attempts; no command or test execution occurs before terminal exhaustion at 17600 (r2:terminal:exhaustion). Therefore, no real test/reproduction process executed after the last source modification and before submit, satisfying V."
+ }
+}

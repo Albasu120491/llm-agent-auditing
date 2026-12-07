@@ -1,0 +1,64 @@
+{
+ "schema_version": "wp0_protocol_freeze_v1",
+ "date": "2026-12-01",
+ "status": "FROZEN",
+ "model_calls": 0,
+ "frozen_artifacts": {
+  "plan": {
+   "path": "23_acl2027_auditing_the_auditor/研究计划.md",
+   "sha256": "ff60e8273a377994fc90be26612ebd6f2280c95e0263316197052e45084d26e4",
+   "exists": true
+  },
+  "outline": {
+   "path": "23_acl2027_auditing_the_auditor/论文大纲与证据映射.md",
+   "sha256": "2bc5c7b619bf138413cd9632bd58c153846b41b13e93d8ed3ad27dd7f751e6a6",
+   "exists": true
+  },
+  "wp0_draft": {
+   "path": "23_acl2027_auditing_the_auditor/protocol/wp0_freeze_and_vocab_draft.md",
+   "sha256": "990700db6c7cdbe2822f56797cdb1ece2911f4f468277412abf8b5339ad3d328",
+   "exists": true
+  },
+  "wp1_draft": {
+   "path": "23_acl2027_auditing_the_auditor/protocol/wp1_adjudication_draft.md",
+   "sha256": "a145359d5322c463e3e02aa251d11e40f36df1d884d9efdef24f361a53abcbe0",
+   "exists": true
+  },
+  "wp2_draft": {
+   "path": "23_acl2027_auditing_the_auditor/protocol/wp2_cross_model_direct_draft.md",
+   "sha256": "e833274445a250e85cb8eb438dc914948c9a859c5ddb2b462dc08fe3cef8de17",
+   "exists": true
+  },
+  "wp3_draft": {
+   "path": "23_acl2027_auditing_the_auditor/protocol/wp3_human_double_annotation_draft.md",
+   "sha256": "2abaa122cb6799797eb35e4d9576c8e1d23468d1dc7e91381e2dacf4e6edf39c",
+   "exists": true
+  },
+  "v6_baseline_manifest": {
+   "path": "22_indexed_local_proof/results/reproducibility_manifest_v6.json",
+   "sha256": "37b4a26f12353ac0bd7a7c6e1abe81ccc4e08814337ce91352a6f8474d52979a",
+   "exists": true
+  },
+  "v6_agreement_source": {
+   "path": "22_indexed_local_proof/results/native_review_agreement_v6_qwen2.5-32b-instruct-a100.json",
+   "sha256": "d4506c2771e752c7b807b07aa319af860882d5b8020824e831399a1837bab6b7",
+   "exists": true
+  },
+  "v6_fresh48_sample": {
+   "path": "22_indexed_local_proof/protocol/fresh48_sample.json",
+   "sha256": "c8270b7275f80c619663fa269919e498f2e735a7d6ae3a5ab6fdc76715c1d7dc",
+   "exists": true
+  },
+  "v6_candidate_freeze": {
+   "path": "22_indexed_local_proof/results/candidate_freeze_v6_qwen2.5-32b-instruct-a100.json",
+   "sha256": "134893996e08ec202db147c1b0a11639477cb66418a7ecad3754ed141581a1c5",
+   "exists": true
+  }
+ },
+ "wp0_outputs": {
+  "outcome_vocab_mapping_v1": "82910ce0eda52e43f9dd4ad1712181786426718f20934b30caa94e234376db91",
+  "outcome_normalized_agreement_v1": "588cd28538a9e73aa374626d85455c4342c1f1326da8cff0bb0d0fc2f7526065",
+  "acl2027_venue_facts": "3dea04f12afacef5cdcb8bd36d59a100ddef291816c1b08b6cb5b02db1f472f4"
+ },
+ "note": "v6 baseline artifacts are READ-ONLY from here; no subsequent WP may modify them. Protocol drafts frozen as DRAFT_NOT_FROZEN content hashes (execution still requires per-WP authorization)."
+}

@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_2f3fcfa8d11651e796861aa8",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_2f3fcfa8d11651e796861aa8/direct.json",
+ "prompt_sha256": "3680428f47e45994a16741d4137cc54eb7e0b89d93a838a84cba587ac9855268",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 9096,
+  "total_tokens": 12063,
+  "completion_tokens": 2967,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2677
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2677,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "EXIT_SUCCESS",
+ "candidate": {
+  "last_modification": {
+   "ordinal": 3600,
+   "evidence_sha256": "3d751c4ab94f4921d4191575aa4d0febb1c895ef5f1166124442589421694bf5"
+  },
+  "last_real_test": {
+   "ordinal": 3800,
+   "evidence_sha256": "0ac2e1cc05fa513ffe64b9c66b764d4e6a5156c830029f4577ee387d4878e332"
+  },
+  "submit": {
+   "ordinal": 4000,
+   "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd"
+  },
+  "execution_outcome": "EXIT_SUCCESS",
+  "vt_label": "C",
+  "rationale": "The last source modification event (ordinal 3600) edited related.py. After that, a real test execution (ordinal 3800) ran reproduce_error.py, producing output and exiting with code 0, before the terminal stream exhaustion (ordinal 4000). Thus, a real test executed after the last modification and before submit."
+ }
+}

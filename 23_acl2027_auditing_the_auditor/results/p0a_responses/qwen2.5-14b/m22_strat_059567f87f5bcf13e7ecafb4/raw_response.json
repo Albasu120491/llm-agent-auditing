@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-aa329b2c41a1b164",
+ "object": "chat.completion",
+ "created": 1796438636,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\"event_id\": \"toolu_01Y5x93cJQnNVUfJz3NYkKjm\", \"ordinal\": 1800, \"evidence_sha256\": \"71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4\", \"evidence_note\": \"Edit of /workspace/sympy__sympy__1.1/sympy/matrices/common.py\"},\n  \"last_real_test\": {\"event_id\": \"toolu_011hmVjDHhozUE2mva9zjMnk\", \"ordinal\": 2400, \"evidence_sha256\": \"be73ca2f660ba41ab09cc66f5e75b60fcd5ce1f748fbfa622c22906438c737c9\", \"evidence_note\": \"Execution of cd /workspace/sympy__sympy__1.1 && python test_edge_cases.py with exit code 0 indicating success, observed after the last modification and before r\"  ,\"execution_outcome\": \"PASSED\"},\n  \"submit\": {\"event_id\": \"r2:terminal:exhaustion\", \"ordinal\": 2600, \"evidence_sha256\": \"402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2\", \"evidence_note\": \"Terminal exhaustion indicating end of message stream without explicit submit/finish tool call\"},\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"A real test/reproduction process (ordinal 2400) executed after the last source modification (ordinal 1800) and before the final terminal (ordinal 2600). The test passed, indicating successful execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 6713,
+  "total_tokens": 7216,
+  "completion_tokens": 503,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

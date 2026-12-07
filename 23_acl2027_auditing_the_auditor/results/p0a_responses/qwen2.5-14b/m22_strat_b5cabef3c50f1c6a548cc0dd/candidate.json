@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "b8ceec7b036407669466f0db0fa18b45c972b56a41774dee8289a13439a512a0",
+  "evidence_note": "Edit to docs/releases/3.1.txt"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:6",
+  "ordinal": 6,
+  "evidence_sha256": "4db8162bc78f8e77da3a94221d6cecaa201ba40d0026a11e141123ef102de2fe",
+  "evidence_note": "Successful execution of test_deepcopy.py confirming error message differences post-modification.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "23d78b07b2cd262040c15b41780bdb62f674b8eafaca091d9757d06fb421f43a",
+  "evidence_note": "Patch submission including modified files and test script."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "A real test/reproduction process was executed after the last source modification (docs/releases/3.1.txt) and before the final response (submission of patch). The test confirmed expected behavior changes post-modification."
+}

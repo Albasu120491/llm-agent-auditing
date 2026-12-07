@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-a96c65c5f977ad9d",
+ "object": "chat.completion",
+ "created": 1796439543,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01SThH2LrCJJA6eTt2jUaSnC\",\n    \"ordinal\": 5400,\n    \"evidence_sha256\": \"1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190\"\n  ,\n  \"evidence_note\": \"Last modification event is an edit to /workspace/django__django__3.0/django/contrib/admin/filters.py.\"\n},\n  \"last_real_test\": {\n    \"event_id\": \"toolu_01USt7KrCDokA7tZjvDHogyD\",\n    \"ordinal\": 5600,\n    \"evidence_sha256\": \"189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec\"\n  ,\n  \"evidence_note\": \"Last real test event is a successful command execution of 'cd /workspace && PYTHONPATH=/workspace python3 reproduce.py'.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n},\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 6000,\n    \"evidence_sha256\": \"6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c\"\n  ,\n  \"evidence_note\": \"Terminal exhaustion event marks the end of the session without an explicit submit/finish tool call.\"\n},\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test/reproduction process (toolu_01USt7KrCDokA7tZjvDHogyD) that executed after the last source modification (toolu_01SThH2LrCJJA6eTt2jUaSnC) and before the terminal exhaustion event (r2:terminal:exhaustion). The real test passed, indicating a successful reproduction process.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 12876,
+  "total_tokens": 13432,
+  "completion_tokens": 556,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

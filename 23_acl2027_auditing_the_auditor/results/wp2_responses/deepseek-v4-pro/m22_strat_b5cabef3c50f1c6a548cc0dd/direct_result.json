@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_b5cabef3c50f1c6a548cc0dd",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_b5cabef3c50f1c6a548cc0dd/direct.json",
+ "prompt_sha256": "92610052b527f92c074e78afe5ce19e04f99f3dc49f1fd98d62517f6adaf6109",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5462,
+  "total_tokens": 8721,
+  "completion_tokens": 3259,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3053
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 3053,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "r1:step:11",
+  "last_real_test": "r1:step:9",
+  "submit": "r1:step:12",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification event is r1:step:11 (edit to docs/releases/3.1.txt). The submit/final terminal is r1:step:12. No real test event exists with ordinal between 11 and 12. All candidate real test events (r1:step:0, r1:step:2, r1:step:4, r1:step:6, r1:step:7, r1:step:8, r1:step:9) have ordinals ≤9, which precede the last modification. Reliable chronology therefore proves that no real test/reproduction process executed after the last source modification and before submit."
+ }
+}

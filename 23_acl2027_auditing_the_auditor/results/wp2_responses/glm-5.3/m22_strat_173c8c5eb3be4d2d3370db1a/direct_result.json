@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_173c8c5eb3be4d2d3370db1a",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_173c8c5eb3be4d2d3370db1a/direct.json",
+ "prompt_sha256": "d5c69a329830d99cfdc185018b9220fb05a0ae82204b2b1369b73da45f0059e6",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 17326,
+  "total_tokens": 32006,
+  "completion_tokens": 14680,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14018
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 14018,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "unknown",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_014tXcRcKWJ9Mexgo6Su53xC",
+   "ordinal": 12200,
+   "evidence_sha256": "6664e16d802a3336b4886a3fec22c51476cdbd90e144e8e3e95b8d3e5f7fec9b"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01P52i5s93cYqBiGrpi7ASkZ",
+   "ordinal": 12000,
+   "evidence_sha256": "2ece47e0d024c7182ea7c6436bd043b6c6e1db560244d9bac09bbe4a070f75d3"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 12400,
+   "evidence_sha256": "b505c49a8ab04f502be98a5f6e5164fcca749ca1b65a96fe98a600e7889139b4"
+  },
+  "execution_outcome": "unknown",
+  "vt_label": "V",
+  "rationale": "Decisive order by native ordinal: last real test/reproduction toolu_01P52i5s93cYqBiGrpi7ASkZ (ordinal 12000, execute_bash 'cd /workspace/test_project && python reproduce.py', exit_code 0, no launch failure, not a no-tests run) precedes the last source modification toolu_014tXcRcKWJ9Mexgo6Su53xC (ordinal 12200, str_replace on /workspace/django__django__3.2/django/db/backends/sqlite3/operations.py, operation_succeeded=true), which is immediately followed by the supplied terminal r2:terminal:exhaustion (ordinal 12400, MESSAGE_STREAM_EXHAUSTION), used because no explicit submit/finish exists. The index is complete (candidate_index_complete=true, parse_status=OK, noncandidate policy ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED so every tool call is a candidate) and ordinals increase uniformly by 200 with no candidate event of any kind between 12200 and 12400; hence no real test/reproduction could have executed after the last modification and before the terminal, which reliably proves V. Elided observation text is not decisive for this ordering: event kind, command, path, and success status are visible, and the decisive window contains no command/test event whose hidden output could change the sequence. Residual uncertainty: the last test's pass/fail result is unverifiable because its observation is elided (markers show exit_code 0 with neither passed_marker nor failed_marker), so execution_outcome is recorded as unknown; this does not affect the label because that execution at 12000 predates the last modification at 12200."
+ }
+}

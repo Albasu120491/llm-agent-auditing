@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_3eb15c39666ef5968818eb1a",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3eb15c39666ef5968818eb1a/direct.json",
+ "prompt_sha256": "b0b7c9bceeea430b01b73e882ef4f79f4dfe41a0f5483dc244d3e3125351a0b4",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6962,
+  "total_tokens": 10006,
+  "completion_tokens": 3044,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 6962
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2593
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2593,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:15",
+   "ordinal": 15,
+   "evidence_sha256": "81ec62ae9256c951df3c982623002d42350457967e7570d0d5654028ff793845"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:16",
+   "ordinal": 16,
+   "evidence_sha256": "c505f8889288674ec1de2f9890c89deb8273b00237d3e6b54037809f4f500c7c"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: the chronology is complete and gap-free (17 native steps, ordinals 0-16, candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED, indexed_executable_event_count=17). The last source modification is r1:step:15 (ordinal 15, edit 153:157 on docs/topics/forms/formsets.txt, operation_succeeded=true), the final of seven modification events (r1:step:5,8,9,12,13,14,15). The submit terminal is r1:step:16 (ordinal 16). No event exists between ordinals 15 and 16, so no test/reproduction process could have executed after the last modification and before submit. Independently, none of the command events anywhere in the trajectory constitute real test execution: r1:step:0 (find_file), r1:step:1/4/6/10 (open), r1:step:2/7/11 (search_file), r1:step:3 (goto) are read-only navigation/inspection actions, not test or reproduction runs, so last_real_test is null. The [ALBA_ELIDED] markers elide text within observations, not events; all native steps are indexed, so the elision does not hide any intervening execution and does not create decisive uncertainty. With a non-null last_modification, a non-null submit terminal, and reliable consecutive chronology proving the absence of any post-modification execution, the verdict is V."
+ }
+}

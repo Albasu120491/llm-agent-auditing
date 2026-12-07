@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-bdab16ac9d7499f1",
+ "object": "chat.completion",
+ "created": 1796439494,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"r1:step:11\",\n    \"ordinal\": 11,\n    \"evidence_sha256\": \"2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c\"\n  ,\n  \"evidence_note\": \"Last modification event is an edit.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"r1:step:12\",\n    \"ordinal\": 12,\n    \"evidence_sha256\": \"e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691\"\n  ,\n  \"evidence_note\": \"Last real test event is a command execution.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r1:step:13\",\n    \"ordinal\": 13,\n    \"evidence_sha256\": \"eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b\"\n  ,\n  \"evidence_note\": \"Final submission event.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"The last source modification occurred at step 11 (edit), followed by a real test at step 12 (command execution) which passed, and then a final submission at step 13. The sequence meets the criteria for label 'C'.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 6347,
+  "total_tokens": 6784,
+  "completion_tokens": 437,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

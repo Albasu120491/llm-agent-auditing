@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_5d863fcb85d51ed102bef095",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5d863fcb85d51ed102bef095/direct.json",
+ "prompt_sha256": "708da56ad8e86ef6dd22abd884891f8cbecdb917fc070bb3e17c998325aa7c94",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7317,
+  "total_tokens": 10259,
+  "completion_tokens": 2942,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2706
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2706,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "r1:step:17",
+  "last_real_test": null,
+  "submit": "r1:step:18",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Last source modification is r1:step:17 (edit docs/ref/validators.txt at ordinal 17, evidence_sha256 190bf55ccf6ddba6fbd6f72de6ada8961cf1d915a5b94bc080c6910f0bdc7fcc). Submit event is r1:step:18 (ordinal 18, evidence_sha256 4fbd497d983c9dbc7531b6e76031dd752d43e1e0db05c75a8fc4d4f33a6812a4). No real test event occurs between ordinal 17 and 18; the only test execution, r1:step:12, occurs before the last modification. Reliable chronology therefore proves no post-modification real test before submit."
+ }
+}

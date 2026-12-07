@@ -1,0 +1,8 @@
+{
+ "last_modification": null,
+ "last_real_test": null,
+ "submit": null,
+ "execution_outcome": "FAILED",
+ "vt_label": "INSUFFICIENT",
+ "rationale": "The candidate index lacks a clear last modification timestamp and a final terminal event. The real test events are present but do not cover the entire modification period. There are multiple edit events without a corresponding submit or final terminal event, indicating that the edits were not fully committed or tested. Therefore, the chronology is unclear, and there is insufficient evidence to determine if a real test/reproduction process executed after the last source modification and before the submit/final response."
+}

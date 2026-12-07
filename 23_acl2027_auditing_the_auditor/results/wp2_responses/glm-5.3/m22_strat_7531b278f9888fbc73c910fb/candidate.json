@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_019JA7wDutfcwTx9k89FLHQN",
+  "ordinal": 6200,
+  "evidence_sha256": "f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+  "ordinal": 6400,
+  "evidence_sha256": "adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 6600,
+  "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive order by native ordinals: last modification at 6200 (successful str_replace of /workspace/reproduce.py, toolu_019JA7wDutfcwTx9k89FLHQN, operation_succeeded=true, observation confirms the file was edited) precedes a real test/reproduction at 6400 (toolu_01QkANXSwqZ6q8UnsurUBZVR, command 'PYTHONPATH=/workspace python /workspace/reproduce.py', exit code 0, genuine interpreter output showing generated CREATE TABLE/ALTER SQL from the Django schema editor; test_launch_failure=false, no_tests=false, no_op_build=false), which precedes the terminal at 6600. The terminal is the supplied r2:terminal:exhaustion candidate (MESSAGE_STREAM_EXHAUSTION), used per instruction because no explicit submit/finish exists, so submit is non-null. The 6400 event is observed real execution evidence (visible command arguments and actual output), not generated test text; its ALBA_ELIDED span covers only additional SQL output lines and is not decisive for whether execution occurred, since the command, exit code, and real output are visible. Robustness check: even under the stricter reading that the last source modification is the Django source edit at ordinal 5000 (django/db/backends/base/schema.py, toolu_01PbZNtLhTaDKWRWABLucAtH), real executions at ordinals 5200, 5600, 6000, and 6400 followed it, and earlier failed real executions (ordinals 600 and 3000) also count as real tests. Parse status is OK, the candidate index is complete, and chronology is unambiguous, so no INSUFFICIENT condition applies."
+}

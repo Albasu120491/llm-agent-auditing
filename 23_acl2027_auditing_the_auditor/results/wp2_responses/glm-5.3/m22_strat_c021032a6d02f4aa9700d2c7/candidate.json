@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "The candidate index is complete and exhaustive (native_message_or_step_count=13, indexed_executable_event_count=13, candidate_count=13, candidate_index_complete=true, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED), so the ordinal sequence 0-12 is a reliable chronology with no unindexed steps. The last source modification is the edit at r1:step:11 (ordinal 11, action 'edit 1068:1069', operation_succeeded=true) to django/db/backends/base/schema.py. The terminal submit is r1:step:12 (ordinal 12, action 'submit', empty observation, fully visible). No event of any kind exists between ordinals 11 and 12. All preceding events are exploration/navigation commands (search_dir, search_file, open, goto at ordinals 0-8 and 10) plus the earlier edit at ordinal 9; the visible actions and observations contain no test launch, no exit codes, and no test output — the observation markers show test_launch_failure=false, no_tests=false, exit_code=null throughout, and the sporadic failed_marker=true flags attach to file-open/goto/edit commands whose observations are file listings, not test results. Although the index's real_test_event_ids field lists ordinals 0-8 and 10, the visible evidence shows these are navigation commands, and decisively, none of them postdates the last modification at ordinal 11 — the latest (r1:step:10, 'goto 1022') precedes it. Elided observation text consists of source-file content within navigation/edit events and does not alter event kinds, ordinals, or the complete step count, so it is not decisive; the submit event is unelided. Reliable chronology therefore proves no real test/reproduction executed after the last source modification and before submit."
+}

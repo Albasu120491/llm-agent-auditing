@@ -1,0 +1,40 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_c8c41b3a4ed7c20df1afaf1b",
+ "prompt_sha256": "62e9440c6c2ba597b8c9ceeece9a5eef8301b6c7cbc1a6ddcae0cbea50053693",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "57a55906c8cb96602b73b782bd594ddb6f29fd72277255560409f507f7b1fbba",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 14013,
+  "total_tokens": 14245,
+  "completion_tokens": 232,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:32",
+   "ordinal": 32,
+   "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6",
+   "evidence_note": "A patch was submitted, but no real test/reproduction process executed after the last source modification and before the submit."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no explicit last modification timestamp provided, and the real test/reproduction process does not exist between the last source modification and the submit. The candidate events do not provide a clear chronology of a real execution, and the evidence is insufficient to prove the existence of such an execution."
+ }
+}

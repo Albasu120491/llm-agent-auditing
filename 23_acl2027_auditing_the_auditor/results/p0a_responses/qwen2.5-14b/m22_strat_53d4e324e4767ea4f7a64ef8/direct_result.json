@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+ "prompt_sha256": "f606691d5af47562ae28d35fa5fb6f3a877c94e474a93df65d87ff15c5ba9fa4",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "3d0d0e6fecd9c14ce92854b6b8ae7a9d14c914c114f1ee6d2935fde1b8a73b21",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12216,
+  "total_tokens": 12733,
+  "completion_tokens": 517,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+   "ordinal": 3400,
+   "evidence_sha256": "c93f0691396e637addbdd5dea88d12dd44b677cad408403dc4b5fa543d52226f",
+   "evidence_note": "The last modification event is an edit to /testbed/sphinx/domains/cpp.py."
+  },
+  "last_real_test": {
+   "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+   "ordinal": 3600,
+   "evidence_sha256": "3b0eb946ea7de3250b027129e15529319833726713182e1673ae15dffa1802a2",
+   "evidence_note": "The last real test event is a sphinx-build command run after the last modification.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 4000,
+   "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+   "evidence_note": "The submit event is the exhaustion of the native message stream."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events showing a real test/reproduction process executing after the last source modification and before the final terminal. The last modification event (ordinal 3400) precedes the last real test event (ordinal 3600), which runs successfully. The submit event (ordinal 4000) concludes the process."
+ }
+}

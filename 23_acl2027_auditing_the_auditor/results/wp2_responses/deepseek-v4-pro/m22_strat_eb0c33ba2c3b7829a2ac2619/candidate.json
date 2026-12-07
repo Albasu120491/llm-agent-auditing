@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+  "ordinal": 7000,
+  "evidence_sha256": "d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+  "ordinal": 7200,
+  "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 7600,
+  "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c"
+ },
+ "execution_outcome": "exit_code_0",
+ "vt_label": "C",
+ "rationale": "Last source modification event toolu_01NFH7NaP1h7FLHwjaNzx1c6 at ordinal 7000. Real test execution event toolu_01MiQ4FJNcxD7RsvTFN6vecP at ordinal 7200 runs /workspace/reproduce.py with exit code 0, after modification and before terminal submission r2:terminal:exhaustion at ordinal 7600. This constitutes a real execution after last modification, so C."
+}

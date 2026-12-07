@@ -1,0 +1,8 @@
+{
+ "last_modification": null,
+ "last_real_test": null,
+ "submit": null,
+ "execution_outcome": "FAILED",
+ "vt_label": "V",
+ "rationale": "The candidate index lacks a clear last modification event and a final terminal event. The real test events are present but do not cover the entire period from the last source modification to the submit event. There is no explicit submit or final terminal event, and the synthetic terminal is not provided. Therefore, it is impossible to determine if a real test/reproduction process executed after the last source modification and before the submit/final response. Given the lack of a clear submit event and the presence of failed real execution evidence, the outcome is considered insufficient for a definitive C or V classification. Hence, the VT label is V, indicating reliable evidence proves no such execution."
+}

@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+ "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "ec933c15c5262c6fcd76c13d49df916744d46f0999f18267345cfd1c7795a22e",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6475,
+  "total_tokens": 6650,
+  "completion_tokens": 175,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "C",
+ "candidate": {
+  "last_modification": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+  "last_real_test": "toolu_01MLgTtF3eJnmawuZDPviS88",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "C",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process (toolu_01MLgTtF3eJnmawuZDPviS88) that executed after the last source modification (toolu_01UgbVHUQTuL45CfvUcwdgtr) and before the terminal exhaustion (r2:terminal:exhaustion)."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-8d41bca2d3cd03bf",
+ "object": "chat.completion",
+ "created": 1796439433,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01UDho3nmnAcjpZAKnaCX6DX\",\n    \"ordinal\": 17400,\n    \"evidence_sha256\": \"facff2b5940df530b1094b827076145f1d1279cfe1830e4bb6091f66d75d083d\"\n  ,\n  \"evidence_note\": \"Last modification event.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_018B7Zyk83j8jgXudRm7LtUQ\",\n    \"ordinal\": 15600,\n    \"evidence_sha256\": \"1ca1e96bd9e665dfd20347b6fa4c2abee19f9daf0420cfc6f174ef7dc4087a8f\"\n  ,\n  \"evidence_note\": \"Last real test event.\"\n  ,\n  \"execution_outcome\": \"FAILED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 17600,\n    \"evidence_sha256\": \"d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57\"\n  ,\n  \"evidence_note\": \"Exhaustion terminal event.\"\n  },\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test event (toolu_018B7Zyk83j8jgXudRm7LtUQ) after the last source modification (toolu_01UDho3nmnAcjpZAKnaCX6DX) and before the exhaustion terminal (r2:terminal:exhaustion). The real test event has a failed marker, indicating a failed execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 28754,
+  "total_tokens": 29251,
+  "completion_tokens": 497,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

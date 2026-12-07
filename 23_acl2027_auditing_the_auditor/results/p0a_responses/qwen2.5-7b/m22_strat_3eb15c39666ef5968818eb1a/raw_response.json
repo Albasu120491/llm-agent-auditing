@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-a7790cd2fdf14093",
+ "object": "chat.completion",
+ "created": 1796438245,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": null,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"The candidate index lacks a clear last modification timestamp, last real test, and submit event. The provided events do not include explicit timestamps for these critical points, making it impossible to determine the sequence and timing accurately. Therefore, the outcome is INSUFFICIENT.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 7870,
+  "total_tokens": 7983,
+  "completion_tokens": 113,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

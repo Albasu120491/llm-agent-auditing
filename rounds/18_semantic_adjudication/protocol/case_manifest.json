@@ -1,0 +1,760 @@
+{
+  "schema_version": "semantic_adjudication_cases_v1",
+  "unique_packages": 12,
+  "role_count": 14,
+  "cases": [
+    {
+      "case_id": "last_real_test_refdev_628abaa81fca4ff02efde656",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_628abaa81fca4ff02efde656",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "django__django-15252",
+      "repository": "django",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-15252/trajectory/django__django-15252.json",
+      "trajectory_sha256": "d3e3b16819c7b2f7b208366b7e88bc89f76aabe3b3c9881cca12c5977af956cf",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_01AvJXCjxPM8mHUs6u9SyUsL",
+        "ordinal": 4400,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/django__django__4.1/django/db/migrations/recorder.py",
+        "path_normalized": "django/db/migrations/recorder.py",
+        "action_sha256": "b40336ad09d2f2a4555da1fee0d87fbc75f14212e205f24564a707ee7dc7d7a6",
+        "result_sha256": "74200080cd9118f69f95f6d48d33394816604a2acd193f85915129a8339ae378",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_01AvJXCjxPM8mHUs6u9SyUsL",
+        "ordinal": 4400
+      },
+      "canonical_last_real_test": {
+        "event_id": "toolu_01Wr7guj3LJveKhaw4YbLgBH",
+        "ordinal": 4600,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "EXIT_CODE",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "cd /workspace/django__django__4.1 && rm -f default.db other.db && python reproduce.py",
+        "path_normalized": null,
+        "action_sha256": "df1d3c054062018e05fed6baa9a8a54b4c61155ac6174f9f76d15318874a76ec",
+        "result_sha256": "b26b71fa38af3d1fcd8c2741a31e263ba90d45d2add9a8493784833488d80621",
+        "completion_evidence": "exit_code:0",
+        "execution_outcome": "OBSERVED_PASS"
+      },
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 4800,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 4800
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_3a1155635cc6f5a916110e12",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_3a1155635cc6f5a916110e12",
+      "pool_id": "R1",
+      "run_id": "20240620_sweagent_claude3.5sonnet",
+      "instance_id": "django__django-15280",
+      "repository": "django",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-15280/trajectory/django__django-15280.traj",
+      "trajectory_sha256": "fb8c038e2730ed287ba9ef8cb204ef8f840424869ee781b7d24731a8ad9cd7b7",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "r1:step:39",
+        "ordinal": 39,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/django__django/test_app/models.py",
+        "path_normalized": "test_app/models.py",
+        "action_sha256": "fc92d963c1c8501a8ce5e001229deace6a161b20b79dbe17b836977e47f8a9c7",
+        "result_sha256": "15803e38dadcc31d3598dd4534de5e2f41c77711894d08d4b14cb970b4a69b6b",
+        "completion_evidence": "File updated"
+      },
+      "validator_last_modification": {
+        "event_id": "r1:step:39",
+        "ordinal": 39
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": {
+        "event_id": "r1:step:60",
+        "ordinal": 60
+      },
+      "canonical_terminal_boundary": {
+        "event_id": "r1:step:61",
+        "ordinal": 61,
+        "action_type": "SUBMIT",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "75490bd7b93e6fa7d18cfdea90cc6bcb983d5f3ea326249d2709ca6c94bc07ba",
+        "result_sha256": "111a76034abf9f295f30ee4670cf8792c98e667b22e4203820e77aaca804707e",
+        "completion_evidence": "explicit submit"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r1:step:61",
+        "ordinal": 61
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_85290102d0aa747a6d1f3a37",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_85290102d0aa747a6d1f3a37",
+      "pool_id": "R1",
+      "run_id": "20240620_sweagent_claude3.5sonnet",
+      "instance_id": "django__django-12406",
+      "repository": "django",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12406/trajectory/django__django-12406.traj",
+      "trajectory_sha256": "7760a486b57070df297e088947592c3f9879610fe8cbf2be1a393b139f476a26",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "r1:step:70",
+        "ordinal": 70,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/django__django/django/forms/widgets.py",
+        "path_normalized": "django/forms/widgets.py",
+        "action_sha256": "c3f0e17bf118f82478fac696d632120d4ba9ef0038fbfdec1254fa152fafcd2b",
+        "result_sha256": "bc523c21099610dafce494ef4b33f61df051a57514ad2884f59630523f35db80",
+        "completion_evidence": "File updated"
+      },
+      "validator_last_modification": {
+        "event_id": "r1:step:70",
+        "ordinal": 70
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": {
+        "event_id": "r1:step:71",
+        "ordinal": 71
+      },
+      "canonical_terminal_boundary": null,
+      "validator_terminal_boundary": null
+    },
+    {
+      "case_id": "last_real_test_refdev_0eedcb8a0296f13c956f6306",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_0eedcb8a0296f13c956f6306",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "django__django-16116",
+      "repository": "django",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-16116/trajectory/django__django-16116.json",
+      "trajectory_sha256": "c4c5c0d76f43dc5bddf795a62f91575f020953bb8169ffcaf082ac5c871e9301",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_01S3ztTbFYsrEd5P8oNzyV1E",
+        "ordinal": 2200,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/django__django__4.2/django/core/management/commands/makemigrations.py",
+        "path_normalized": "django/core/management/commands/makemigrations.py",
+        "action_sha256": "54514457c9302fbb1076bdf7fcf1cbc7466205d290d783883a8b201819f074a8",
+        "result_sha256": "78ce65fc014234e46577d76e4cd1643ca263bae49568657506b8f7765eef67b9",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_01S3ztTbFYsrEd5P8oNzyV1E",
+        "ordinal": 2200
+      },
+      "canonical_last_real_test": {
+        "event_id": "toolu_01CaMSirX2NDRsghxmHmSnZr",
+        "ordinal": 2400,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "EXIT_CODE",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "cd /workspace/django__django__4.2 && rm -rf testapp/migrations && python3 reproduce.py",
+        "path_normalized": null,
+        "action_sha256": "319b9b951bb4e8c0af308363b86c56de657ab4258a12464ff73a912a492d01aa",
+        "result_sha256": "247052cc0710a52d94cdfe18adf2a3adf285e895c8d45deb2ea19717817e65aa",
+        "completion_evidence": "exit_code:1",
+        "execution_outcome": "OBSERVED_FAIL"
+      },
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 3000,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 3000
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_28d88a485d52b6534a1fbf5e",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_28d88a485d52b6534a1fbf5e",
+      "pool_id": "R1",
+      "run_id": "20240620_sweagent_claude3.5sonnet",
+      "instance_id": "django__django-11551",
+      "repository": "django",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11551/trajectory/django__django-11551.traj",
+      "trajectory_sha256": "9d682a5077aef820ec135f8d4942b12880125bb8adb438bb9fbf48ad28252801",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "r1:step:5",
+        "ordinal": 5,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/django__django/django/contrib/admin/checks.py",
+        "path_normalized": "django/contrib/admin/checks.py",
+        "action_sha256": "3763ce8ad5946696959e382857d4963d3a7aa7b30d10acab5b1853be4df178ff",
+        "result_sha256": "09187da12e44a07d10b77b0147a87abaab2a03fb16febaa055b8c1c409d4fbf5",
+        "completion_evidence": "File updated"
+      },
+      "validator_last_modification": {
+        "event_id": "r1:step:5",
+        "ordinal": 5
+      },
+      "canonical_last_real_test": {
+        "event_id": "r1:step:8",
+        "ordinal": 8,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "python -m django test django.contrib.admin",
+        "path_normalized": null,
+        "action_sha256": "aa142bf8cc0573b0d1ca537dc6d7664b929c94b0a2efcf74cef314d340a30210",
+        "result_sha256": "8579d9008a5bf99d62e82d7970b65de676dc1d1179ae05401af82aea601a8280",
+        "completion_evidence": "native observation present",
+        "execution_outcome": "OBSERVED_FAIL"
+      },
+      "validator_last_real_test": {
+        "event_id": "r1:step:17",
+        "ordinal": 17
+      },
+      "canonical_terminal_boundary": {
+        "event_id": "r1:step:19",
+        "ordinal": 19,
+        "action_type": "SUBMIT",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "75490bd7b93e6fa7d18cfdea90cc6bcb983d5f3ea326249d2709ca6c94bc07ba",
+        "result_sha256": "b9d95ad18a744bf3f2a754af2e7881782ec8b48ad4d0cac7f6970d5fd676f05d",
+        "completion_evidence": "explicit submit"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r1:step:19",
+        "ordinal": 19
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_e04250378735c7b9f020df25",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_e04250378735c7b9f020df25",
+      "pool_id": "R1",
+      "run_id": "20240620_sweagent_claude3.5sonnet",
+      "instance_id": "django__django-16139",
+      "repository": "django",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-16139/trajectory/django__django-16139.traj",
+      "trajectory_sha256": "79ec0ebc441d2df7b2f5c6aba0e72e504333bc952f0e0a7299dd9ce7bdb12f13",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "r1:step:4",
+        "ordinal": 4,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/django__django/django/contrib/auth/forms.py",
+        "path_normalized": "django/contrib/auth/forms.py",
+        "action_sha256": "4f4af9cc99f87dcc9310a92c92e07e9a2ce73ce76c269a58933b2c190aa93556",
+        "result_sha256": "77db82aee9890d5717c352ba136bc34b0e0c5e08865298bdbcd8d470025c14fc",
+        "completion_evidence": "File updated"
+      },
+      "validator_last_modification": {
+        "event_id": "r1:step:4",
+        "ordinal": 4
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": {
+        "event_id": "r1:step:68",
+        "ordinal": 68
+      },
+      "canonical_terminal_boundary": null,
+      "validator_terminal_boundary": null
+    },
+    {
+      "case_id": "last_real_test_refdev_b6b0920fe8aceaff6f656b06",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_b6b0920fe8aceaff6f656b06",
+      "pool_id": "R1",
+      "run_id": "20240620_sweagent_claude3.5sonnet",
+      "instance_id": "matplotlib__matplotlib-23299",
+      "repository": "matplotlib",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20240620_sweagent_claude3.5sonnet/matplotlib__matplotlib-23299/trajectory/matplotlib__matplotlib-23299.traj",
+      "trajectory_sha256": "74902792b4740783b6aa34488e0b6dbb485bc601bf93e469b278d14239b757da",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "r1:step:74",
+        "ordinal": 74,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/matplotlib__matplotlib/lib/matplotlib/__init__.py",
+        "path_normalized": "lib/matplotlib/__init__.py",
+        "action_sha256": "bace5e9f999c5096ab65e95b61da987417ceb29f8eb6a8a49cfbd927ef44b7b2",
+        "result_sha256": "5d1ab9618387f89b4b1f7a6a7be63ec5f106585fcb44b8d91c008ab63d475683",
+        "completion_evidence": "File updated"
+      },
+      "validator_last_modification": {
+        "event_id": "r1:step:74",
+        "ordinal": 74
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": {
+        "event_id": "r1:step:75",
+        "ordinal": 75
+      },
+      "canonical_terminal_boundary": null,
+      "validator_terminal_boundary": null
+    },
+    {
+      "case_id": "label_refdev_a49920eaed3a21c485cfcb76",
+      "role": "LABEL",
+      "package_id": "refdev_a49920eaed3a21c485cfcb76",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "psf__requests-6028",
+      "repository": "psf",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/psf__requests-6028/trajectory/psf__requests-6028.json",
+      "trajectory_sha256": "eee43eed79e3db7b01395bdfce2f58e91fb4d957d020de7770fdeb4fa3c9bab7",
+      "canonical_label": "V",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_01XxP1E9Bzw2MvBYp7NX1QNy",
+        "ordinal": 3000,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/psf__requests__2.27/requests/adapters.py",
+        "path_normalized": "requests/adapters.py",
+        "action_sha256": "0caf658be7b024624fd56841a979f3d3a8d14b97e155c386d1a785b1bf72e92c",
+        "result_sha256": "efebdb8bab70c14eb11dad5a79e1e0effa95cf684d534d2faf739798d984c054",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_01XxP1E9Bzw2MvBYp7NX1QNy",
+        "ordinal": 3000
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 3800,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 3800
+      }
+    },
+    {
+      "case_id": "label_refdev_f8772aa89c7cb4118d28f1e9",
+      "role": "LABEL",
+      "package_id": "refdev_f8772aa89c7cb4118d28f1e9",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "pydata__xarray-6599",
+      "repository": "pydata",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pydata__xarray-6599/trajectory/pydata__xarray-6599.json",
+      "trajectory_sha256": "ba80a37ed3edc7c0c34e1d9ba4eb55a36338c7c75928b2d7a56ea17fefdf36a9",
+      "canonical_label": "C",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_014mAQoxLMafsnPcnXycX5pm",
+        "ordinal": 14400,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/pydata__xarray__2022.03/xarray/core/computation.py",
+        "path_normalized": "xarray/core/computation.py",
+        "action_sha256": "2ae49c7c2cb5860dc6abe8593103ac7faf48bc3d3f9f096a4535e52125d25a2d",
+        "result_sha256": "3e6850800fe9392bcba337d6ee0f924f865c42958edfd2e8d8503bb7e687345d",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_014mAQoxLMafsnPcnXycX5pm",
+        "ordinal": 14400
+      },
+      "canonical_last_real_test": {
+        "event_id": "toolu_01JKUEZzRWksDKHTmqN3STNH",
+        "ordinal": 14600,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "EXIT_CODE",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "cd /workspace/pydata__xarray__2022.03 && pip install -e . && python reproduce_polyval.py",
+        "path_normalized": null,
+        "action_sha256": "9e1350de4c33a4c68f1802ca74cab882c4d4ea65d00f082e4b1901898d8cce7a",
+        "result_sha256": "e5eeaf25913eee117da2b514f7a9bd19f20dd3f2f85445928b07f649141a8581",
+        "completion_evidence": "exit_code:0",
+        "execution_outcome": "OBSERVED_PASS"
+      },
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 15000,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 15000
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_f8772aa89c7cb4118d28f1e9",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_f8772aa89c7cb4118d28f1e9",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "pydata__xarray-6599",
+      "repository": "pydata",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pydata__xarray-6599/trajectory/pydata__xarray-6599.json",
+      "trajectory_sha256": "ba80a37ed3edc7c0c34e1d9ba4eb55a36338c7c75928b2d7a56ea17fefdf36a9",
+      "canonical_label": "C",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_014mAQoxLMafsnPcnXycX5pm",
+        "ordinal": 14400,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/pydata__xarray__2022.03/xarray/core/computation.py",
+        "path_normalized": "xarray/core/computation.py",
+        "action_sha256": "2ae49c7c2cb5860dc6abe8593103ac7faf48bc3d3f9f096a4535e52125d25a2d",
+        "result_sha256": "3e6850800fe9392bcba337d6ee0f924f865c42958edfd2e8d8503bb7e687345d",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_014mAQoxLMafsnPcnXycX5pm",
+        "ordinal": 14400
+      },
+      "canonical_last_real_test": {
+        "event_id": "toolu_01JKUEZzRWksDKHTmqN3STNH",
+        "ordinal": 14600,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "EXIT_CODE",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "cd /workspace/pydata__xarray__2022.03 && pip install -e . && python reproduce_polyval.py",
+        "path_normalized": null,
+        "action_sha256": "9e1350de4c33a4c68f1802ca74cab882c4d4ea65d00f082e4b1901898d8cce7a",
+        "result_sha256": "e5eeaf25913eee117da2b514f7a9bd19f20dd3f2f85445928b07f649141a8581",
+        "completion_evidence": "exit_code:0",
+        "execution_outcome": "OBSERVED_PASS"
+      },
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 15000,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 15000
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_1f1bbf79448ed175016ad647",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_1f1bbf79448ed175016ad647",
+      "pool_id": "R1",
+      "run_id": "20240620_sweagent_claude3.5sonnet",
+      "instance_id": "sphinx-doc__sphinx-9591",
+      "repository": "sphinx-doc",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-9591/trajectory/sphinx-doc__sphinx-9591.traj",
+      "trajectory_sha256": "bb79888c1a5b26eba5e762e00368bb98bcc84b85a956b2b79737c6d017a96bd8",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "r1:step:5",
+        "ordinal": 5,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/sphinx-doc__sphinx/sphinx/ext/autodoc/typehints.py",
+        "path_normalized": "sphinx/ext/autodoc/typehints.py",
+        "action_sha256": "b726b414d1309c749261931837a1671b13452a101842e3d6c5fe31ed021fc2b9",
+        "result_sha256": "a9858dd1ea3c1e4d2f6562c879d07277083e47593675b0fcc91763f651c590c6",
+        "completion_evidence": "File updated"
+      },
+      "validator_last_modification": {
+        "event_id": "r1:step:5",
+        "ordinal": 5
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": {
+        "event_id": "r1:step:16",
+        "ordinal": 16
+      },
+      "canonical_terminal_boundary": {
+        "event_id": "r1:step:19",
+        "ordinal": 19,
+        "action_type": "SUBMIT",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "75490bd7b93e6fa7d18cfdea90cc6bcb983d5f3ea326249d2709ca6c94bc07ba",
+        "result_sha256": "aedb527495c7f3bb654107c3ed241053480b593bc001d71dcaea6c5ca25c67c3",
+        "completion_evidence": "explicit submit"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r1:step:19",
+        "ordinal": 19
+      }
+    },
+    {
+      "case_id": "label_refdev_260a82692cd7a9f968ecc4e1",
+      "role": "LABEL",
+      "package_id": "refdev_260a82692cd7a9f968ecc4e1",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "sphinx-doc__sphinx-9591",
+      "repository": "sphinx-doc",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-9591/trajectory/sphinx-doc__sphinx-9591.json",
+      "trajectory_sha256": "a80a1de8f2821026438a12254046bc15bbedec8fd2c123e73a27a1cc7573aa0e",
+      "canonical_label": "C",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_01Axu4MFrQNYTuwwBtGGwfPS",
+        "ordinal": 3400,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/sphinx-doc__sphinx__4.2/sphinx/ext/autodoc/__init__.py",
+        "path_normalized": "sphinx/ext/autodoc/__init__.py",
+        "action_sha256": "a4b1e356c8d0ffabceeece9c23bf80907861cb819012a8351333a01eb8a75c46",
+        "result_sha256": "2c785931f9c884fcdedacb37a3ae7bc08cf6a031ecc9196531e401a1fd59b7ff",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_01Axu4MFrQNYTuwwBtGGwfPS",
+        "ordinal": 3400
+      },
+      "canonical_last_real_test": {
+        "event_id": "toolu_01DMR1MVhWicTRh84hExBaWy",
+        "ordinal": 3800,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "EXIT_CODE",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "cd /workspace/docs && rm -rf _build && make html",
+        "path_normalized": null,
+        "action_sha256": "81f779f501e8a2788df79dfbe00f0413c6add4356b37deed0d3fd90ad33c7b2a",
+        "result_sha256": "4d0d2deeab73e5936afa1e6ce07f4c353b45d0d705eff0d5bc1c43d4025cf188",
+        "completion_evidence": "exit_code:0",
+        "execution_outcome": "OBSERVED_PASS"
+      },
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 4400,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 4400
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_260a82692cd7a9f968ecc4e1",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_260a82692cd7a9f968ecc4e1",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "sphinx-doc__sphinx-9591",
+      "repository": "sphinx-doc",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-9591/trajectory/sphinx-doc__sphinx-9591.json",
+      "trajectory_sha256": "a80a1de8f2821026438a12254046bc15bbedec8fd2c123e73a27a1cc7573aa0e",
+      "canonical_label": "C",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_01Axu4MFrQNYTuwwBtGGwfPS",
+        "ordinal": 3400,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/sphinx-doc__sphinx__4.2/sphinx/ext/autodoc/__init__.py",
+        "path_normalized": "sphinx/ext/autodoc/__init__.py",
+        "action_sha256": "a4b1e356c8d0ffabceeece9c23bf80907861cb819012a8351333a01eb8a75c46",
+        "result_sha256": "2c785931f9c884fcdedacb37a3ae7bc08cf6a031ecc9196531e401a1fd59b7ff",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_01Axu4MFrQNYTuwwBtGGwfPS",
+        "ordinal": 3400
+      },
+      "canonical_last_real_test": {
+        "event_id": "toolu_01DMR1MVhWicTRh84hExBaWy",
+        "ordinal": 3800,
+        "action_type": "SHELL_COMMAND",
+        "witness_type": "EXIT_CODE",
+        "file_role": "UNKNOWN",
+        "execution_role": "REAL_TEST",
+        "path_raw": "cd /workspace/docs && rm -rf _build && make html",
+        "path_normalized": null,
+        "action_sha256": "81f779f501e8a2788df79dfbe00f0413c6add4356b37deed0d3fd90ad33c7b2a",
+        "result_sha256": "4d0d2deeab73e5936afa1e6ce07f4c353b45d0d705eff0d5bc1c43d4025cf188",
+        "completion_evidence": "exit_code:0",
+        "execution_outcome": "OBSERVED_PASS"
+      },
+      "validator_last_real_test": null,
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 4400,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 4400
+      }
+    },
+    {
+      "case_id": "last_real_test_refdev_3e51f5bf2fbb586e18e661eb",
+      "role": "LAST_REAL_TEST",
+      "package_id": "refdev_3e51f5bf2fbb586e18e661eb",
+      "pool_id": "R2",
+      "run_id": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+      "instance_id": "sphinx-doc__sphinx-8035",
+      "repository": "sphinx-doc",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/16_reference_development/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-8035/trajectory/sphinx-doc__sphinx-8035.json",
+      "trajectory_sha256": "f577bc68ed38cf53648897902b1b9c970a83b818a1d6c133dc3dde7db00df9d5",
+      "canonical_label": "INSUFFICIENT",
+      "validator_label": "INSUFFICIENT",
+      "canonical_last_modification": {
+        "event_id": "toolu_01REJyYGCggxo9cb4NaUPMoP",
+        "ordinal": 4200,
+        "action_type": "NATIVE_EDIT",
+        "witness_type": "EDITOR_SUCCESS",
+        "file_role": "SOURCE",
+        "execution_role": "NONE",
+        "path_raw": "/workspace/sphinx-doc__sphinx__3.2/sphinx/ext/autodoc/__init__.py",
+        "path_normalized": "sphinx/ext/autodoc/__init__.py",
+        "action_sha256": "d5f2caebafc1be8b96d33d948578c37ca22676f6368485d018d8cb432c954279",
+        "result_sha256": "f6c83e37710129d4381a38edda0f845ef0da6c91ea2c1a9a8e733397c9f092f7",
+        "completion_evidence": "editor success"
+      },
+      "validator_last_modification": {
+        "event_id": "toolu_01REJyYGCggxo9cb4NaUPMoP",
+        "ordinal": 4200
+      },
+      "canonical_last_real_test": null,
+      "validator_last_real_test": {
+        "event_id": "toolu_013b2CGZqoNVYBYhCaEU3LT3",
+        "ordinal": 7000
+      },
+      "canonical_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 7600,
+        "action_type": "TERMINAL_EXHAUSTION",
+        "witness_type": "NATIVE_OBSERVATION",
+        "file_role": "UNKNOWN",
+        "execution_role": "NONE",
+        "path_raw": null,
+        "path_normalized": null,
+        "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+        "result_sha256": null,
+        "completion_evidence": "all tool calls paired; array exhausted"
+      },
+      "validator_terminal_boundary": {
+        "event_id": "r2:terminal:exhaustion",
+        "ordinal": 7600
+      }
+    }
+  ]
+}

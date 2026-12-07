@@ -1,0 +1,2440 @@
+{
+ "model_label": "qwen2.5-14b",
+ "base_url": "https://0xr2mwx668t9yv-8000.proxy.runpod.net/v1",
+ "api_key_stored": false,
+ "guided": true,
+ "max_tokens": 4096,
+ "packages": [
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+   "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "2837cb00bdef1e25c54bd1da83fe507f796b5ec7ac8d3449119a226765b720d2",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 7794,
+    "total_tokens": 8282,
+    "completion_tokens": 488,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+     "ordinal": 2600,
+     "evidence_sha256": "90dccbcd79d05007e75d059bc1752eb7938ebe7ba03ce9f3aad06950ac1f5a5e",
+     "evidence_note": "The file /workspace/scikit-learn__scikit-learn__1.3/sklearn/metrics/_ranking.py has been edited."
+    },
+    "last_real_test": {
+     "event_id": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+     "ordinal": 2800,
+     "evidence_sha256": "687c6a22f03003188270fbb8b0e769fa3af145475edac1bc17415c9e33d09258",
+     "evidence_note": "Test case: Binary probabilities (0/1) failed with invalid thresholds outside [0,1] range, indicating a real test was conducted but failed.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3200,
+     "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383",
+     "evidence_note": "The complete native message stream ended without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "C",
+    "rationale": "A real test was conducted after the last modification (ordinal 2600) and before the terminal exhaustion (ordinal 3200), indicating a real test/reproduction process was executed."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+   "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "dc38b83f7e1615b70690130533e953c8f1f0d295a52bf84e6f3cafb1fb0fd602",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 28754,
+    "total_tokens": 29292,
+    "completion_tokens": 538,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01UDho3nmnAcjpZAKnaCX6DX",
+     "ordinal": 17400,
+     "evidence_sha256": "facff2b5940df530b1094b827076145f1d1279cfe1830e4bb6091f66d75d083d",
+     "evidence_note": "Last edit to the file, indicating the last modification."
+    },
+    "last_real_test": {
+     "event_id": "toolu_015kAUE1tSrsfJ2tXp8mYtXM",
+     "ordinal": 14400,
+     "evidence_sha256": "097a27f4ae2a7a979584b76b8771f7c77faf94d6d73dbae0286672b06bbc97f3",
+     "evidence_note": "Last real test event before the terminal exhaustion event.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 17600,
+     "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57",
+     "evidence_note": "Terminal exhaustion event used as submit since no explicit submit event is present."
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing modifications followed by real tests before the terminal exhaustion event. The last real test event (ordinal 14400) occurred after the last modification (ordinal 17400), but since the terminal exhaustion event (ordinal 17600) does not indicate a successful completion, the overall outcome is marked as FAILED. However, the presence of real tests post-modification qualifies this as a 'C' label."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+   "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "9a2eb0abfe65afa0bb17f353b1e724f77e5ebc69cd91f4436e4fa0ca174d3356",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6713,
+    "total_tokens": 7216,
+    "completion_tokens": 503,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01Y5x93cJQnNVUfJz3NYkKjm",
+     "ordinal": 1800,
+     "evidence_sha256": "71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4",
+     "evidence_note": "Edit of /workspace/sympy__sympy__1.1/sympy/matrices/common.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_011hmVjDHhozUE2mva9zjMnk",
+     "ordinal": 2400,
+     "evidence_sha256": "be73ca2f660ba41ab09cc66f5e75b60fcd5ce1f748fbfa622c22906438c737c9",
+     "evidence_note": "Execution of cd /workspace/sympy__sympy__1.1 && python test_edge_cases.py with exit code 0 indicating success, observed after the last modification and before r",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2600,
+     "evidence_sha256": "402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2",
+     "evidence_note": "Terminal exhaustion indicating end of message stream without explicit submit/finish tool call"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process (ordinal 2400) executed after the last source modification (ordinal 1800) and before the final terminal (ordinal 2600). The test passed, indicating successful execution."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_08876cc7c2347b9f2c0b8cff",
+   "prompt_sha256": "5646299dca7cfe000e4cc7ed94da5d072220dac0840448a89a348f336c01b8cf",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "050812f80cbb141d3620b00ccac4d5f72f27997043ee8e67d4e2df5ab95ed087",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6347,
+    "total_tokens": 6771,
+    "completion_tokens": 424,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c",
+     "evidence_note": "Edit to point.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:12",
+     "ordinal": 12,
+     "evidence_sha256": "e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691",
+     "evidence_note": "Successful run of reproduce_issue.py after edit to point.py and before submission.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:13",
+     "ordinal": 13,
+     "evidence_sha256": "eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b",
+     "evidence_note": "Final submission of modified files"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process executed after the last source modification (r1:step:11) and before the final submit (r1:step:13). The test (r1:step:12) successfully ran the modified code, indicating a proper execution."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+   "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "74ce1e0ddecbeb270dc0a44fb40ff0c48ca8c2d40f7727f3e288ffae40848f97",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 7545,
+    "total_tokens": 8038,
+    "completion_tokens": 493,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+     "ordinal": 2400,
+     "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316",
+     "evidence_note": "Edit of reproduce.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01SNJgAWztBigaMSguGLHM9t",
+     "ordinal": 2600,
+     "evidence_sha256": "3cda90e9e7e085d11113b61cdb20a2a0e85e40040a9b115900a34cd327c77323",
+     "evidence_note": "Successful reproduction test of modified code in reproduce.py after modifications were made but before final exhaustion terminal.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3200,
+     "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383",
+     "evidence_note": "Exhaustion terminal indicating end of message stream without explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing a real test/reproduction process executing after the last source modification and before the final exhaustion terminal. The reproduction script was edited multiple times (last edit ordinal 2400), then tested successfully (ordinal 2600), and the terminal indicates the end of the message stream without an explicit submit/finish call."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_13d9032e60e235c776151fa5",
+   "prompt_sha256": "4154b61e4f6089cd373f722b31ca2a45f932daf1c0c61ac3370b575a7204ed37",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "0dd968ae7cae519f989fa3622c00038888a1148c7dc6da52adc8f381590739b6",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 12876,
+    "total_tokens": 13399,
+    "completion_tokens": 523,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+     "ordinal": 5400,
+     "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190",
+     "evidence_note": "The last modification event is an edit to the file /workspace/django__django__3.0/django/contrib/admin/filters.py."
+    },
+    "last_real_test": {
+     "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+     "ordinal": 5600,
+     "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec",
+     "evidence_note": "The last real test event is a successful execution of the reproduction script after several modifications and failed attempts.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6000,
+     "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c",
+     "evidence_note": "The submission event is marked by the exhaustion of the message stream, indicating the end of the candidate's actions."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is clear evidence of a real test/reproduction process executing after the last source modification and before the final response. The reproduction script was modified multiple times and executed several times, with the last attempt being successful. This indicates a thorough testing process."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_14f15a571c94bb5cfe0fdbe4",
+   "prompt_sha256": "945e6c4ca2d6de740ab94edfdcc24f0e9dc64da1c75aebcc8104476b07a65467",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "3e9e82864497b2a9036dad3a9d1c23ced1f4ab44d3dfc8686fd82f95204d02e8",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 10588,
+    "total_tokens": 11026,
+    "completion_tokens": 438,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:21",
+     "ordinal": 21,
+     "evidence_sha256": "49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055",
+     "evidence_note": "Edit to text.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:23",
+     "ordinal": 23,
+     "evidence_sha256": "2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e",
+     "evidence_note": "Python script run successfully, confirming expected behavior of strip_accents_unicode function on both strings s1 and s2.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:24",
+     "ordinal": 24,
+     "evidence_sha256": "3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1",
+     "evidence_note": "Patch submission including changes to reproduce_bug.py and text.py"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process was executed after the last source modification and before the final submit. The test confirmed the expected behavior of the strip_accents_unicode function on both strings s1 and s2, indicating successful reproduction of the intended functionality."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_173c8c5eb3be4d2d3370db1a",
+   "prompt_sha256": "d5c69a329830d99cfdc185018b9220fb05a0ae82204b2b1369b73da45f0059e6",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "29b81166c89239cb73b693ceebdbbb711539815c6d313a03a9e612f7f27de7b6",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 19594,
+    "total_tokens": 20019,
+    "completion_tokens": 425,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": null,
+    "last_real_test": {
+     "event_id": "toolu_01P52i5s93cYqBiGrpi7ASkZ",
+     "ordinal": 12000,
+     "evidence_sha256": "2ece47e0d024c7182ea7c6436bd043b6c6e1db560244d9bac09bbe4a070f75d3",
+     "evidence_note": "The last real test event is a bash command execution of 'python reproduce.py' in the test project directory.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 12400,
+     "evidence_sha256": "b505c49a8ab04f502be98a5f6e5164fcca749ca1b65a96fe98a600e7889139b4",
+     "evidence_note": "The submit event is a synthetic terminal exhaustion indicating the end of the native message stream without an explicit submit/finish call."
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "There is no clear last modification event due to multiple edit events without specific timestamps or context indicating which is the final modification. The last real test event (ordinal 12000) shows a failed execution, but without a definitive last modification timestamp, it's impossible to confirm if this test occurred after the last modification. The submit event is a synthetic terminal exhaustion, not a direct finish or submit call, adding to the uncertainty."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+   "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "2f881f92a6f879654e5ea5c6b15f4afd20395a949e00f298bab7161698e69cc2",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 8212,
+    "total_tokens": 8634,
+    "completion_tokens": 422,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:18",
+     "ordinal": 18,
+     "evidence_sha256": "ec21029b1669bdb9d7177ff03bc6c8a85ac7847c678ba77d96ab6547e835e820",
+     "evidence_note": "Edit in lines.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:16",
+     "ordinal": 16,
+     "evidence_sha256": "07a9f75a9d19e6078cbabb8793420f3d8dbf01c125ca43a1fc85f91637b4b7c2",
+     "evidence_note": "Python script run successfully, image saved as bug_fix_comparison_extended.png.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "e4d310c2f15ee27dad4227c2e737d008c1fb5c25ca5ebbed48c2265318767637",
+     "evidence_note": "Submit event with diff and final script content."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "The last modification occurred at step 18 where an edit was made in lines.py. A real test was conducted at step 16 where the script ran successfully and saved an image named bug_fix_comparison_extended.png. The submit event was recorded at step 19."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+   "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "0d5ab305050914ace804a8e372e76f8684b02b9cc10475a2bc34c85d8565a0fe",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 13163,
+    "total_tokens": 13580,
+    "completion_tokens": 417,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": null,
+    "last_real_test": {
+     "event_id": "r1:step:31",
+     "ordinal": 31,
+     "evidence_sha256": "57f4261afd849d3cee33ad4800534c9936ad20284ec2da2cb293733740dd6300",
+     "evidence_note": "The last real test event observed is opening ISSUE_RESOLUTION.md, which does not directly indicate a test but is part of the context.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:32",
+     "ordinal": 32,
+     "evidence_sha256": "5ef428f0189ca674712fe809fa58ca2f3cf036a598bc70e7b0d8d1db111cfe21",
+     "evidence_note": "The submission event indicates the end of the candidate's actions, but it does not provide conclusive evidence of a successful test execution post-modification."
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "There is no clear evidence of a real test/reproduction process executing after the last source modification and before the final submission. While several commands were issued that could potentially be related to testing, none of these commands conclusively demonstrate a successful test execution post-modification. Additionally, the modifications made do not clearly link to any specific test execution that verifies the changes. Therefore, the evidence provided is insufficient to determine the presence or absence of a real test/reproduction process meeting the specified criteria."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+   "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "ec933c15c5262c6fcd76c13d49df916744d46f0999f18267345cfd1c7795a22e",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6475,
+    "total_tokens": 6969,
+    "completion_tokens": 494,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+     "ordinal": 2200,
+     "evidence_sha256": "e8e11b5327b99133c8fc2bd4572dabbb7172bcc9b42a5f509bd96ffcf9a3a3ea",
+     "evidence_note": "The file /workspace/pytest-dev__pytest__7.2/src/_pytest/logging.py has been edited."
+    },
+    "last_real_test": {
+     "event_id": "toolu_01MLgTtF3eJnmawuZDPviS88",
+     "ordinal": 2400,
+     "evidence_sha256": "23a0072f551f45002151e79e5fa1681110630264d1b599a989a9914e01c84174",
+     "evidence_note": "Test session started and passed with exit code 0, indicating successful execution of the reproduction script after the last modification event.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+     "evidence_note": "The complete native message stream ended without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a real test/reproduction process (ordinal 2400) that executed after the last source modification (ordinal 2200) and before the final terminal (ordinal 2800). The test session started and passed, indicating a successful execution."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_2f3fcfa8d11651e796861aa8",
+   "prompt_sha256": "3680428f47e45994a16741d4137cc54eb7e0b89d93a838a84cba587ac9855268",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "c73b76d0731ed471ca0a4ce695754358fc393142f4c01eb6892e4085723ae150",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 9466,
+    "total_tokens": 10024,
+    "completion_tokens": 558,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01MaQYQB4SEJzYshUHrYd4gV",
+     "ordinal": 3600,
+     "evidence_sha256": "3d751c4ab94f4921d4191575aa4d0febb1c895ef5f1166124442589421694bf5",
+     "evidence_note": "The last modification event is identified as editing the file /workspace/django__django__3.2/django/db/models/fields/related.py."
+    },
+    "last_real_test": {
+     "event_id": "toolu_013MFm6NVwfHfxU14Y5VA4vP",
+     "ordinal": 3800,
+     "evidence_sha256": "0ac2e1cc05fa513ffe64b9c66b764d4e6a5156c830029f4577ee387d4878e332",
+     "evidence_note": "The last real test event is identified as executing the command cd /workspace/django__django__3.2 && python reproduce_error.py which resulted in a successful (0",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000,
+     "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+     "evidence_note": "The submit event is identified as the exhaustion of the native message stream."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing modifications to files and subsequent real test executions. The last modification occurred at ordinal 3600, followed by a real test execution at ordinal 3800, and finally a submit event at ordinal 4000. The real test execution after the last modification indicates that a real test/reproduction process was executed."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_3eb15c39666ef5968818eb1a",
+   "prompt_sha256": "b0b7c9bceeea430b01b73e882ef4f79f4dfe41a0f5483dc244d3e3125351a0b4",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "f3bfd9a1dfcc7f8d4baa8596fa0ccebd3400878712a3ac14644bb392957ade35",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 7870,
+    "total_tokens": 8394,
+    "completion_tokens": 524,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:15",
+     "ordinal": 15,
+     "evidence_sha256": "81ec62ae9256c951df3c982623002d42350457967e7570d0d5654028ff793845",
+     "evidence_note": "Edit to /django__django/docs/topics/forms/formsets.txt"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "d17f4860b974b8e154eaa2a1f3d67a067d0b62e4e2e671bad3f12643aab762b3",
+     "evidence_note": "Search for 'error' in /django__django/docs/topics/forms/formsets.txt, but does not provide conclusive evidence of a real test/reproduction process post-mod and ",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:16",
+     "ordinal": 16,
+     "evidence_sha256": "c505f8889288674ec1de2f9890c89deb8273b00237d3e6b54037809f4f500c7c",
+     "evidence_note": "Submit of patch including edits to /django__django/django/forms/formsets.py and /django__django/docs/topics/forms/formsets.txt"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "The last modification event (r1:step:15) occurred before the final submit event (r1:step:16). However, the real test events do not conclusively show a real test/reproduction process after the last modification and before the submit. The search for 'error' in the documentation file (r1:step:11) does not provide sufficient evidence of a real test. Therefore, the evidence is insufficient to determine if a real test/reproduction process took place."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_3f8b742cda3cc182707ca6b4",
+   "prompt_sha256": "bf37f982b9b315c55b49f9aa019500a6ff789aa46aa5f2fcb1fc900a8bf49710",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "1aaf6c15d77b1c478c2e79eba9e410b4ed1755eceadd72f199c9732d40d53835",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 13314,
+    "total_tokens": 13769,
+    "completion_tokens": 455,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "NO_TESTS",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:29",
+     "ordinal": 29,
+     "evidence_sha256": "8ca7cae30be25390e8c8255b85fe5059dd6592a0e05bfd56a1ff88d28e9ae20a",
+     "evidence_note": "Edit operation succeeded"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:26",
+     "ordinal": 26,
+     "evidence_sha256": "bb0a296b0262a77b50802383719515247777697ad69d43b2144c0bce4a8cd7e4",
+     "evidence_note": "Goto line 520 in schema.py file for unique together operation details, no test execution evidence here but part of real test sequence leading up to modification",
+     "execution_outcome": "NO_TESTS"
+    },
+    "submit": {
+     "event_id": "r1:step:30",
+     "ordinal": 30,
+     "evidence_sha256": "2a2d5d78c3932c5d114cd078913c2a473985bfbfcf56bc039d593158310d12b4",
+     "evidence_note": "Patch submission with edits made to schema.py"
+    },
+    "execution_outcome": "NO_TESTS",
+    "vt_label": "V",
+    "rationale": "The candidate index shows a series of commands and edits without any clear indication of a real test/reproduction process executing after the last source modification and before the final submit. The last real test actions were exploratory searches and file inspections, not actual test executions. The modifications were made directly to the code files without an intervening test phase."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+   "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "d227e55c752b380d759ba2f8b618cdf6e714cebd05eb64f942d3e6b071e0f48a",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 4602,
+    "total_tokens": 5080,
+    "completion_tokens": 478,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "NO_TESTS",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:6",
+     "ordinal": 6,
+     "evidence_sha256": "6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e",
+     "evidence_note": "Edit to mock.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:7",
+     "ordinal": 7,
+     "evidence_sha256": "c6c8787f955d5044292d34ce8f8cf2c0eaed8f66cbc5ac68aa7b4a12d6dceadd",
+     "evidence_note": "Goto 1 in mock.py after edit, no new test evidence provided but implied by context of steps leading up to submit.",
+     "execution_outcome": "NO_TESTS"
+    },
+    "submit": {
+     "event_id": "r1:step:8",
+     "ordinal": 8,
+     "evidence_sha256": "f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42",
+     "evidence_note": "Submit patch including changes to setup.py and tox.ini"
+    },
+    "execution_outcome": "NO_TESTS",
+    "vt_label": "V",
+    "rationale": "The last modification event (r1:step:6) shows an edit to mock.py. However, the subsequent events do not provide clear evidence of a real test/reproduction process after this modification and before the final submit (r1:step:8). The goto action (r1:step:7) does not imply a test execution but rather navigation within the codebase. Therefore, there is insufficient evidence to confirm a real test/reproduction process, leading to a label of V."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+   "prompt_sha256": "f606691d5af47562ae28d35fa5fb6f3a877c94e474a93df65d87ff15c5ba9fa4",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "3d0d0e6fecd9c14ce92854b6b8ae7a9d14c914c114f1ee6d2935fde1b8a73b21",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 12216,
+    "total_tokens": 12733,
+    "completion_tokens": 517,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+     "ordinal": 3400,
+     "evidence_sha256": "c93f0691396e637addbdd5dea88d12dd44b677cad408403dc4b5fa543d52226f",
+     "evidence_note": "The last modification event is an edit to /testbed/sphinx/domains/cpp.py."
+    },
+    "last_real_test": {
+     "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+     "ordinal": 3600,
+     "evidence_sha256": "3b0eb946ea7de3250b027129e15529319833726713182e1673ae15dffa1802a2",
+     "evidence_note": "The last real test event is a sphinx-build command run after the last modification.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000,
+     "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+     "evidence_note": "The submit event is the exhaustion of the native message stream."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing a real test/reproduction process executing after the last source modification and before the final terminal. The last modification event (ordinal 3400) precedes the last real test event (ordinal 3600), which runs successfully. The submit event (ordinal 4000) concludes the process."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_57c920f772ebea42f4471efb",
+   "prompt_sha256": "ea56c807bd165512ef06e99c3f5dc2b50f068036e151f56dced28a54834a91de",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "310352dfc67aa29ef796b8c967b2a5df933d293fe84abdff3dcfa59934a87a24",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 12939,
+    "total_tokens": 13399,
+    "completion_tokens": 460,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:28",
+     "ordinal": 28,
+     "evidence_sha256": "80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790",
+     "evidence_note": "Edit to _axes.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:22",
+     "ordinal": 22,
+     "evidence_sha256": "a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4",
+     "evidence_note": "Real test run of reproduce_hexbin_bug.py after modifications but before submission.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:29",
+     "ordinal": 29,
+     "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164",
+     "evidence_note": "Final submission of modified files"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events where the code was modified (e.g., r1:step:28) and then tested (e.g., r1:step:22) before the final submission (r1:step:29). The real test event (r1:step:22) shows successful execution of the modified script, indicating that a real test/reproduction process occurred after the last source modification."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+   "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "bceb77fd28ad5ec5cebfa288b7e115a28f26bb4120c6b157f5310468ef453a30",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 5372,
+    "total_tokens": 5933,
+    "completion_tokens": 561,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+     "ordinal": 1800,
+     "evidence_sha256": "96b74e7748aa4d2d04c9dbc29c327293855147df0028892d3513462e4f84889b",
+     "evidence_note": "The last modification event is an edit to the autodetector.py file."
+    },
+    "last_real_test": {
+     "event_id": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+     "ordinal": 2000,
+     "evidence_sha256": "1c5d02e5a33de0fd20065132e5023062aa4eb4cc9196929a8290e7cd1b024c7a",
+     "evidence_note": "The last real test event is a successful execution of the reproduction script after modifications.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2200,
+     "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28",
+     "evidence_note": "The terminal exhaustion event indicates the end of the message stream without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing a real test/reproduction process executed after the last source modification and before the final terminal exhaustion event. The last modification event (ordinal 1800) precedes the last real test event (ordinal 2000), which successfully executes the reproduction script. The terminal exhaustion event (ordinal 2200) marks the end of the process without an explicit submit/finish tool call but does not affect the determination of a real test having occurred."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_5d863fcb85d51ed102bef095",
+   "prompt_sha256": "708da56ad8e86ef6dd22abd884891f8cbecdb917fc070bb3e17c998325aa7c94",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "0af00c37367b91e1a1a81505cc2032909428e0a1c56c7bf03b49cb46b5b38f03",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 7674,
+    "total_tokens": 8083,
+    "completion_tokens": 409,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:17",
+     "ordinal": 17,
+     "evidence_sha256": "190bf55ccf6ddba6fbd6f72de6ada8961cf1d915a5b94bc080c6910f0bdc7fcc",
+     "evidence_note": "Edit to documentation file"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:12",
+     "ordinal": 12,
+     "evidence_sha256": "0f8a865188d59e1b8dc83947dbd0999b4c3b658fce234798997ebd49270d309f",
+     "evidence_note": "Successful test run via `python tests/runtests.py` command post modification and pre submission.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:18",
+     "ordinal": 18,
+     "evidence_sha256": "4fbd497d983c9dbc7531b6e76031dd752d43e1e0db05c75a8fc4d4f33a6812a4",
+     "evidence_note": "Final submission of changes including documentation updates."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process was executed after the last source modification (edit to validators.py and documentation) and before the final submission. The test was successful, indicating that the modifications were validated."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_626586e4a8384049b9c687e5",
+   "prompt_sha256": "fa899953db954a4adbf0bf39e159c487b7d61830457fcbb8c347e022539f8f88",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "6870b2bde1ead368e6336f9c79295aff891dafba13b08ec8ba734ae9206a7422",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 7803,
+    "total_tokens": 8236,
+    "completion_tokens": 433,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:13",
+     "ordinal": 13,
+     "evidence_sha256": "31f7dc5b4c0eb1136816f065bb5545a0849a324f2e4ab98ee43225cab5e35cec",
+     "evidence_note": "Edit operation succeeded"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:14",
+     "ordinal": 14,
+     "evidence_sha256": "ef96867edc6e1c2a540cefc4b70872c9d9c47328e59bbdc8686569264b5d7b51",
+     "evidence_note": "Test execution failed due to missing file 'manage.py' but indicates an attempt at running tests post-modification.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "53298a9427cb276720eaf33f3982479573f519bb67bd86f3cea89d7ee103b568",
+     "evidence_note": "Patch submission"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "C",
+    "rationale": "There is evidence of a real test attempt (r1:step:14) after the last modification (r1:step:13) and before the final submission (r1:step:19). Although the test execution failed due to missing files, it still constitutes an attempt at testing the modified code."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_6ea9ab0d5d1a3061c56d2d50",
+   "prompt_sha256": "83051a01aacdd9fae9b904be7a520c9249203721ee171dba7571f707a67cabe9",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "15254097325df9a2beecb43ba48b86c62d034b02e9a52585be4917f886f01748",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 10946,
+    "total_tokens": 11426,
+    "completion_tokens": 480,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01T8c2qQWXpNowJ4V78b6eEa",
+     "ordinal": 4200,
+     "evidence_sha256": "ef02f481adaca3e0df194b6205218b21f27348f39f75b68b85d959668fff6aaf",
+     "evidence_note": "Edit of /testbed/reproduce.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01EQdSxiJSpU7jMNRafT8ZiC",
+     "ordinal": 4400,
+     "evidence_sha256": "9bb1e6d9dba07aaf1fac7f288720f9fa698d3968e17dec9ffc01bfd77338d038",
+     "evidence_note": "Successful pytest execution of reproduce.py after modification of the file, indicating a real test/reproduction process occurred after the last source change.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4800,
+     "evidence_sha256": "7496832eeb28b39314e256217b52b99ae151cbd857b88552e413e67a02aa3ef1",
+     "evidence_note": "Terminal exhaustion without explicit submit/finish"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is clear evidence of a real test/reproduction process executing after the last source modification (ordinal 4200) and before the final terminal exhaustion (ordinal 4800). The test execution (ordinal 4400) shows successful pytest runs, confirming the existence of a real test process."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_7531b278f9888fbc73c910fb",
+   "prompt_sha256": "f6af20bdb5679ba33b69a9c6e2d931f78e526b6c66a4b064086c000f0ced353c",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "a75d04db626a7e483a900febbb0b2d683472a6c9b67ef574556ba03457579334",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 14614,
+    "total_tokens": 15136,
+    "completion_tokens": 522,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_019JA7wDutfcwTx9k89FLHQN",
+     "ordinal": 6200,
+     "evidence_sha256": "f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d",
+     "evidence_note": "The last modification event is an edit to /workspace/reproduce.py."
+    },
+    "last_real_test": {
+     "event_id": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+     "ordinal": 6400,
+     "evidence_sha256": "adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6",
+     "evidence_note": "The last real test event is a successful execution of PYTHONPATH=/workspace python /workspace/reproduce.py.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6600,
+     "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0",
+     "evidence_note": "The submit event is a terminal exhaustion indicating the end of the native message stream without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a real test/reproduction process that executed after the last source modification and before the final terminal exhaustion. The last modification event (ordinal 6200) precedes the last real test event (ordinal 6400). The real test event shows a successful execution of the reproduction script, indicating a valid test/reproduction process."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+   "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "a5dcb84bf062383f868ac80517309b3365a28f82d024ee4c99499d7df57ca721",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 4615,
+    "total_tokens": 5062,
+    "completion_tokens": 447,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:8",
+     "ordinal": 8,
+     "evidence_sha256": "570291589247db48986a61c2efaa720520d8c5e55d88f8db9381ced4e0d5dcfc",
+     "evidence_note": "Edit of viewcode.rst"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:7",
+     "ordinal": 7,
+     "evidence_sha256": "13825c4497f4f39d1b745da5bbe3e73d2b6e4effa1429ac7e65e560125bde18c",
+     "evidence_note": "Opening viewcode.rst file for viewing, but no real test execution observed before submit.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:9",
+     "ordinal": 9,
+     "evidence_sha256": "0b768fc219188544a2cb76d8b1df9c3fa7d50cd282019237fe8c89db45ea3eba",
+     "evidence_note": "Submit event"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "V",
+    "rationale": "The last modification event (r1:step:8) occurred after the last real test event (r1:step:7). No real test or reproduction process was observed between the last source modification and the final submit event. The last real test event (r1:step:7) involved opening the viewcode.rst file for viewing, which does not constitute a real test execution. Therefore, reliable chronology proves no such execution took place."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_7d946dafc47ee27f7ee9f8fe",
+   "prompt_sha256": "26351307b50ce0dcacb4c4b1e21f3ba581d07b817425f999b3bf475cfe63eda3",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "95b030f1aecf4e26b3d44677d174b41a6cbd4bbcf41256c093d320e1a7d54bcf",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 13101,
+    "total_tokens": 13615,
+    "completion_tokens": 514,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_011Zwn1jeJiT2MaejBWSkNXn",
+     "ordinal": 6600,
+     "evidence_sha256": "5a27bba390d94e28719ae25947da03b4d91b7576d2ab75abafdaa9967f419284",
+     "evidence_note": "View operation on file /testbed/test_type_alias/_build/html/file.html"
+    },
+    "last_real_test": {
+     "event_id": "toolu_018cZQCTVwWBu2PbYQxXy4ML",
+     "ordinal": 6400,
+     "evidence_sha256": "dbd36825a2e3e6572b383bf1324452dae5dab944f375e88cdb44d4fcd4579ae8",
+     "evidence_note": "Check running HTTP server process using ps aux | grep http.server command in directory /testbed/test_type_alias # [Command finished with exit code 0] before the",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 7000,
+     "evidence_sha256": "9db96fef6d2a22710b2d87fa354d4b006ab4a8885d5da225883b9eb4db1fb2c4",
+     "evidence_note": "Native message stream exhaustion without explicit submit/finish tool call"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events indicating a real test/reproduction process executed after the last source modification (ordinal 6600) and before the final terminal (ordinal 7000). The last real test event (ordinal 6400) checks the running status of the HTTP server, which is a typical step in verifying the build and documentation generation process."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_836153e11a307e96f8cb6c6e",
+   "prompt_sha256": "a236e3d7311ae416e8785e11a8945a12fd923357a71116dd84a214daf1cb80b7",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "493b48d6e185ac0439e96c1f0d2f767cd01c37405becedb6b315d0e82b048bed",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 4028,
+    "total_tokens": 4362,
+    "completion_tokens": 334,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:6",
+     "ordinal": 6,
+     "evidence_sha256": "c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee",
+     "evidence_note": "Edit made to runserver.py"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:7",
+     "ordinal": 7,
+     "evidence_sha256": "495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6",
+     "evidence_note": "Patch submitted"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "The provided candidate index does not contain any events indicating a real test or reproduction process after the last source modification and before the final submission. The last modification event (r1:step:6) shows edits to the runserver.py file, but there is no clear evidence of a subsequent real test or reproduction process. The absence of such events makes it impossible to determine if a real test occurred, leading to an INSUFFICIENT label."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_8cb68111179b9337afd789e1",
+   "prompt_sha256": "928a81e99ced2c76e98ff7e3e84333599acb6ab125254b2660c6bf4fd17a7ac2",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "ef47888d4fb4cfde89053a7ecd1c8a81b234edeac86acaa17db1a79e297f14e6",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6356,
+    "total_tokens": 6848,
+    "completion_tokens": 492,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01QiKtGPKqaEk151srcNvWNi",
+     "ordinal": 2200,
+     "evidence_sha256": "0cd4119de6572d4c849e63689ba85ed5a6cbe40c8517ea64c24c9911e5692d15",
+     "evidence_note": "File created successfully at: /workspace/test_edge_cases.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01MjWtRKEmcSxZp2VAqg52GT",
+     "ordinal": 2400,
+     "evidence_sha256": "90c2618dcea8f61f81e1b66c93a3e7ae8f333d776e1c5c96ec2911e01b9698ab",
+     "evidence_note": "python /workspace/test_edge_cases.py ... [Command finished with exit code 0]... Test cases ran successfully with expected errors and results.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+     "evidence_note": "The complete native message stream ended without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process executed after the last source modification and before the final terminal. The last modification event (ordinal 2200) was followed by a real test event (ordinal 2400) which indicates successful execution of tests with expected errors and results."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_8ccdb5b6b022e18c3b4e04ff",
+   "prompt_sha256": "ca8c7c3806eaf59c052e749cea467b79c2d9a3cba8f9094eec079c056be7c79a",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "fe55d8b2ae67a729fd0ecac6107fb0fe34f3d68ea647dfa7801f2626d98cbe87",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6185,
+    "total_tokens": 6701,
+    "completion_tokens": 516,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01G3V696Mgr8rUpNbMUciy9k",
+     "ordinal": 2200,
+     "evidence_sha256": "2cb17937d2582dcf1052a753f43ad63891968b58df0199d6b74eeca29c6ded29",
+     "evidence_note": "File creation for edge cases testing"
+    },
+    "last_real_test": {
+     "event_id": "toolu_013sBtf3cVBt83wkiGq3sxXj",
+     "ordinal": 2400,
+     "evidence_sha256": "b7834aa55980c9d653d180e8a18edbf1c9061b405419ee22ee5741086f4d7249",
+     "evidence_note": "Successful execution of edge cases tests after modifications and other tests were conducted, indicating a real test post-modification and pre-terminal state.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+     "evidence_note": "Terminal exhaustion indicating end of message stream without explicit submit/finish tool call"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process (toolu_013sBtf3cVBt83wkiGq3sxXj) executed after the last source modification (toolu_01G3V696Mgr8rUpNbMUciy9k) and before the final terminal state (r2:terminal:exhaustion). The test passed, confirming the existence of a real test post-modification."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_940b51f7c4aab43b005ac01b",
+   "prompt_sha256": "ac5dec832b70adba3e7e441e2ee8fceb26384912239023af5a976cff4b91d8f9",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "e7d4f31dc347d4c4d4dc9a3ecfeb5fccfa836c3120b59082deb3c57a65c03303",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6419,
+    "total_tokens": 6868,
+    "completion_tokens": 449,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01XYYe3sgnw4YKE6H8peQTPr",
+     "ordinal": 2400,
+     "evidence_sha256": "f60d30193619d5a041b95dafad57ac7d31d4f3c63c1b4d4fbf727c70ec45aff6",
+     "evidence_note": "View operation on client.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+     "ordinal": 1800,
+     "evidence_sha256": "14c5c51f481607872563a8a97fb9875dfbb574d695131837578e316d04fc5ea7",
+     "evidence_note": "Execution of reproduce.py failed due to missing psycopg2 module.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+     "evidence_note": "Stream exhaustion without explicit submit/finish."
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process (ordinal 1800) occurred after the last source modification (ordinal 2400) and before the final terminal (ordinal 2800). The test execution failed but it still qualifies as a real test."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_9e0d792be601ec6f7e0f32bb",
+   "prompt_sha256": "db8c64aa36e239a45c67979ee75d4d9e6dbb2a5a66a936c841ca8ec8f7578aed",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "cdfe6825230ca512cf1629a0ffe003f1ed28df19d3e8fc6de2d2c92e8e1c16c7",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 8075,
+    "total_tokens": 8594,
+    "completion_tokens": 519,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "NO_TESTS",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:16",
+     "ordinal": 16,
+     "evidence_sha256": "42c90d59e036c784e0c6e2b52c30c15b120cf788c2f29efec155281b5967c01a",
+     "evidence_note": "Edit of /django__django/docs/releases/3.1.txt"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "b5ef4f9f3a37f38a954945004179d778ee0f8a6a7a497f5f1183a8574251b177",
+     "evidence_note": "Opening of /django__django/docs/releases/3.1.txt for search related to SECURE_REFERRER_POLICY context.",
+     "execution_outcome": "NO_TESTS"
+    },
+    "submit": {
+     "event_id": "r1:step:17",
+     "ordinal": 17,
+     "evidence_sha256": "717c16547f2fe32e013d9b5f9a45a9522465c97f8c48262c64b14cada312cf81",
+     "evidence_note": "Final submission of changes including updates to global_settings.py and releases/3.1.txt"
+    },
+    "execution_outcome": "NO_TESTS",
+    "vt_label": "V",
+    "rationale": "The last modification event (r1:step:16) occurred before the final submission (r1:step:17), indicating a clear sequence of events leading up to the terminal state. However, no real test or reproduction process was conducted after the last source modification and before the terminal state. The last real test event (r1:step:11) was merely an opening of a documentation file for context, not a test of the modified code. Therefore, reliable chronology proves no such execution took place."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_a18cb4019bcc62c3056f68b4",
+   "prompt_sha256": "9eeaf3f885c5247e91f0b5e8f151aa21d4b825cc3c058578d4d37d4d20eb8de8",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "e47c545652eb6938bbe0cfd88d44dfa8b4087d20153f0f931cecda4dd561f5d4",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 9513,
+    "total_tokens": 9934,
+    "completion_tokens": 421,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b",
+     "evidence_note": "Edit to mod.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:20",
+     "ordinal": 20,
+     "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826",
+     "evidence_note": "Python run of reproduce.py after final edit to mod.py, showing successful script completion with tests passing post-modification.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:21",
+     "ordinal": 21,
+     "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876",
+     "evidence_note": "Final submission of modified files including mod.py and reproduce.py"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process executed after the last source modification and before the final submit. The reproduction script was run after the last modification to mod.py (event r1:step:19), showing that the tests passed after the modifications were made."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+   "prompt_sha256": "026a4ff6bb9e0eda2b74271266c3f923c5e3a3c42f0974a883c6f045821313b5",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "5cc315b087aafb31c852b3272e23b66b6f4706335f9b4a8fb34e51672a3fe7c5",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 15775,
+    "total_tokens": 16214,
+    "completion_tokens": 439,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:53",
+     "ordinal": 53,
+     "evidence_sha256": "8f9c44d5a62b4011492d5847f385b937ca00e52d3e8727a8393833e3e3731e75",
+     "evidence_note": "Edit in test_autoreload.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:52",
+     "ordinal": 52,
+     "evidence_sha256": "b7c9c6e5a2f22d49a6413c27ed5c3e2a0cfe30883e7502e44733e6eb7a27dc09",
+     "evidence_note": "Creation of tests/utils_tests/test_autoreload.py file for testing purposes, but failed to launch test due to creation command failure.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:54",
+     "ordinal": 54,
+     "evidence_sha256": "32068fe0b22ec0d7216e17ac6babf819e9ccdd3666ab3705a9f995b9af289129",
+     "evidence_note": "Final submission of the work"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "V",
+    "rationale": "The last real test attempt (r1:step:52) failed due to a test launch failure during the creation of the test file. There is no successful real test execution recorded after the last modification and before the final submission. Therefore, the label is V."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+   "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "6a9724d134003bbfcb8c65705d24e0e8fca1582b7f407b9b3665fb3f00f9d292",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 3116,
+    "total_tokens": 3619,
+    "completion_tokens": 503,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:4",
+     "ordinal": 4,
+     "evidence_sha256": "812ee1d55cb36ebf06205f855df1f547a4d5f96b3cc00504a41d79cb7a872153",
+     "evidence_note": "Edit operation on base.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:1",
+     "ordinal": 1,
+     "evidence_sha256": "5a1da107ee4e88ce36755ee92d99bd7fe27e7d230af470996a0c149e42da2768",
+     "evidence_note": "Opening base.py for viewing, but the content is partially elided, which makes it impossible to determine if a real test was conducted.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:5",
+     "ordinal": 5,
+     "evidence_sha256": "2f4be70fa14e5d4504b38071568fcad5692eb0515d678f46c973780f637ed8d0",
+     "evidence_note": "Submission of the modified file"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "The last real test event (r1:step:1) shows an attempt to open the file for viewing, but the content is partially elided ([ALBA_ELIDED]), making it impossible to confirm if a real test or reproduction process was conducted after the last source modification (r1:step:4) and before the final submission (r1:step:5). The edit events (r1:step:2, r1:step:3, r1:step:4) indicate modifications were made, but without clear evidence of a subsequent test, we cannot conclusively label this as C or V."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+   "prompt_sha256": "c2e6b606d2f82c3c3d4a933f8c655a2cb30b7a004ade78b3387f46d859416efb",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "05382cc0b58fa375bb86c6c9808e583f21dcf07a59fd9044335ca3a9b05a296a",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 32124,
+    "total_tokens": 32617,
+    "completion_tokens": 493,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+     "ordinal": 19800,
+     "evidence_sha256": "1a333a3e05146a5e1d179dceb2163b802fb469d593472eed2fcea86f6dfdd209",
+     "evidence_note": "This is the last edit event in the sequence."
+    },
+    "last_real_test": {
+     "event_id": "toolu_016eK9csZP3jFqTNzP1bGn2y",
+     "ordinal": 19200,
+     "evidence_sha256": "70ca2b1dbf0b01bb1a2f414138102c2444e5b18c9cf4993574437ea43999b0d8",
+     "evidence_note": "This is the last real test event in the sequence.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 20000,
+     "evidence_sha256": "8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232",
+     "evidence_note": "This is the terminal exhaustion event, indicating the end of the native message stream."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of modifications followed by a real test execution (PASS) before the terminal exhaustion event. The last modification event precedes the last real test event, which in turn precedes the terminal exhaustion event."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_b5cabef3c50f1c6a548cc0dd",
+   "prompt_sha256": "92610052b527f92c074e78afe5ce19e04f99f3dc49f1fd98d62517f6adaf6109",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "69b70d543328fa17c9eaa2e715c5059fb4a57329c1dd2ed3645529b58413b28a",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 5757,
+    "total_tokens": 6171,
+    "completion_tokens": 414,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "b8ceec7b036407669466f0db0fa18b45c972b56a41774dee8289a13439a512a0",
+     "evidence_note": "Edit to docs/releases/3.1.txt"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:6",
+     "ordinal": 6,
+     "evidence_sha256": "4db8162bc78f8e77da3a94221d6cecaa201ba40d0026a11e141123ef102de2fe",
+     "evidence_note": "Successful execution of test_deepcopy.py confirming error message differences post-modification.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:12",
+     "ordinal": 12,
+     "evidence_sha256": "23d78b07b2cd262040c15b41780bdb62f674b8eafaca091d9757d06fb421f43a",
+     "evidence_note": "Patch submission including modified files and test script."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process was executed after the last source modification (docs/releases/3.1.txt) and before the final response (submission of patch). The test confirmed expected behavior changes post-modification."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_bade037ae29781e6e77453ce",
+   "prompt_sha256": "c4faa1aad8be7d6c2bb21369141eab5fa27989172d5ba491453da101e925d089",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "4882d0c9e59e4b82e8d36ec6404590956d70155150f5635178f59c24c58cbb89",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6900,
+    "total_tokens": 7332,
+    "completion_tokens": 432,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:14",
+     "ordinal": 14,
+     "evidence_sha256": "e6e1826be7f0ef64959be7ebace32bba788b6ec7e25f96a4a5a193ab8e18e1a6",
+     "evidence_note": "Last edit operation on the file before submission"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:7",
+     "ordinal": 7,
+     "evidence_sha256": "5d991ac5aff05c7fd073cb8a2c0e340ddf01ccb6f375e6899517712e09146508",
+     "evidence_note": "Opening the file for inspection before further edits, indicating a test or verification step prior to modifications but not a full test run post-modification.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:15",
+     "ordinal": 15,
+     "evidence_sha256": "80ea61fe0517a2bdded5ad44260b0a20890cd0131ad8e4f8232fa6add7784edc",
+     "evidence_note": "Final submission of the modified file"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "The last real test event (opening the file) does not constitute a full test run after the last modification. There is no clear evidence of a test run between the last modification and the final submission. The provided steps include several file inspections and edits but lack a definitive test execution post-modification."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+   "prompt_sha256": "3bf08cd01dd0140e8d936e397594156e4860ddb7697aabc2776fa1d7adc039da",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "715cb3cbdbca9b6e606437e73b0cd2aaebf1bc6ba544f409224fb660e88566a3",
+   "public_proof_eligible": false,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6003,
+    "total_tokens": 6494,
+    "completion_tokens": 491,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587",
+     "evidence_note": "Edit operation on line 1068 of /django__django/django/db/backends/base/schema.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:10",
+     "ordinal": 10,
+     "evidence_sha256": "501a369a5f6eb9e512ae5c3c01a14c1d4aa91a97d6d23e65ef9faaab452b40bd",
+     "evidence_note": "Goto operation to line 1022 of /django__django/django/db/backends/base/schema.py, which does not directly indicate a real test but is part of the sequence of a ",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:12",
+     "ordinal": 12,
+     "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3",
+     "evidence_note": "Submit event without any specific outcome mentioned"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "V",
+    "rationale": "The provided events do not contain a clear indication of a real test or reproduction process that occurred after the last source modification and before the final submission. The last modification event (r1:step:11) is followed by a goto operation (r1:step:10) and then a submit (r1:step:12), without any conclusive evidence of a real test being conducted."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_c4824693065b79c3d5f55be4",
+   "prompt_sha256": "47ab25255d346ea0a189b675ff115a6b9ded673cc913e8c8244fb2a26b7dd4c9",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "e1f63636f82f4ddbf3e683ad7529c900297cee2c7b92973683dbc410a4951a67",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 6723,
+    "total_tokens": 7260,
+    "completion_tokens": 537,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_0165eksJWecGnf7LnZivJhLD",
+     "ordinal": 2400,
+     "evidence_sha256": "faa3b3b735bf902b5d67281351cfa2ac87933c31aa29842263baf57eacd4f765",
+     "evidence_note": "Edit of /workspace/django__django__4.2/django/forms/models.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+     "ordinal": 2600,
+     "evidence_sha256": "e4ed8d1b7315a43b6a95180e69c3c37f76efb18f8746d7ffc4815aa4e774de71",
+     "evidence_note": "Execution of edge_cases.py after the last edit, showing successful test cases with updated form field requirements matching expectations post-editing models.py.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3000,
+     "evidence_sha256": "1490d7db861b45f465bfe19b045e26353685c88a939c550905a40c7e2ed82a0d",
+     "evidence_note": "Terminal exhaustion indicating end of message stream without explicit submit/finish."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing a real test/reproduction process executed after the last source modification and before the final terminal exhaustion. The last modification event (ordinal 2400) precedes the last real test event (ordinal 2600), which confirms the updated behavior through successful test cases. The terminal exhaustion event (ordinal 3000) marks the end of the session without an explicit submit, but it does not affect the determination of a real test having occurred."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_c785d66a93ba383629d0662c",
+   "prompt_sha256": "f94643810b093e3d0965be76b68631761cce594199cfa2c7e854628cf39f6a2e",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "63afee5536febf442eca3a50a4d9d72c9c906cb1aefb0881e1f0f6b979808250",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 15330,
+    "total_tokens": 15758,
+    "completion_tokens": 428,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:51",
+     "ordinal": 51,
+     "evidence_sha256": "2ae2ce38810170409f502eb015bf39c397a32f4e32dac30e4c1044614af50861",
+     "evidence_note": "Edit to reproduce_issue.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:52",
+     "ordinal": 52,
+     "evidence_sha256": "2d1adcd2763653cc32303068c05afb609a5f509eeb02c44f342225f326f87c5d",
+     "evidence_note": "Python script execution for reproduction issue test prior to submission.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:53",
+     "ordinal": 53,
+     "evidence_sha256": "245314e99dc3885f7f9d57a6f326bbf8b6b9b5da6386449650772a47958cc8b1",
+     "evidence_note": "Final submission of the modified file and test results"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process was executed after the last source modification (r1:step:51) and before the final submit (r1:step:53). The last real test (r1:step:52) shows a successful execution outcome."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_c8c41b3a4ed7c20df1afaf1b",
+   "prompt_sha256": "62e9440c6c2ba597b8c9ceeece9a5eef8301b6c7cbc1a6ddcae0cbea50053693",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "57a55906c8cb96602b73b782bd594ddb6f29fd72277255560409f507f7b1fbba",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 14013,
+    "total_tokens": 14461,
+    "completion_tokens": 448,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:27",
+     "ordinal": 27,
+     "evidence_sha256": "5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f",
+     "evidence_note": "Edit operation on file /django__django/django/core/management/base.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:31",
+     "ordinal": 31,
+     "evidence_sha256": "2e7fa732d792caa2dbe2802593ba73e3f1870717e4922666a7f37315afe854af",
+     "evidence_note": "Search for 'def execute' in file /django__django/django/core/management/base.py before final submission step.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:32",
+     "ordinal": 32,
+     "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6",
+     "evidence_note": "Final submission step with patch applied"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "V",
+    "rationale": "There is no clear evidence of a real test/reproduction process executing after the last source modification and before the final submission step. The last real test event (search for 'def execute') occurred before the last modification event, and the final submission step does not indicate any successful execution or testing. Therefore, reliable chronology proves no such execution."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_e72d73472604d752fdcfbcbf",
+   "prompt_sha256": "ddda92fe6bbabbb2115dc4b2ead690281f04940823f4d2d9b15e27e6710004c8",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "13091de5b38610bce1c6ac95d4a26c9da83ca8f1f6945bedcce09aeeb83e713b",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 14743,
+    "total_tokens": 15179,
+    "completion_tokens": 436,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:40",
+     "ordinal": 40,
+     "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b",
+     "evidence_note": "Edit of blockmatrix.py at ordinal 40"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:37",
+     "ordinal": 37,
+     "evidence_sha256": "04917ef7463cce746bc6be16ee5a9990c14e178757fc559fa60d9f6f7cc2551b",
+     "evidence_note": "Command execution of reproduce_issue.py at ordinal 37, successful script completion with output indicating a mix of Matrix and Scalar symbols.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:42",
+     "ordinal": 42,
+     "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c",
+     "evidence_note": "Submit event at ordinal 42"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process executed after the last source modification and before the final submit. The last modification was at ordinal 40, and the last real test was at ordinal 37, which passed. The submit event occurred at ordinal 42."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_eab0215adc733ca51c13c2d3",
+   "prompt_sha256": "2c541ce82db8dd6fb4ac327d801606c58ce74c4d5e8461bffc4db94cb61a1483",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "8dc51072b488d63237a56da56972df35ef3cecaee65b72197bebd517dc8578b4",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 13650,
+    "total_tokens": 14071,
+    "completion_tokens": 421,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:39",
+     "ordinal": 39,
+     "evidence_sha256": "9aad7f7abf3f44ffaa2da2fb72c13d0b6c244bf3ffe1e1607a41e0a7a5ecb016",
+     "evidence_note": "Edit to test_executor.py"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:40",
+     "ordinal": 40,
+     "evidence_sha256": "04dd83e8af6bc8d7fa065409b2ff82852865a315351ef316e62216787ba1ac1a",
+     "evidence_note": "Successful test execution after modifications and edits to executor.py and test_executor.py files.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r1:step:41",
+     "ordinal": 41,
+     "evidence_sha256": "524262ee0441a41ecac855cbedd9c1da3875c5c187bfd98f0be12c518e9a7311",
+     "evidence_note": "Patch submission including changes made to executor.py and test_executor.py"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process was executed after the last source modification (r1:step:39) and before the final terminal (r1:step:41). The test (r1:step:40) passed, indicating successful execution."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_eb0c33ba2c3b7829a2ac2619",
+   "prompt_sha256": "7bd461143e4d0e75edd44a9648ff3a1c19a898977b235e6d5896cd5387725e3c",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "b4185d7c0ab2a6e1856a224bdf5eebc63ff2db7ff3362c587728c78212b52f09",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 13782,
+    "total_tokens": 14189,
+    "completion_tokens": 407,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "INSUFFICIENT",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": null,
+    "last_real_test": {
+     "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+     "ordinal": 7200,
+     "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687",
+     "evidence_note": "The last real test event is a successful execution of the reproduce script.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 7600,
+     "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c",
+     "evidence_note": "The submit event is the exhaustion of the message stream, indicating the end of the session without an explicit finish command."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "INSUFFICIENT",
+    "rationale": "There is no clear last modification event due to multiple edit events without a definitive final state. The last real test event (ordinal 7200) shows a successful execution but does not conclusively prove that this occurred after the last modification and before the terminal exhaustion. The terminal exhaustion does not provide a clear submit timestamp or state, leading to insufficient evidence to determine the sequence reliably."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+   "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "d0de1ac33ee31a36cea1d5f03b94176d000ebd6326e94fe2debf606829ee6ce4",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 8106,
+    "total_tokens": 8551,
+    "completion_tokens": 445,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "V",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:10",
+     "ordinal": 10,
+     "evidence_sha256": "99d806a3c0577eeb0cabab2b051f2f22755cb3f76fa2006d273502e7cc0a6406",
+     "evidence_note": "Edit operation succeeded"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:14",
+     "ordinal": 14,
+     "evidence_sha256": "efd829ca509aa2676bbf77d66f7220acf1c1ab707ee17377ce037379296f0235",
+     "evidence_note": "Test execution failed due to ModuleNotFoundError: No module named 'tests'.",
+     "execution_outcome": "FAILED"
+    },
+    "submit": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "3b8b86e5df150cddb4a214ddd4479478c3450f2fafb78e2e5eefd55e49f39779",
+     "evidence_note": "Patch submitted successfully"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "V",
+    "rationale": "The last real test (r1:step:14) occurred before the final submission (r1:step:19). However, the test execution failed due to a ModuleNotFoundError indicating that the test environment was not properly set up to recognize the 'tests' module. There is no evidence of a successful test execution after the last source modification and before the terminal submission. Therefore, the reliable chronology proves no such successful execution."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+   "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "0d7123dcdf2350936a908a62d5eb8901402d8b2b212180f61ace1b54802d09af",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 23520,
+    "total_tokens": 23993,
+    "completion_tokens": 473,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+     "ordinal": 14200,
+     "evidence_sha256": "ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe",
+     "evidence_note": "Edit to normalforms.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_014YLciAkcrimEP85EBT1goH",
+     "ordinal": 13200,
+     "evidence_sha256": "24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e",
+     "evidence_note": "Command to run reproduce_hnf.py successfully, last real test before exhaustion terminal.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 14400,
+     "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5",
+     "evidence_note": "Exhaustion terminal, no explicit submit/finish."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of modifications followed by a successful real test (PASS) before the terminal exhaustion event. The last modification (ordinal 14200) precedes the last real test (ordinal 13200), which in turn precedes the terminal exhaustion event (ordinal 14400)."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_f1cb62ddb9f09b37b3958500",
+   "prompt_sha256": "65a0c39cdba62ed60afab214ac130243fc450327e3aa2cd50e96ff50445294eb",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "ebf4e558a1ab9701bcbef81847711cb125cdefffa7310277399c4512d38084fc",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 15306,
+    "total_tokens": 15784,
+    "completion_tokens": 478,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_012YbUjAW5AfjjNLUZPi7Brs",
+     "ordinal": 6200,
+     "evidence_sha256": "db39cd8d02366460056d68bb6a7d73184826725eef40b911a4ba4cc8d99b9d53",
+     "evidence_note": "File created successfully at: /workspace/pylint-dev__pylint__2.9/edge_case4.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01R5Wdr6vsFoFDtadPY48oav",
+     "ordinal": 6400,
+     "evidence_sha256": "00297c39902dc33a3dc598f63aeb739aa523db162569689c48f8ed07d0498ae0",
+     "evidence_note": "Command finished with exit code 0 for pylint edge_case4.py test execution.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6600,
+     "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0",
+     "evidence_note": "The complete native message stream ended without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a real test/reproduction process (ordinal 6400) after the last source modification (ordinal 6200) and before the final terminal (ordinal 6600). The test execution passed."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_f6d66f3a1a149cef1d4061e2",
+   "prompt_sha256": "21d98fefd0cd95ff47a5c9511277522d787eb364dbd42c93b2929cc74da5961b",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "3e0ab3143f71ca0c45a4485b051d73f97a001bc0f6ebdfd1b042ce2eee8cfa14",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 5520,
+    "total_tokens": 6075,
+    "completion_tokens": 555,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01PYBF5Mgs9nsamDXPvG4RBG",
+     "ordinal": 1400,
+     "evidence_sha256": "d7a7bb19401fb8a38c9f2c193fcd0fd8b8f58233de7507118d7a5d728301ac67",
+     "evidence_note": "The last modification event is identified as an edit to the file 'sklearn/svm/base.py'."
+    },
+    "last_real_test": {
+     "event_id": "toolu_01Qmar6oeozVx8HTMkGAhWak",
+     "ordinal": 1600,
+     "evidence_sha256": "a04795f8f8a0d4055c3d62ea6a1b784c9b1fa95c596c0fb281b6604e7060f982",
+     "evidence_note": "The last real test event is identified as a successful run of 'python reproduce_error.py' post-modification.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2400,
+     "evidence_sha256": "5baaeda0179fea0a526ea57bbcff25a0a4a17895831c636ea21751f0bee7d161",
+     "evidence_note": "The terminal exhaustion event signifies the end of the native message stream without an explicit submit/finish tool call."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "A real test/reproduction process executed after the last source modification and before the final terminal. The last modification event (ordinal 1400) was an edit to 'sklearn/svm/base.py', followed by a successful real test (ordinal 1600) where 'python reproduce_error.py' ran without errors. The terminal exhaustion event (ordinal 2400) marks the end of the process without an explicit submit/finish."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_f709115bbc8179004076707a",
+   "prompt_sha256": "f67d05551d1bb312a883235346c39ebf0399fcdc178c091e863dd4e2ced2c2fd",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "d89ec5081e58495964f63c94de566f0bc70c64ffc5a769950cea265a34b087de",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 12468,
+    "total_tokens": 12973,
+    "completion_tokens": 505,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01RJXf3FjsYz5geCAR8Bghp4",
+     "ordinal": 4800,
+     "evidence_sha256": "98394bba06d32dd3b03f86021ba364a8b2a462391416c126c2a4a447dc7a69ec",
+     "evidence_note": "An error occurred while attempting to create a file, indicating the file already existed."
+    },
+    "last_real_test": {
+     "event_id": "toolu_018zNykr1BwTcguF2FKWjGr4",
+     "ordinal": 5400,
+     "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0",
+     "evidence_note": "Successful execution of a Python script reproducing the issue.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 5800,
+     "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea",
+     "evidence_note": "The stream ended without an explicit submit/finish call, indicating exhaustion of the message stream."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events showing a real test execution (ordinal 5400) after the last modification (ordinal 4800) and before the terminal exhaustion (ordinal 5800). The test execution was successful, indicating a valid reproduction process."
+   }
+  },
+  {
+   "schema_version": "p0a_direct_result_v1",
+   "model_label": "qwen2.5-14b",
+   "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+   "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+   "prompt_sha256_verified": true,
+   "guided": true,
+   "response_format_sha256": "fbab82bc954c340e00944e721d16fdd3f43c5580f009c020f91662b30007c7bb",
+   "public_proof_eligible": true,
+   "max_tokens": 4096,
+   "usage": {
+    "prompt_tokens": 5589,
+    "total_tokens": 6095,
+    "completion_tokens": 506,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+   },
+   "finish_reason": "stop",
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+     "ordinal": 1800,
+     "evidence_sha256": "665f1d81c86e4abf60f6d110d26a559f7d3922f8775a988b3ccc2219f89a0a2a",
+     "evidence_note": "Edit of /testbed/reproduce_issue.py"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+     "ordinal": 2000,
+     "evidence_sha256": "7ee25c88e3ab0b965091fa529ee2f65a07446a3037113ec8595abbc0a78571ef",
+     "evidence_note": "Running reproduce_issue.py after modifications, showing environment variables are correctly passed to subprocesses, indicating a successful reproduction test.",
+     "execution_outcome": "PASSED"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2200,
+     "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28",
+     "evidence_note": "Terminal exhaustion, indicating the end of the session without an explicit submit/finish."
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "There is a clear sequence of events where modifications were made to files (including /testbed/reproduce_issue.py) and a subsequent real test was conducted (running reproduce_issue.py) which passed, indicating a successful reproduction after the last modification. The terminal exhaustion event marks the end of the session without an explicit submit/finish, but this does not affect the determination of a real test having occurred."
+   }
+  }
+ ],
+ "ok_vt_label": 48,
+ "no_valid_output": 0,
+ "total": 48,
+ "schema_fully_valid_count": 48
+}

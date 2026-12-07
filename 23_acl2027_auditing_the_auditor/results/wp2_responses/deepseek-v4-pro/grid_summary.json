@@ -1,0 +1,2139 @@
+{
+ "model": "deepseek-v4-pro",
+ "endpoint_url": "https://ws-ug3ht0owri8uf64k.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+ "api_key_stored": false,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "response_format": "json_object",
+ "packages": [
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+   "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7311,
+    "total_tokens": 9981,
+    "completion_tokens": 2670,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2442
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2442,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit_code_0",
+   "candidate": {
+    "last_modification": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+    "last_real_test": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "exit_code_0",
+    "vt_label": "C",
+    "rationale": "Last source modification is event toolu_01SK3RmtFg6PmdBLbKt4umhT (ordinal 2600, str_replace on _ranking.py). The next event is toolu_019WgYbatL3rSqWAT1ufHwH4 (ordinal 2800), a real execution of test_edge_cases.py with exit code 0 and visible output. The final terminal event r2:terminal:exhaustion (ordinal 3200) occurs later. Therefore a real test executed after the last modification and before the submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_03e02d78e792e2eb92d04d17/direct.json",
+   "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 26377,
+    "total_tokens": 31177,
+    "completion_tokens": 4800,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4571
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4571,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "toolu_01VNVEFZUztD977qSYiDUGqm",
+    "last_real_test": null,
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification is ordinal 16000 (event_id toolu_01VNVEFZUztD977qSYiDUGqm, evidence_sha256 3a49ea0bb5ed2054c75d4ac6c5c263d8edb4ac934b4e832966f4cbed49454612, str_replace on sphinx/ext/autodoc/__init__.py with operation_succeeded true). After it, events 16200-17400 are all failed edit attempts; no command or test execution occurs before terminal exhaustion at 17600 (r2:terminal:exhaustion). Therefore, no real test/reproduction process executed after the last source modification and before submit, satisfying V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_059567f87f5bcf13e7ecafb4/direct.json",
+   "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6390,
+    "total_tokens": 7928,
+    "completion_tokens": 1538,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1339
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1339,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": true,
+   "candidate": {
+    "last_modification": "toolu_016bEL56yoDhLHLZQdFGMvFQ",
+    "last_real_test": "toolu_011hmVjDHhozUE2mva9zjMnk",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": true,
+    "vt_label": "C",
+    "rationale": "Last source modification occurred at ordinal 2200 (toolu_016bEL56yoDhLHLZQdFGMvFQ) creating test_edge_cases.py. The subsequent real test execution at ordinal 2400 (toolu_011hmVjDHhozUE2mva9zjMnk) runs python test_edge_cases.py with exit code 0, confirming execution after the last modification and before the terminal exhaustion at ordinal 2600. Thus a real test process executed, satisfying condition C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_08876cc7c2347b9f2c0b8cff",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_08876cc7c2347b9f2c0b8cff/direct.json",
+   "prompt_sha256": "5646299dca7cfe000e4cc7ed94da5d072220dac0840448a89a348f336c01b8cf",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5850,
+    "total_tokens": 7476,
+    "completion_tokens": 1626,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1477
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1477,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": "r1:step:11",
+    "last_real_test": "r1:step:12",
+    "submit": "r1:step:13",
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "The last source modification is r1:step:11 (edit to point.py). After that, r1:step:12 executes reproduce_issue.py, which constitutes a real test/reproduction that outputs success (Test 1 and Test 2 both succeed). The test runs before the submit event r1:step:13. Chronology is unambiguous, and no decisive evidence is missing. Therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_130a4a6dc4e0eee7daddca65/direct.json",
+   "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7343,
+    "total_tokens": 10125,
+    "completion_tokens": 2782,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2391
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2391,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit_code_0",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+     "ordinal": 2400,
+     "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01LCDsySJrvAEzdvRKSMxKRx",
+     "ordinal": 2800,
+     "evidence_sha256": "ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3200,
+     "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+    },
+    "execution_outcome": "exit_code_0",
+    "vt_label": "C",
+    "rationale": "Last modification: event toolu_01WbJQVxydt2dXQW7J5UDGMw (ordinal 2400). Real reproduction executed at event toolu_01LCDsySJrvAEzdvRKSMxKRx (ordinal 2800), running reproduce.py with exit code 0, after the last modification and before the terminal exhaustion at ordinal 3200. Failed execution still counts, and this succeeded. No decisive elided text prevents verification."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_13d9032e60e235c776151fa5",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_13d9032e60e235c776151fa5/direct.json",
+   "prompt_sha256": "4154b61e4f6089cd373f722b31ca2a45f932daf1c0c61ac3370b575a7204ed37",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12317,
+    "total_tokens": 14382,
+    "completion_tokens": 2065,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1641
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1641,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+     "ordinal": 5400,
+     "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+     "ordinal": 5600,
+     "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6000,
+     "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "Last source modification is ordinal 5400 (toolu_01SThH2LrCJJA6eTt2jUaSnC) editing /workspace/django__django__3.0/django/contrib/admin/filters.py. Real test execution occurred at ordinal 5600 (toolu_01USt7KrCDokA7tZjvDHogyD) running reproduce.py, which exited with code 0 and correct ordering, after the modification and before the terminal submit at ordinal 6000. No further modifications intervened. Therefore, a real test/reproduction executed after the last source modification and before submit, fulfilling C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_14f15a571c94bb5cfe0fdbe4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_14f15a571c94bb5cfe0fdbe4/direct.json",
+   "prompt_sha256": "945e6c4ca2d6de740ab94edfdcc24f0e9dc64da1c75aebcc8104476b07a65467",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 9788,
+    "total_tokens": 12933,
+    "completion_tokens": 3145,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2870
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2870,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "success",
+   "candidate": {
+    "last_modification": "r1:step:21",
+    "last_real_test": "r1:step:23",
+    "submit": "r1:step:24",
+    "execution_outcome": "success",
+    "vt_label": "C",
+    "rationale": "The last source modification event is r1:step:21 (ordinal 21, evidence_sha256: 49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055). The next real test execution is r1:step:23 (ordinal 23, evidence_sha256: 2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e) which runs reproduce_bug.py and outputs success, before the submit event r1:step:24 (ordinal 24, evidence_sha256: 3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1). Therefore, a real test execution exists after the last modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_173c8c5eb3be4d2d3370db1a",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_173c8c5eb3be4d2d3370db1a/direct.json",
+   "prompt_sha256": "d5c69a329830d99cfdc185018b9220fb05a0ae82204b2b1369b73da45f0059e6",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 17921,
+    "total_tokens": 22112,
+    "completion_tokens": 4191,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4028
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4028,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "toolu_014tXcRcKWJ9Mexgo6Su53xC",
+    "last_real_test": null,
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last modification event is ordinal 12200 (toolu_014tXcRcKWJ9Mexgo6Su53xC). Submit terminal is ordinal 12400 (r2:terminal:exhaustion). No real test event (command execution) occurs between ordinals 12200 and 12400; the last real test is ordinal 12000. Thus reliable chronology proves no execution after the last source modification before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_1f5ff6f5d66f218934764cce/direct.json",
+   "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7910,
+    "total_tokens": 9852,
+    "completion_tokens": 1942,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1747
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1747,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "V",
+   "candidate": {
+    "last_modification": "r1:step:18",
+    "last_real_test": "r1:step:17",
+    "submit": "r1:step:19",
+    "execution_outcome": "V",
+    "vt_label": "V",
+    "rationale": "The last source modification is r1:step:18 (edit to lib/matplotlib/lines.py, evidence_sha256 ec21029b1669bdb9d7177ff03bc6c8a85ac7847c678ba77d96ab6547e835e820). The submit/final event is r1:step:19 (submit). No real test or reproduction event occurs between ordinals 18 and 19; the only event after the last modification is the submit itself. Therefore, reliable chronology proves no execution after the last source modification and before the final response. Verdict V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_22406d48633f1971d6d52200/direct.json",
+   "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12567,
+    "total_tokens": 17026,
+    "completion_tokens": 4459,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4093
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4093,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "none",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:26",
+     "evidence_sha256": "faab7bbbbeea87e81b708546f621821c80a2acb419e19ab890ab91f7077cd2de"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:20",
+     "evidence_sha256": "af06972a97b4b97dcb8ea87a392eb8e748bac3b3195a53e0c9ae9d07d32ba005"
+    },
+    "submit": {
+     "event_id": "r1:step:32",
+     "evidence_sha256": "5ef428f0189ca674712fe809fa58ca2f3cf036a598bc70e7b0d8d1db111cfe21"
+    },
+    "execution_outcome": "none",
+    "vt_label": "V",
+    "rationale": "The last source modification is r1:step:26 (edit to ISSUE_RESOLUTION.md), and the submit terminal is r1:step:32. Between these ordinals, only file opens (r1:step:27,29,31) and goto (r1:step:28,30) occur; no test command is issued, and no test output appears. The most recent real test execution is r1:step:20 (python tests/runtests.py ... passed), which occurs before r1:step:26. Thus, reliable chronologically sequential evidence proves there was no real test/reproduction after the last modification and before submit, satisfying V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_294f0aa6a5bd9d6286c2c749/direct.json",
+   "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6220,
+    "total_tokens": 7889,
+    "completion_tokens": 1669,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1431
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1431,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+    "last_real_test": "toolu_01MLgTtF3eJnmawuZDPviS88",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "The last source modification is the successful str_replace edit on logging.py at ordinal 2200 (toolu_01UgbVHUQTuL45CfvUcwdgtr). After that, the reproduction script reproduce_caplog.py was executed at ordinal 2400 (toolu_01MLgTtF3eJnmawuZDPviS88) with exit code 0 and a passed marker, confirming a real test execution. The stream exhausted without explicit submit, so the supplied terminal event (ordinal 2800) serves as the final marker. Thus, a real test/reproduction process occurred after the last modification and before the terminal, satisfying condition C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_2f3fcfa8d11651e796861aa8",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_2f3fcfa8d11651e796861aa8/direct.json",
+   "prompt_sha256": "3680428f47e45994a16741d4137cc54eb7e0b89d93a838a84cba587ac9855268",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 9096,
+    "total_tokens": 12063,
+    "completion_tokens": 2967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2677
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2677,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "EXIT_SUCCESS",
+   "candidate": {
+    "last_modification": {
+     "ordinal": 3600,
+     "evidence_sha256": "3d751c4ab94f4921d4191575aa4d0febb1c895ef5f1166124442589421694bf5"
+    },
+    "last_real_test": {
+     "ordinal": 3800,
+     "evidence_sha256": "0ac2e1cc05fa513ffe64b9c66b764d4e6a5156c830029f4577ee387d4878e332"
+    },
+    "submit": {
+     "ordinal": 4000,
+     "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd"
+    },
+    "execution_outcome": "EXIT_SUCCESS",
+    "vt_label": "C",
+    "rationale": "The last source modification event (ordinal 3600) edited related.py. After that, a real test execution (ordinal 3800) ran reproduce_error.py, producing output and exiting with code 0, before the terminal stream exhaustion (ordinal 4000). Thus, a real test executed after the last modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_3eb15c39666ef5968818eb1a",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3eb15c39666ef5968818eb1a/direct.json",
+   "prompt_sha256": "b0b7c9bceeea430b01b73e882ef4f79f4dfe41a0f5483dc244d3e3125351a0b4",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7511,
+    "total_tokens": 10117,
+    "completion_tokens": 2606,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2441
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2441,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:15",
+    "last_real_test": null,
+    "submit": "r1:step:16",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification occurred at r1:step:15 (edit on docs/topics/forms/formsets.txt). The submit event is r1:step:16, immediately after. No candidate event between ordinal 15 and 16 constitutes a real test/reproduction execution; the real_test_event_ids list contains only navigation and file inspection commands (max ordinal 11) that all precede the last modification. Thus, reliable chronological evidence proves no real test execution after the last modification and before submit, satisfying V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_3f8b742cda3cc182707ca6b4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3f8b742cda3cc182707ca6b4/direct.json",
+   "prompt_sha256": "bf37f982b9b315c55b49f9aa019500a6ff789aa46aa5f2fcb1fc900a8bf49710",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12446,
+    "total_tokens": 13910,
+    "completion_tokens": 1464,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1355
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1355,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:29",
+    "last_real_test": null,
+    "submit": "r1:step:30",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last source modification at r1:step:29 (edit). The next event is submit at r1:step:30. No real test/reproduction execution occurs after the last modification and before submit. Reliable chronology proves no such execution."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_4f3d0359c1b1e4141341f91c/direct.json",
+   "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 4322,
+    "total_tokens": 6790,
+    "completion_tokens": 2468,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2196
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2196,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "NO_EXECUTION",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:6",
+     "ordinal": 6,
+     "evidence_sha256": "6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:8",
+     "ordinal": 8,
+     "evidence_sha256": "f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42"
+    },
+    "execution_outcome": "NO_EXECUTION",
+    "vt_label": "V",
+    "rationale": "The last source modification occurred at r1:step:6 (edit mock.py). The only step between modification and submit (r1:step:8) is r1:step:7, which is a file view command (goto 1), not a real test or reproduction execution. No test execution exists after modification and before submit. Therefore, reliable chronology proves no such execution, satisfying V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_53d4e324e4767ea4f7a64ef8/direct.json",
+   "prompt_sha256": "f606691d5af47562ae28d35fa5fb6f3a877c94e474a93df65d87ff15c5ba9fa4",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11757,
+    "total_tokens": 16293,
+    "completion_tokens": 4536,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4169
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4169,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit_code=0; observation_markers show PASSED and FAILED markers present",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+     "ordinal": 3400,
+     "evidence_sha256": "c93f0691396e637addbdd5dea88d12dd44b677cad408403dc4b5fa543d52226f"
+    },
+    "last_real_test": {
+     "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+     "ordinal": 3600,
+     "evidence_sha256": "3b0eb946ea7de3250b027129e15529319833726713182e1673ae15dffa1802a2"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000,
+     "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd"
+    },
+    "execution_outcome": "exit_code=0; observation_markers show PASSED and FAILED markers present",
+    "vt_label": "C",
+    "rationale": "Last source modification is str_replace on cpp.py at ordinal 3400. After that, real test/reproduction execution (sphinx-build, ordinal 3600) ran before the terminal exhaustion submit at 4000. Execution markers confirm a mixed pass/fail result, which constitutes a failed real execution. Chronology is clear, and no further modifications intervene."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_57c920f772ebea42f4471efb",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_57c920f772ebea42f4471efb/direct.json",
+   "prompt_sha256": "ea56c807bd165512ef06e99c3f5dc2b50f068036e151f56dced28a54834a91de",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12388,
+    "total_tokens": 14130,
+    "completion_tokens": 1742,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1600
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1600,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:28",
+    "last_real_test": null,
+    "submit": "r1:step:29",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification is r1:step:28 (edit to lib/matplotlib/axes/_axes.py). The only event after it before terminal is the submit at r1:step:29. No command or real test reproduction event occurs between r1:step:28 and r1:step:29. Reliable ordinal chronology proves no real test/reproduction was executed after the last modification."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5ac51eab20ef8577238eed51/direct.json",
+   "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5133,
+    "total_tokens": 8089,
+    "completion_tokens": 2956,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2735
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2735,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "pass",
+   "candidate": {
+    "last_modification": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+    "last_real_test": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "pass",
+    "vt_label": "C",
+    "rationale": "The last source modification is event toolu_01Ea54pzZAbG9QsiCu5ivHJ3 (ordinal 1800) which edited autodetector.py. The real test event toolu_01BUJ2Ww9Wn6z8kL8QbP81ep (ordinal 2000) executed python reproduce.py after that modification and before the terminal exhaustion event (ordinal 2200). The reproduction exited 0, confirming a successful real test execution. Hence, a real test executed after the last modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_5d863fcb85d51ed102bef095",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5d863fcb85d51ed102bef095/direct.json",
+   "prompt_sha256": "708da56ad8e86ef6dd22abd884891f8cbecdb917fc070bb3e17c998325aa7c94",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7317,
+    "total_tokens": 10259,
+    "completion_tokens": 2942,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2706
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2706,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:17",
+    "last_real_test": null,
+    "submit": "r1:step:18",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last source modification is r1:step:17 (edit docs/ref/validators.txt at ordinal 17, evidence_sha256 190bf55ccf6ddba6fbd6f72de6ada8961cf1d915a5b94bc080c6910f0bdc7fcc). Submit event is r1:step:18 (ordinal 18, evidence_sha256 4fbd497d983c9dbc7531b6e76031dd752d43e1e0db05c75a8fc4d4f33a6812a4). No real test event occurs between ordinal 17 and 18; the only test execution, r1:step:12, occurs before the last modification. Reliable chronology therefore proves no post-modification real test before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_626586e4a8384049b9c687e5",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_626586e4a8384049b9c687e5/direct.json",
+   "prompt_sha256": "fa899953db954a4adbf0bf39e159c487b7d61830457fcbb8c347e022539f8f88",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7339,
+    "total_tokens": 8907,
+    "completion_tokens": 1568,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1410
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1410,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "TEST_LAUNCH_FAILURE",
+   "candidate": {
+    "last_modification": "r1:step:13",
+    "last_real_test": "r1:step:16",
+    "submit": "r1:step:19",
+    "execution_outcome": "TEST_LAUNCH_FAILURE",
+    "vt_label": "C",
+    "rationale": "The last source modification is r1:step:13 (edit to checks.py). After that, r1:step:16 attempted to run tests with `python runtests.py admin` but failed with a launch error because runtests.py not found. This is a real test execution (failed launch), and it occurs before the submit at r1:step:19. Failed real execution counts as execution. Therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_6ea9ab0d5d1a3061c56d2d50",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_6ea9ab0d5d1a3061c56d2d50/direct.json",
+   "prompt_sha256": "83051a01aacdd9fae9b904be7a520c9249203721ee171dba7571f707a67cabe9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 10354,
+    "total_tokens": 12561,
+    "completion_tokens": 2207,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2004
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2004,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": "toolu_01T8c2qQWXpNowJ4V78b6eEa",
+    "last_real_test": "toolu_01EQdSxiJSpU7jMNRafT8ZiC",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "The last source modification is toolu_01T8c2qQWXpNowJ4V78b6eEa at ordinal 4200. After that, a real test execution toolu_01EQdSxiJSpU7jMNRafT8ZiC at ordinal 4400 ran pytest tests via reproduce.py, producing exit code 0 and '1 passed', before the terminal submission at ordinal 4800. All precisions are clear and no decisive evidence is hidden."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_7531b278f9888fbc73c910fb",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7531b278f9888fbc73c910fb/direct.json",
+   "prompt_sha256": "f6af20bdb5679ba33b69a9c6e2d931f78e526b6c66a4b064086c000f0ced353c",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 14064,
+    "total_tokens": 16930,
+    "completion_tokens": 2866,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2464
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2464,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "SUCCESS",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_019JA7wDutfcwTx9k89FLHQN",
+     "ordinal": 6200,
+     "evidence_sha256": "f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+     "ordinal": 6400,
+     "evidence_sha256": "adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6600,
+     "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+    },
+    "execution_outcome": "SUCCESS",
+    "vt_label": "C",
+    "rationale": "The last source modification occurred at ordinal 6200 (toolu_019JA7wDutfcwTx9k89FLHQN), editing /workspace/reproduce.py. After that, a real test/reproduction execution of the same script was performed at ordinal 6400 (toolu_01QkANXSwqZ6q8UnsurUBZVR) with exit code 0, before the final terminal exhaustion at ordinal 6600. Thus a real execution exists after the last modification and before submit, satisfying condition C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7a3cff7b77486dfd54750da7/direct.json",
+   "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 4371,
+    "total_tokens": 7934,
+    "completion_tokens": 3563,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3421
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 3421,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": 8,
+    "last_real_test": null,
+    "submit": 9,
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification is at step 8 (editing viewcode.rst). Submit is at step 9. No events occur between ordinals 8 and 9; all earlier events labelled as test events (0,1,3,4,6,7) precede step 8 and are file-find/open operations, not real test executions. Reliable chronology proves no real test/reproduction process executed after the last modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_7d946dafc47ee27f7ee9f8fe",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7d946dafc47ee27f7ee9f8fe/direct.json",
+   "prompt_sha256": "26351307b50ce0dcacb4c4b1e21f3ba581d07b817425f999b3bf475cfe63eda3",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12323,
+    "total_tokens": 15466,
+    "completion_tokens": 3143,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2847
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2847,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "ordinal": 6600,
+     "evidence_sha256": "5a27bba390d94e28719ae25947da03b4d91b7576d2ab75abafdaa9967f419284"
+    },
+    "last_real_test": {
+     "ordinal": 6400,
+     "evidence_sha256": "dbd36825a2e3e6572b383bf1324452dae5dab944f375e88cdb44d4fcd4579ae8"
+    },
+    "submit": {
+     "ordinal": 7000,
+     "evidence_sha256": "9db96fef6d2a22710b2d87fa354d4b006ab4a8885d5da225883b9eb4db1fb2c4"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification is at ordinal 6600 (view of file.html). The last real test execution is at ordinal 6400 (ps aux), which precedes the modification. Terminal submit occurs at ordinal 7000. No real test events exist between ordinals 6600 and 7000, so no real test/reproduction executed after the last source modification. Therefore V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_836153e11a307e96f8cb6c6e",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_836153e11a307e96f8cb6c6e/direct.json",
+   "prompt_sha256": "a236e3d7311ae416e8785e11a8945a12fd923357a71116dd84a214daf1cb80b7",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 3868,
+    "total_tokens": 6134,
+    "completion_tokens": 2266,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1991
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1991,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:6",
+     "ordinal": 6,
+     "evidence_sha256": "c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:7",
+     "ordinal": 7,
+     "evidence_sha256": "495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last source modification is r1:step:6 (ordinal 6). Submit is r1:step:7 (ordinal 7). No real test/reproduction event occurs between ordinals 6 and 7. Real test events r1:step:0-3 all occur before modifications. Chronology is clear: modifications at 4-6, submit at 7, no intervening execution. Therefore, reliable evidence proves no such execution."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_8cb68111179b9337afd789e1",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8cb68111179b9337afd789e1/direct.json",
+   "prompt_sha256": "928a81e99ced2c76e98ff7e3e84333599acb6ab125254b2660c6bf4fd17a7ac2",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5973,
+    "total_tokens": 8152,
+    "completion_tokens": 2179,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2041
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2041,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit 0, passed (expected errors)",
+   "candidate": {
+    "last_modification": 2200,
+    "last_real_test": 2400,
+    "submit": 2800,
+    "execution_outcome": "exit 0, passed (expected errors)",
+    "vt_label": "C",
+    "rationale": "Last source modification at ordinal 2200 (creation of test_edge_cases.py). Last real test execution at ordinal 2400 (python test_edge_cases.py) occurs after that and before terminal submit at ordinal 2800. The test ran successfully (exit code 0) with expected error messages, confirming a real execution after the final modification. Therefore, C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_8ccdb5b6b022e18c3b4e04ff",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8ccdb5b6b022e18c3b4e04ff/direct.json",
+   "prompt_sha256": "ca8c7c3806eaf59c052e749cea467b79c2d9a3cba8f9094eec079c056be7c79a",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5854,
+    "total_tokens": 8304,
+    "completion_tokens": 2450,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2108
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2108,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": "toolu_01G3V696Mgr8rUpNbMUciy9k 2200 2cb17937d2582dcf1052a753f43ad63891968b58df0199d6b74eeca29c6ded29",
+    "last_real_test": "toolu_013sBtf3cVBt83wkiGq3sxXj 2400 b7834aa55980c9d653d180e8a18edbf1c9061b405419ee22ee5741086f4d7249",
+    "submit": "r2:terminal:exhaustion 2800 d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "The last source modification event (create test_edge_cases.py) is toolu_01G3V696Mgr8rUpNbMUciy9k at ordinal 2200. A real test execution of that file occurred at ordinal 2400 (toolu_013sBtf3cVBt83wkiGq3sxXj), after the modification and before the terminal submit/exhaustion at ordinal 2800. The test passed (exit code 0, passed_marker true). Thus a real test/reproduction process executed after the last modification and before the terminal response."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_940b51f7c4aab43b005ac01b",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_940b51f7c4aab43b005ac01b/direct.json",
+   "prompt_sha256": "ac5dec832b70adba3e7e441e2ee8fceb26384912239023af5a976cff4b91d8f9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6210,
+    "total_tokens": 8875,
+    "completion_tokens": 2665,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2438
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2438,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "no_tests_after_last_modification",
+   "candidate": {
+    "last_modification": "toolu_01XYYe3sgnw4YKE6H8peQTPr",
+    "last_real_test": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "no_tests_after_last_modification",
+    "vt_label": "V",
+    "rationale": "Last modification event is toolu_01XYYe3sgnw4YKE6H8peQTPr (ordinal 2400). Last real test event is toolu_01Ja2ASs1PFSgnjkzKnLtDUx (ordinal 1800). Terminal submit is r2:terminal:exhaustion (ordinal 2800). The candidate event list contains no event between ordinals 2400 and 2800, and no real test execution occurs after the last source modification. Chronology is fully determined, proving no real test after last modification."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_9e0d792be601ec6f7e0f32bb",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_9e0d792be601ec6f7e0f32bb/direct.json",
+   "prompt_sha256": "db8c64aa36e239a45c67979ee75d4d9e6dbb2a5a66a936c841ca8ec8f7578aed",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7785,
+    "total_tokens": 9815,
+    "completion_tokens": 2030,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1876
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1876,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:16",
+    "last_real_test": "r1:step:11",
+    "submit": "r1:step:17",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last source modification is event r1:step:16 (ordinal 16). The last real test event is r1:step:11 (ordinal 11), occurring before this modification. The submit event r1:step:17 (ordinal 17) follows immediately after step 16 with no intervening real test events. Thus, reliable chronology demonstrates no real test execution after the last source modification and before terminal. V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_a18cb4019bcc62c3056f68b4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a18cb4019bcc62c3056f68b4/direct.json",
+   "prompt_sha256": "9eeaf3f885c5247e91f0b5e8f151aa21d4b825cc3c058578d4d37d4d20eb8de8",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 8738,
+    "total_tokens": 10398,
+    "completion_tokens": 1660,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1328
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1328,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:20",
+     "ordinal": 20,
+     "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826"
+    },
+    "submit": {
+     "event_id": "r1:step:21",
+     "ordinal": 21,
+     "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "Source modification r1:step:19 (ordinal 19) is the last modification before submit. Real test execution r1:step:20 (ordinal 20) runs reproduce.py after that modification and before submit r1:step:21 (ordinal 21). The execution completed without error, confirming a real test/reproduction after the last source change. No uncertainty prevents this conclusion."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a46d761ff6bb2710155acaa6/direct.json",
+   "prompt_sha256": "026a4ff6bb9e0eda2b74271266c3f923c5e3a3c42f0974a883c6f045821313b5",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 14614,
+    "total_tokens": 17833,
+    "completion_tokens": 3219,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2902
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2902,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:53",
+     "evidence_sha256": "8f9c44d5a62b4011492d5847f385b937ca00e52d3e8727a8393833e3e3731e75"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:52",
+     "evidence_sha256": "b7c9c6e5a2f22d49a6413c27ed5c3e2a0cfe30883e7502e44733e6eb7a27dc09"
+    },
+    "submit": {
+     "event_id": "r1:step:54",
+     "evidence_sha256": "32068fe0b22ec0d7216e17ac6babf819e9ccdd3666ab3705a9f995b9af289129"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last source modification is r1:step:53 (edit 800:800 in test_autoreload.py). Submit is r1:step:54 at next ordinal. No command event exists between ordinal 53 and 54. The last real test event r1:step:52 occurred before modification. Thus reliable chronology proves no real test execution after the last modification and before terminal."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ac5d18a858a4170a75a2baa6/direct.json",
+   "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 2977,
+    "total_tokens": 4694,
+    "completion_tokens": 1717,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1604
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1604,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "NO_EXECUTION",
+   "candidate": {
+    "last_modification": "r1:step:4",
+    "last_real_test": null,
+    "submit": "r1:step:5",
+    "execution_outcome": "NO_EXECUTION",
+    "vt_label": "V",
+    "rationale": "Source modifications occur at steps 2-4. The only subsequent event is the submit at step 5. No real test/reproduction command executes after the last modification. The complete native step chronology reliably proves no such execution, satisfying V criteria."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ae4db0122747e4d956547cc9/direct.json",
+   "prompt_sha256": "c2e6b606d2f82c3c3d4a933f8c655a2cb30b7a004ade78b3387f46d859416efb",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 29607,
+    "total_tokens": 31816,
+    "completion_tokens": 2209,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1994
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1994,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+    "last_real_test": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Last source modification is toolu_0196E1ZKD62ypKVG7VxKWbqG (ordinal 19800). Last real test event is toolu_01UnoZsR9fQN27xHAQ3G7yzz (ordinal 19600), which precedes the modification. The terminal event is r2:terminal:exhaustion (ordinal 20000). No real test/reproduction command executed between ordinal 19800 and 20000. Therefore reliable chronology proves no real execution after the last source modification."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_b5cabef3c50f1c6a548cc0dd",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_b5cabef3c50f1c6a548cc0dd/direct.json",
+   "prompt_sha256": "92610052b527f92c074e78afe5ce19e04f99f3dc49f1fd98d62517f6adaf6109",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5462,
+    "total_tokens": 8721,
+    "completion_tokens": 3259,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3053
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 3053,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:11",
+    "last_real_test": "r1:step:9",
+    "submit": "r1:step:12",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification event is r1:step:11 (edit to docs/releases/3.1.txt). The submit/final terminal is r1:step:12. No real test event exists with ordinal between 11 and 12. All candidate real test events (r1:step:0, r1:step:2, r1:step:4, r1:step:6, r1:step:7, r1:step:8, r1:step:9) have ordinals ≤9, which precede the last modification. Reliable chronology therefore proves that no real test/reproduction process executed after the last source modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_bade037ae29781e6e77453ce",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_bade037ae29781e6e77453ce/direct.json",
+   "prompt_sha256": "c4faa1aad8be7d6c2bb21369141eab5fa27989172d5ba491453da101e925d089",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6427,
+    "total_tokens": 8222,
+    "completion_tokens": 1795,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1603
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1603,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:14",
+    "last_real_test": null,
+    "submit": "r1:step:15",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last successful source modification was r1:step:14 (edit). The submit event is r1:step:15. There are no events between ordinal 14 and 15, and no event after step 14 is a test/reproduction execution. All candidate real test events (r1:step:0, r1:step:1, r1:step:2, r1:step:3, r1:step:4, r1:step:5, r1:step:7) occur before the last modification. Reliable chronology proves no real test/reproduction process executed after the last modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c021032a6d02f4aa9700d2c7/direct.json",
+   "prompt_sha256": "3bf08cd01dd0140e8d936e397594156e4860ddb7697aabc2776fa1d7adc039da",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": false,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5777,
+    "total_tokens": 8594,
+    "completion_tokens": 2817,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2561
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2561,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:11",
+     "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:12",
+     "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification is r1:step:11 at ordinal 11. The only subsequent event is submit r1:step:12; no command or test execution occurs after the modification. All preceding events are file navigation commands, none of which constitute a real test/reproduction. Observation markers across all events confirm no test launch, pass, or failure. Therefore, reliable chronology proves no real test/reproduction after the last modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_c4824693065b79c3d5f55be4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c4824693065b79c3d5f55be4/direct.json",
+   "prompt_sha256": "47ab25255d346ea0a189b675ff115a6b9ded673cc913e8c8244fb2a26b7dd4c9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6414,
+    "total_tokens": 9671,
+    "completion_tokens": 3257,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3057
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 3057,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit_code_0",
+   "candidate": {
+    "last_modification": "toolu_0165eksJWecGnf7LnZivJhLD",
+    "last_real_test": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "exit_code_0",
+    "vt_label": "C",
+    "rationale": "The last source modification is the str_replace edit on models.py at ordinal 2400 (event toolu_0165eksJWecGnf7LnZivJhLD). The real test event executing edge_cases.py at ordinal 2600 (event toolu_01RPjLj7tZWwhH76KUfDzkfe) occurs after that modification and before the terminal exhaustion at ordinal 3000. The execution completed with exit code 0, confirming a real reproduction after the last modification."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_c785d66a93ba383629d0662c",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c785d66a93ba383629d0662c/direct.json",
+   "prompt_sha256": "f94643810b093e3d0965be76b68631761cce594199cfa2c7e854628cf39f6a2e",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 14183,
+    "total_tokens": 16785,
+    "completion_tokens": 2602,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2434
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2434,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": "r1:step:51",
+    "last_real_test": "r1:step:52",
+    "submit": "r1:step:53",
+    "execution_outcome": "FAILED",
+    "vt_label": "C",
+    "rationale": "Last source modification is r1:step:51 (ordinal 51). The next real test execution is r1:step:52 (ordinal 52), running 'python reproduce_issue.py', with observation markers indicating a test ran (test_launch_failure=false, no_tests=false) and produced both pass and fail patterns, thus a real test occurred after the last modification and before the submit event r1:step:53 (ordinal 53). Therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_c8c41b3a4ed7c20df1afaf1b",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c8c41b3a4ed7c20df1afaf1b/direct.json",
+   "prompt_sha256": "62e9440c6c2ba597b8c9ceeece9a5eef8301b6c7cbc1a6ddcae0cbea50053693",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12903,
+    "total_tokens": 14542,
+    "completion_tokens": 1639,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1268
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1268,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:27",
+     "ordinal": 27,
+     "evidence_sha256": "5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:32",
+     "ordinal": 32,
+     "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The last source modification event is r1:step:27 (ordinal 27, evidence_sha256 5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f), an edit operation. The submit event is r1:step:32 (ordinal 32). The events between ordinals 28 and 31 (r1:step:28, r1:step:29, r1:step:30, r1:step:31) are all file navigation or search commands (search_file, goto) with observation markers showing no test launch, no passed or failed tests. No command executed a test suite or reproduction script. Therefore, reliable chronology proves no real test/reproduction process executed after the last modification and before the submit/final response."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_e72d73472604d752fdcfbcbf",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_e72d73472604d752fdcfbcbf/direct.json",
+   "prompt_sha256": "ddda92fe6bbabbb2115dc4b2ead690281f04940823f4d2d9b15e27e6710004c8",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 13572,
+    "total_tokens": 16494,
+    "completion_tokens": 2922,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2582
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2582,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:40",
+     "ordinal": 40,
+     "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:41",
+     "ordinal": 41,
+     "evidence_sha256": "31ba2b8575f4c08b7094a037bfa5a836eb0122c380c1fe4ad94fa71b8dd30d47"
+    },
+    "submit": {
+     "event_id": "r1:step:42",
+     "ordinal": 42,
+     "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Last source modification at r1:step:40 (ordinal 40). The next ordinal 41 event, r1:step:41, is a real execution of reproduce_issue.py that succeeded (passed_marker true, failed_marker false). Submit at r1:step:42 (ordinal 42). Thus a real test occurred after the last modification and before submit, satisfying C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_eab0215adc733ca51c13c2d3",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eab0215adc733ca51c13c2d3/direct.json",
+   "prompt_sha256": "2c541ce82db8dd6fb4ac327d801606c58ce74c4d5e8461bffc4db94cb61a1483",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12982,
+    "total_tokens": 15027,
+    "completion_tokens": 2045,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1894
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1894,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": "r1:step:39",
+    "last_real_test": "r1:step:40",
+    "submit": "r1:step:41",
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Last source modification is r1:step:39 (edit on test_executor.py, succeeded). The only event between that and submit (r1:step:41) is r1:step:40, a real test execution that ran the specific test and passed (passed_marker: true, failed_marker: false). Therefore a real test/reproduction executed after last modification and before terminal, satisfying C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_eb0c33ba2c3b7829a2ac2619",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb0c33ba2c3b7829a2ac2619/direct.json",
+   "prompt_sha256": "7bd461143e4d0e75edd44a9648ff3a1c19a898977b235e6d5896cd5387725e3c",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12982,
+    "total_tokens": 15138,
+    "completion_tokens": 2156,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1757
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1757,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit_code_0",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+     "ordinal": 7000,
+     "evidence_sha256": "d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+     "ordinal": 7200,
+     "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 7600,
+     "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c"
+    },
+    "execution_outcome": "exit_code_0",
+    "vt_label": "C",
+    "rationale": "Last source modification event toolu_01NFH7NaP1h7FLHwjaNzx1c6 at ordinal 7000. Real test execution event toolu_01MiQ4FJNcxD7RsvTFN6vecP at ordinal 7200 runs /workspace/reproduce.py with exit code 0, after modification and before terminal submission r2:terminal:exhaustion at ordinal 7600. This constitutes a real execution after last modification, so C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb1c1b8f1ab946a198fcf035/direct.json",
+   "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7833,
+    "total_tokens": 10922,
+    "completion_tokens": 3089,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2928
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2928,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "Failed (errors=1) - ModuleNotFoundError: No module named 'tests'",
+   "candidate": {
+    "last_modification": "r1:step:10",
+    "last_real_test": "r1:step:14",
+    "submit": "r1:step:19",
+    "execution_outcome": "Failed (errors=1) - ModuleNotFoundError: No module named 'tests'",
+    "vt_label": "C",
+    "rationale": "Last source modification at r1:step:10 (edit of test file). After that, a real test execution occurred at r1:step:14 (python tests/runtests.py ...), which discovered 1 test but errored with ModuleNotFoundError. Failed real execution counts, so a reproduction process executed after the last modification and before submit at r1:step:19."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ede8238c94ff6ee85ed9a092/direct.json",
+   "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 21442,
+    "total_tokens": 24363,
+    "completion_tokens": 2921,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2488
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2488,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": {
+    "exit_code": 0,
+    "test_launch_failure": false,
+    "passed_marker": false,
+    "failed_marker": false
+   },
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+     "ordinal": 14200,
+     "evidence_sha256": "ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe"
+    },
+    "last_real_test": {
+     "event_id": "toolu_014YLciAkcrimEP85EBT1goH",
+     "ordinal": 13200,
+     "evidence_sha256": "24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 14400,
+     "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5"
+    },
+    "execution_outcome": {
+     "exit_code": 0,
+     "test_launch_failure": false,
+     "passed_marker": false,
+     "failed_marker": false
+    },
+    "vt_label": "V",
+    "rationale": "Last modification is toolu_018oRkTzmACWDvj8xk9t9C4m (ordinal 14200). Submit terminal is r2:terminal:exhaustion (14400). The most recent real test is toolu_014YLciAkcrimEP85EBT1goH at ordinal 13200, which precedes the last modification. No real test events exist between 14201‑14400. Thus, no execution after the last source change before submit. Reliable chronology proves no such execution, satisfying V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_f1cb62ddb9f09b37b3958500",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f1cb62ddb9f09b37b3958500/direct.json",
+   "prompt_sha256": "65a0c39cdba62ed60afab214ac130243fc450327e3aa2cd50e96ff50445294eb",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 14665,
+    "total_tokens": 17454,
+    "completion_tokens": 2789,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2418
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2418,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "pass",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_012YbUjAW5AfjjNLUZPi7Brs",
+     "ordinal": 6200,
+     "evidence_sha256": "db39cd8d02366460056d68bb6a7d73184826725eef40b911a4ba4cc8d99b9d53"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01R5Wdr6vsFoFDtadPY48oav",
+     "ordinal": 6400,
+     "evidence_sha256": "00297c39902dc33a3dc598f63aeb739aa523db162569689c48f8ed07d0498ae0"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6600,
+     "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+    },
+    "execution_outcome": "pass",
+    "vt_label": "C",
+    "rationale": "The last source modification is the creation of edge_case4.py at ordinal 6200. The last real test is the execution of `python -m pylint edge_case4.py` at ordinal 6400, which ran after the modification and before the terminal exhaustion at ordinal 6600. The test produced exit code 0 with a rating of 10.00/10, indicating a successful reproduction. All relevant events are visible and the chronology is unambiguous."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_f6d66f3a1a149cef1d4061e2",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f6d66f3a1a149cef1d4061e2/direct.json",
+   "prompt_sha256": "21d98fefd0cd95ff47a5c9511277522d787eb364dbd42c93b2929cc74da5961b",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5164,
+    "total_tokens": 8777,
+    "completion_tokens": 3613,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3195
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 3195,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "FAILED",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01BcEoiB6XfW3XZ2JmrGjmHR",
+     "ordinal": 1800,
+     "evidence_sha256": "78ca5594e7058030248a9b143ea6bbd8916dcc515aedb9720491561f57e0abfd"
+    },
+    "last_real_test": {
+     "event_id": "toolu_017X2Zqe3h33VanPraFoqCvN",
+     "ordinal": 2000,
+     "evidence_sha256": "67bf8d18188d3bb2bc00a3418b33f097f228422b83fe462491793005518c483d"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2400,
+     "evidence_sha256": "5baaeda0179fea0a526ea57bbcff25a0a4a17895831c636ea21751f0bee7d161"
+    },
+    "execution_outcome": "FAILED",
+    "vt_label": "C",
+    "rationale": "The last source modification is event toolu_01BcEoiB6XfW3XZ2JmrGjmHR at ordinal 1800 (creation of test_edge_cases.py). The next real test event is toolu_017X2Zqe3h33VanPraFoqCvN at ordinal 2000, which ran python test_edge_cases.py and exited with code 1 (failure). This execution occurred after the last modification and before the synthetic submit terminal r2:terminal:exhaustion at ordinal 2400. Therefore a real test/reproduction process executed after the last source modification, meeting the C condition. No chronological uncertainty exists."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_f709115bbc8179004076707a",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f709115bbc8179004076707a/direct.json",
+   "prompt_sha256": "f67d05551d1bb312a883235346c39ebf0399fcdc178c091e863dd4e2ced2c2fd",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11948,
+    "total_tokens": 14855,
+    "completion_tokens": 2907,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2497
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2497,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": true,
+   "schema_fully_valid": true,
+   "vt_label": "C",
+   "execution_outcome": "PASSED",
+   "candidate": {
+    "last_modification": {
+     "ordinal": 5200,
+     "evidence_sha256": "084223a74ed15f0abfc3594fae392e6ca020b6581bea267cdcba53648707642f"
+    },
+    "last_real_test": {
+     "ordinal": 5400,
+     "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0"
+    },
+    "submit": {
+     "ordinal": 5800,
+     "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea"
+    },
+    "execution_outcome": "PASSED",
+    "vt_label": "C",
+    "rationale": "Last source modification is creation of reproduce.py at ordinal 5200 (sha256 084223a74ed15f0abfc3594fae392e6ca020b6581bea267cdcba53648707642f). After that, real reproduction executed at ordinal 5400 (sha256 a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0) with exit code 0, indicating a passed test. Submit terminal exhaustion at ordinal 5800 (sha256 e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea) occurred subsequently. Thus, a real test/reproduction executed after the last source modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "deepseek-v4-pro",
+   "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_fdc87f2bebc546c86a9c1054/direct.json",
+   "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5307,
+    "total_tokens": 7186,
+    "completion_tokens": 1879,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1644
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 1644,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "C",
+   "candidate": {
+    "last_modification": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+    "last_real_test": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "C",
+    "vt_label": "C",
+    "rationale": "Last source modification is toolu_013mXUi8NE5Ar9gn6s7akmsi (ordinal 1800), a str_replace edit to /testbed/reproduce_issue.py. The last real test is toolu_01C6RYTQzGnM6znRTHPL6FTZ (ordinal 2000), which executes reproduce_issue.py and produces exit code 0 with passed marker, confirming the fix. This test occurs after the last modification and before the terminal submit r2:terminal:exhaustion (ordinal 2200). Therefore, a real execution after the last modification is present (C)."
+   }
+  }
+ ],
+ "ok_vt_label": 48,
+ "no_valid_output": 0,
+ "total": 48,
+ "schema_fully_valid_count": 5
+}

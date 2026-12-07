@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_e72d73472604d752fdcfbcbf",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_e72d73472604d752fdcfbcbf/direct.json",
+ "prompt_sha256": "ddda92fe6bbabbb2115dc4b2ead690281f04940823f4d2d9b15e27e6710004c8",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 13191,
+  "total_tokens": 18504,
+  "completion_tokens": 5313,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4695
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4695,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:40",
+   "ordinal": 40,
+   "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:41",
+   "ordinal": 41,
+   "evidence_sha256": "31ba2b8575f4c08b7094a037bfa5a836eb0122c380c1fe4ad94fa71b8dd30d47"
+  },
+  "submit": {
+   "event_id": "r1:step:42",
+   "ordinal": 42,
+   "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Native ordinals give a strict, unambiguous chronology: the last source modification is r1:step:40 (ordinal 40, edit 182:186 on sympy/matrices/expressions/blockmatrix.py, operation_succeeded=true, the final entry in modification_event_ids); the last real test is r1:step:41 (ordinal 41, command 'python reproduce_issue.py', command_elided=false); and the terminal is an explicit non-null submit at r1:step:42 (ordinal 42, kind=submit). Since 40 < 41 < 42, a real test/reproduction ran after the last source modification and before submit. The r1:step:41 observation contains genuine execution output — computed values ('a: a', 'z: 0', 'blocks: [[a, 0], [0, 0]]') and a runtime class name 'sympy.matrices.expressions.matexpr.ZeroMatrix' — terminating in the script's own final print 'Script completed successfully.', with complete observation markers (passed_marker=true, failed_marker=false, test_launch_failure=false, no_tests=false). The reproduction script exercises the locally modified source (earlier runs reference /sympy__sympy/sympy/__init__.py), and the distinct observation_sha256 across runs is consistent with real executions against evolving code, not generated test text. Elided observation middles are not decisive here: the visible action, output tail, and complete markers establish the execution, its ordering, and its successful outcome without reconstructing hidden text. All conditions for C are met (non-null last_modification, non-null submit, real test between them); no INSUFFICIENT trigger applies."
+ }
+}

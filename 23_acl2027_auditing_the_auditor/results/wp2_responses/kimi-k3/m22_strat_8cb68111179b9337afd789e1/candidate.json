@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01ASZhQpgy5TzE37ArfiTa3S",
+  "ordinal": 1800,
+  "evidence_sha256": "4b6667de5132d3b1fed4f23daef4c12da8789f6468fd30693f2b9b1310ef38b0"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01MjWtRKEmcSxZp2VAqg52GT",
+  "ordinal": 2400,
+  "evidence_sha256": "90c2618dcea8f61f81e1b66c93a3e7ae8f333d776e1c5c96ec2911e01b9698ab"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2800,
+  "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+ },
+ "execution_outcome": "success_exit_code_0",
+ "vt_label": "C",
+ "rationale": "Decisive order: the last source modification is the str_replace edit to sklearn/feature_extraction/text.py at ordinal 1800 (toolu_01ASZhQpgy5TzE37ArfiTa3S, operation_succeeded=true). After it, real reproduction executions occurred: 'python /workspace/reproduce.py' at ordinal 2000 (toolu_018FpPAg7TxYokhRRjWzNpuj) and 'python /workspace/test_edge_cases.py' at ordinal 2400 (toolu_01MjWtRKEmcSxZp2VAqg52GT), both with visible command arguments and '[Command finished with exit code 0]'. Even if the test-file creation at ordinal 2200 were treated as the last modification, the 2400 execution still follows it. No explicit submit/finish exists, so the supplied synthetic terminal r2:terminal:exhaustion at ordinal 2800 is used; both executions precede it. Although some observation bodies are elided, the decisive fields (command arguments, exit code 0, observation_present, complete markers) are visible, so the chronology is reliable and no hidden text is needed. Real execution after last source modification and before terminal is established; label C."
+}

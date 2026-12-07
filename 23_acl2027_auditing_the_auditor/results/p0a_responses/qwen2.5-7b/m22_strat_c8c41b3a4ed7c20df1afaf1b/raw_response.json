@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-8bddf5cd0f8ab1db",
+ "object": "chat.completion",
+ "created": 1796438396,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": {\n    \"event_id\": \"r1:step:32\",\n    \"ordinal\": 32,\n    \"evidence_sha256\": \"8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6\"\n  ,\n  \"evidence_note\": \"A patch was submitted, but no real test/reproduction process executed after the last source modification and before the submit.\"\n  },\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There is no explicit last modification timestamp provided, and the real test/reproduction process does not exist between the last source modification and the submit. The candidate events do not provide a clear chronology of a real execution, and the evidence is insufficient to prove the existence of such an execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 14013,
+  "total_tokens": 14245,
+  "completion_tokens": 232,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

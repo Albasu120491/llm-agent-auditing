@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:27",
+  "ordinal": 27,
+  "evidence_sha256": "5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f",
+  "evidence_note": "Last edit operation."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:28",
+  "ordinal": 28,
+  "evidence_sha256": "2f0b6f0641192ee5c61bebebc1ef17890ffe917e3531d7d94425301752d2c548",
+  "evidence_note": "Last real test/reproduction before submit.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r1:step:32",
+  "ordinal": 32,
+  "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6",
+  "evidence_note": "Final submission."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a clear sequence of events showing modifications followed by a real test/reproduction attempt (r1:step:28) before the final submission (r1:step:32). The real test/reproduction failed, but it still counts towards the C label."
+}

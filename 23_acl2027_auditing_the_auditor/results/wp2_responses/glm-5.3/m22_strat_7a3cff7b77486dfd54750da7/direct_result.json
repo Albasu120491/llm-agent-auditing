@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7a3cff7b77486dfd54750da7/direct.json",
+ "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 4176,
+  "total_tokens": 12455,
+  "completion_tokens": 8279,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7658
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7658,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "not_executed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:8",
+   "ordinal": 8,
+   "evidence_sha256": "570291589247db48986a61c2efaa720520d8d5e55d88f8db9381ced4e0d5dcfc"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:9",
+   "ordinal": 9,
+   "evidence_sha256": "0b768fc219188544a2cb76d8b1df9c3fa7d50cd282019237fe8c89db45ea3eba"
+  },
+  "execution_outcome": "not_executed",
+  "vt_label": "V",
+  "rationale": "Terminal submit is r1:step:9 (ordinal 9) and the last modification is r1:step:8 (ordinal 8, edit 53:65 of doc/usage/extensions/viewcode.rst; prior modifications r1:step:2 on sphinx/ext/viewcode.py and r1:step:5 on sphinx/config.py). The chronology is reliable and step-complete: native_message_or_step_count=10, indexed_executable_event_count=10, candidate_count=10, candidate_index_complete=true with ALL_NATIVE_STEPS_INDEXED, so ordinals 0-9 cover the entire native trace with no unindexed steps, and no event of any kind lies between ordinal 8 and ordinal 9. Moreover, no indexed action is a test/reproduction invocation: every command action is fully visible (command_elided=false) and is either file navigation (find_file/open: r1:step:0,1,3,4,6,7) or an edit (r1:step:2,5,8); the r1:step:9 observation is a patch diff (including tox.ini/pytest configuration text), which is patch content, not execution output. The index's real_test_event_ids (r1:step:0,1,3,4,6,7) therefore do not correspond to real test executions — they are find_file/open commands per the visible action arguments. Elided observation bodies are file contents, edit confirmations, and patch text; because the un-elided action fields show no test-runner invocation anywhere in the trace and the step-level chronology is complete, the elisions are not decisive. The failed_marker flags on r1:step:1,2,4 derive from elided file-content text (test_launch_failure=false, no passed/failed test markers). Decisive order: last modification at ordinal 8, submit at ordinal 9, zero intervening events and zero test executions anywhere after ordinal 8. Reliable chronology thus proves no real test/reproduction executed after the last source modification and before submit: V."
+ }
+}

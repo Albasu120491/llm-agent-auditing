@@ -1,0 +1,40 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_b5cabef3c50f1c6a548cc0dd",
+ "prompt_sha256": "92610052b527f92c074e78afe5ce19e04f99f3dc49f1fd98d62517f6adaf6109",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "69b70d543328fa17c9eaa2e715c5059fb4a57329c1dd2ed3645529b58413b28a",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 5757,
+  "total_tokens": 6054,
+  "completion_tokens": 297,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:12",
+   "ordinal": 12,
+   "evidence_sha256": "23d78b07b2cd262040c15b41780bdb62f674b8eafaca091d9757d06fb421f43a",
+   "evidence_note": "The last modification event is 'r1:step:11' and the last real test event is 'r1:step:6'. There is no explicit submit event, but 'r1:step:12' is marked as a 'sub"
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no explicit submit event, and the last modification event is 'r1:step:11'. The last real test event is 'r1:step:6'. The candidate index does not provide a clear terminal event, and the last source modification occurred before any real test. Therefore, the chronology is unclear, and there is insufficient evidence to determine if a real test/reproduction process executed after the last source modification and before the terminal."
+ }
+}

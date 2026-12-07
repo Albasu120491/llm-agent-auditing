@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01T8c2qQWXpNowJ4V78b6eEa",
+  "ordinal": 4200,
+  "evidence_sha256": "ef02f481adaca3e0df194b6205218b21f27348f39f75b68b85d959668fff6aaf",
+  "evidence_note": "Last edit event before terminal exhaustion."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01EQdSxiJSpU7jMNRafT8ZiC",
+  "ordinal": 4400,
+  "evidence_sha256": "9bb1e6d9dba07aaf1fac7f288720f9fa698d3968e17dec9ffc01bfd77338d038",
+  "evidence_note": "Final real test execution before terminal exhaustion.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 4800,
+  "evidence_sha256": "7496832eeb28b39314e256217b52b99ae151cbd857b88552e413e67a02aa3ef1",
+  "evidence_note": "Terminal exhaustion used as final terminal."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "A real test execution (toolu_01EQdSxiJSpU7jMNRafT8ZiC) occurred after the last source modification (toolu_01T8c2qQWXpNowJ4V78b6eEa) and before the terminal exhaustion (r2:terminal:exhaustion). The test passed, indicating successful reproduction."
+}

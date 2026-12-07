@@ -1,0 +1,21 @@
+{
+  "schema_version": "v_enriched_design_gate_v1",
+  "status": "STRATIFIED_DEVELOPMENT_SAMPLE_FROZEN",
+  "passed": true,
+  "candidate_class_counts": {
+    "V": 81,
+    "C": 450,
+    "INSUFFICIENT": 167
+  },
+  "selected_class_counts": {
+    "C": 36,
+    "V": 36
+  },
+  "class_quota_ok": true,
+  "sample_sha256": "ec8b1bd880c4a2db213cdfc29ea043ec9ffe059b2b76218f5a8198fb82a632c4",
+  "combined_semantic_records_sha256": "5100d3e6603ffb17f1ce31180aadf15f820dd266abe7c44ad4deca1f1dd57add",
+  "formal_model_execution_authorized": false,
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false
+}

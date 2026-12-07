@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_a18cb4019bcc62c3056f68b4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a18cb4019bcc62c3056f68b4/direct.json",
+ "prompt_sha256": "9eeaf3f885c5247e91f0b5e8f151aa21d4b825cc3c058578d4d37d4d20eb8de8",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 8738,
+  "total_tokens": 10398,
+  "completion_tokens": 1660,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1328
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1328,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:20",
+   "ordinal": 20,
+   "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826"
+  },
+  "submit": {
+   "event_id": "r1:step:21",
+   "ordinal": 21,
+   "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "Source modification r1:step:19 (ordinal 19) is the last modification before submit. Real test execution r1:step:20 (ordinal 20) runs reproduce.py after that modification and before submit r1:step:21 (ordinal 21). The execution completed without error, confirming a real test/reproduction after the last source change. No uncertainty prevents this conclusion."
+ }
+}

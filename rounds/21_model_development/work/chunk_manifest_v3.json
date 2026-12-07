@@ -1,0 +1,13 @@
+{
+  "schema_version": "model_development_chunk_manifest_v3",
+  "count": 676,
+  "smoke_blind_package_id": "m21_strat_10ce794d862cd381b75a19e1",
+  "smoke_chunk_sha256": "24c17582fdf3f30f582da078256ac2b446ab252b47ed4e367d3d49aeb8be4de5",
+  "smoke_prompt_sha256": "b0f3ac5bbf64010e794c4dc83a20c450809e667cfdb973f893babd7d3d0a1be3",
+  "input_manifest_sha256": "376daacf08a2e818008026ec064b6a423690e0c51610c8b85f687b0a919a7b68",
+  "implementation_sha256": "5af635a15a2b56f0e610c851fb17bcc27dbbc19d0a3c06f1eb5035c656f1fc8c",
+  "common_sha256": "a9a2bd7b80d01cfb6aa3a9e4188719626c31420181cdfccf656c43b5bad6c310",
+  "supersedes_v1_reason": "v1 omitted chunk_sha256 from the prompt and remapped native R2 ordinals",
+  "supersedes_v2_reason": "v2 prescribed five keys; v3 explicitly requires top-level chunk_sha256 as a sixth key",
+  "icml_ready": false
+}

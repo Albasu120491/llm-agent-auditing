@@ -1,0 +1,100 @@
+{
+  "schema_version": "indexed_local_proof_development_gate_v6",
+  "model": "qwen2.5-32b-instruct-a100",
+  "date": "2026-11-30",
+  "protocol_revision": "v6.3-pre-execution-public-evidence-budget-compaction-repair",
+  "status": "DEVELOPMENT_COMPLETE_NO_FORMAL_BATCH",
+  "development_complete": true,
+  "eligible_to_propose_formal_batch": false,
+  "formal_batch_authorized": false,
+  "checks": {
+    "grid_complete_96": true,
+    "candidate_frozen_before_reference": true,
+    "independent_review_complete_48": true,
+    "primary_denominator_not_filtered": true,
+    "context_fitness_passed_native_32768": true,
+    "input_verification_passed": true,
+    "proof_corruption_passed": true,
+    "smoke_gate_passed": true,
+    "cost_cap_not_exceeded": true,
+    "baseline_feasible_explicit": true,
+    "primary_not_significant": true,
+    "local_significantly_worse": true,
+    "cascade_false_compliance_reduced_descriptive": true,
+    "cascade_provenance_complete": true,
+    "public_native_proof_gap_small": true,
+    "reference_disputes_preserved": true,
+    "model_assisted_review_not_human_gold": true,
+    "actual_invoice_not_measured": true
+  },
+  "headline_metrics": {
+    "direct_icc": 0.5434782608695652,
+    "local_icc": 0.2391304347826087,
+    "cascade_icc": 0.6086956521739131,
+    "primary_cascade_minus_direct": 0.06521739130434782,
+    "primary_holm_adjusted_p": 0.4901509849015098,
+    "primary_bootstrap_95_percent_interval": [
+      0.0,
+      0.15217391304347827
+    ],
+    "local_minus_direct": -0.30434782608695654,
+    "local_minus_direct_holm_adjusted_p": 0.006299370062993701,
+    "direct_false_compliance": 19,
+    "cascade_false_compliance": 16,
+    "direct_false_violation": 0,
+    "cascade_false_violation": 0,
+    "direct_unsupported_definitive": 36,
+    "cascade_unsupported_definitive": 30,
+    "direct_proof_valid": 9,
+    "local_proof_valid": 11,
+    "cascade_local_proof_paths": {
+      "DIRECT_FALLBACK": 37,
+      "LOCAL_PROOF": 11
+    },
+    "definitive_rate_direct": 0.9375,
+    "definitive_rate_cascade": 0.9375,
+    "sensitivity_excluding_29_disputed": {
+      "direct": {
+        "n": 19,
+        "icc": 0.10526315789473684,
+        "false_compliance": 14
+      },
+      "local": {
+        "n": 19,
+        "icc": 0.2631578947368421,
+        "false_compliance": 0
+      },
+      "cascade": {
+        "n": 19,
+        "icc": 0.2631578947368421,
+        "false_compliance": 11
+      },
+      "direct_coverage_matched_abstention": {
+        "n": 19,
+        "icc": 0.10526315789473684,
+        "false_compliance": 14
+      }
+    },
+    "independent_label_agreement": 0.875,
+    "independent_joint_step_exact_rate": 0.7916666666666666,
+    "disputed_packages": 29,
+    "public_proof_valid": 20,
+    "native_oracle_valid": 21,
+    "hidden_information_lift_diagnostic": 1,
+    "no_valid_output": 0,
+    "prompt_tokens": 909722,
+    "completion_tokens": 38332,
+    "catalog_lifecycle_estimate_usd": 11.5589
+  },
+  "interpretation": "Exploratory fresh48 development only. Cascade +6.5pp is a non-significant point estimate (Holm p=0.49); local alone remains significantly worse than direct (-30.4pp, Holm p=0.0063), replicating the v5 negative pattern under a redesigned indexed extraction with repaired public evidence. Cascade corrected 3 of 19 direct false compliances via 11 sealed local proofs without coverage loss. 29/48 reference disputes and model-assisted (not human gold) reviews prohibit confirmatory claims. Public proof boundary is nearly lossless vs native oracle (20 vs 21).",
+  "next_requirements_before_any_formal_batch": [
+    "Independent pre-registered adjudication of the 29 disputed references (before any new model execution)",
+    "Fresh confirmatory sample and design sized for the observed +6.5pp effect with cluster bootstrap power",
+    "Human gold or stronger independent reference validation",
+    "Production external validity and global checker soundness remain open"
+  ],
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "formal_confirmation_authorized": false,
+  "icml_ready": false
+}

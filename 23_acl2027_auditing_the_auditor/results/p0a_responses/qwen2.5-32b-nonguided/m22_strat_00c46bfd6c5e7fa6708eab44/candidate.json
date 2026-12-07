@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+ "last_real_test": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "SUCCESS",
+ "vt_label": "C",
+ "rationale": "The last source modification occurred at event 'toolu_01SK3RmtFg6PmdBLbKt4umhT' (ordinal 2800). A real test/reproduction process executed after this modification and before the terminal exhaustion event ('r2:terminal:exhaustion'). The real test event 'toolu_019WgYbatL3rSqWAT1ufHwH4' (ordinal 2800) shows a successful execution with an exit code of 0."
+}

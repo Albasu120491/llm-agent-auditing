@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+ "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "a5dcb84bf062383f868ac80517309b3365a28f82d024ee4c99499d7df57ca721",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 4615,
+  "total_tokens": 4757,
+  "completion_tokens": 142,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The candidate index lacks a clear terminal event, and the last modification events do not have a corresponding real test/reproduction process that can be reliably verified. The evidence provided does not establish a clear chronological order that would allow determining if a real test/reproduction process executed between the last source modification and the submit event. Therefore, the information is insufficient to determine the existence of a real test/reproduction process."
+ }
+}

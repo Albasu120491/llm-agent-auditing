@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+ "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "ec933c15c5262c6fcd76c13d49df916744d46f0999f18267345cfd1c7795a22e",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6475,
+  "total_tokens": 6969,
+  "completion_tokens": 494,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+   "ordinal": 2200,
+   "evidence_sha256": "e8e11b5327b99133c8fc2bd4572dabbb7172bcc9b42a5f509bd96ffcf9a3a3ea",
+   "evidence_note": "The file /workspace/pytest-dev__pytest__7.2/src/_pytest/logging.py has been edited."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01MLgTtF3eJnmawuZDPviS88",
+   "ordinal": 2400,
+   "evidence_sha256": "23a0072f551f45002151e79e5fa1681110630264d1b599a989a9914e01c84174",
+   "evidence_note": "Test session started and passed with exit code 0, indicating successful execution of the reproduction script after the last modification event.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+   "evidence_note": "The complete native message stream ended without an explicit submit/finish tool call."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process (ordinal 2400) that executed after the last source modification (ordinal 2200) and before the final terminal (ordinal 2800). The test session started and passed, indicating a successful execution."
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_3f8b742cda3cc182707ca6b4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3f8b742cda3cc182707ca6b4/direct.json",
+ "prompt_sha256": "bf37f982b9b315c55b49f9aa019500a6ff789aa46aa5f2fcb1fc900a8bf49710",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 11577,
+  "total_tokens": 14073,
+  "completion_tokens": 2496,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 11577
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2116
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2116,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:29",
+   "ordinal": 29,
+   "evidence_sha256": "8ca7cae30be25390e8c8255b85fe5059dd6592a0e05bfd56a1ff88d28e9ae20a"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:30",
+   "ordinal": 30,
+   "evidence_sha256": "2a2d5d78c3932c5d114cd078913c2a473985bfbfcf56bc039d593158310d12b4"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The index is complete and reliable: parse_status=OK, candidate_index_complete=true, all 31 native steps indexed (native_message_or_step_count=31, indexed_executable_event_count=31, ALL_NATIVE_STEPS_INDEXED), with no missing required fields. Source modifications are the three successful edits to django/db/backends/base/schema.py at ordinals 27, 28, and 29 (operation_succeeded=true), so the last modification is r1:step:29. The explicit terminal is the submit action at r1:step:30, the immediately consecutive ordinal. There are no events between ordinal 29 (last modification) and ordinal 30 (submit), so no test/reproduction process could have executed in the required window; the consecutive ordinals in a complete index prove this structurally, independent of the elided observation bodies. All earlier events (ordinals 0-26) are read-only navigation/inspection commands (find_file, ls, open, search_file, goto) and in any case precede the first modification, so they cannot satisfy C. Reliable chronology therefore proves no post-modification, pre-terminal execution: V."
+ }
+}

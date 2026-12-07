@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-bacbca79ee2e1f17",
+ "object": "chat.completion",
+ "created": 1796440867,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"toolu_01Ea54pzZAbG9QsiCu5ivHJ3\",\n  \"last_real_test\": \"toolu_01BUJ2Ww9Wn6z8kL8QbP81ep\",\n  \"submit\": \"r2:terminal:exhaustion\",\n  \"execution_outcome\": \"PASS\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"The last source modification event is 'toolu_01Ea54pzZAbG9QsiCu5ivHJ3' which occurred at ordinal 1800. The last real test event is 'toolu_01BUJ2Ww9Wn6z8kL8QbP81ep' which occurred at ordinal 2000, after the last source modification and before the terminal exhaustion event 'r2:terminal:exhaustion'. The real test event indicates a successful execution with an exit code of 0.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 5372,
+  "total_tokens": 5595,
+  "completion_tokens": 223,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

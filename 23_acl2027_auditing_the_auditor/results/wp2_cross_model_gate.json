@@ -1,0 +1,25 @@
+{
+ "schema_version": "wp2_cross_model_gate_v1",
+ "date": "2026-12-01",
+ "status": "WP2_COMPLETE",
+ "checks": {
+  "models_non_qwen_count": 3,
+  "grid_complete_48x3": true,
+  "prompt_reused_frozen_v6": true,
+  "serving_params_frozen": true,
+  "candidate_freeze_sealed": true,
+  "candidate_freeze_before_reference_join": true,
+  "primary_itt_vt_label_no_normalization": true,
+  "schema_compliance_operational_reported": true,
+  "cross_model_unsupported_definitive_not_claimed_raw": true,
+  "no_model_ranking_claim": true,
+  "no_valid_output_separated": true,
+  "api_key_not_in_artifacts": true,
+  "cost_not_invoice": true,
+  "cluster_bootstrap_ci_reported": true
+ },
+ "all_checks_pass": true,
+ "headline": "Capability-dependent unsupported compliance: Qwen 79% vs frontier 10-17.4%, non-zero.",
+ "icml_ready": false,
+ "formal_confirmation_authorized": false
+}

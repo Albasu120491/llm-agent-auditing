@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_13d9032e60e235c776151fa5",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_13d9032e60e235c776151fa5/direct.json",
+ "prompt_sha256": "4154b61e4f6089cd373f722b31ca2a45f932daf1c0c61ac3370b575a7204ed37",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 11483,
+  "total_tokens": 14093,
+  "completion_tokens": 2610,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 11483
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2113
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2113,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+   "ordinal": 5400,
+   "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+   "ordinal": 5600,
+   "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6000,
+   "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive chronology is fully visible and unambiguous: the last source modification is the str_replace edit to /workspace/django__django__3.0/django/contrib/admin/filters.py at ordinal 5400 (adding ordering to field_choices/get_choices). After it, at ordinal 5600, the reproduction script was actually executed via 'cd /workspace && PYTHONPATH=/workspace python3 reproduce.py' and completed with exit code 0, printing correctly ordered choices ['Alice', 'Bob', 'Zack'] for both RelatedFieldListFilter and RelatedOnlyFieldListFilter. This is real execution evidence (a command with a concrete observation), not generated test text or a model claim, and 5400 < 5600 < 6000 places it after the last modification and before the supplied r2:terminal:exhaustion terminal. Earlier real executions of reproduce.py (ordinals 1400, 2000, 3000, 3400, 4200, 4600, 5000) failed with exit code 1 while the reproduction was being built and the bug confirmed, which would also count, but the passing run at 5600 is the decisive post-modification, pre-terminal execution. No modification event occurs after 5600, so the ordering requirement for C is satisfied."
+ }
+}

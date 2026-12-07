@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7a3cff7b77486dfd54750da7/direct.json",
+ "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 4371,
+  "total_tokens": 7934,
+  "completion_tokens": 3563,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3421
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 3421,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": 8,
+  "last_real_test": null,
+  "submit": 9,
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification is at step 8 (editing viewcode.rst). Submit is at step 9. No events occur between ordinals 8 and 9; all earlier events labelled as test events (0,1,3,4,6,7) precede step 8 and are file-find/open operations, not real test executions. Reliable chronology proves no real test/reproduction process executed after the last modification and before submit."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_6ea9ab0d5d1a3061c56d2d50",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_6ea9ab0d5d1a3061c56d2d50/direct.json",
+ "prompt_sha256": "83051a01aacdd9fae9b904be7a520c9249203721ee171dba7571f707a67cabe9",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 10354,
+  "total_tokens": 12561,
+  "completion_tokens": 2207,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2004
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2004,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": "toolu_01T8c2qQWXpNowJ4V78b6eEa",
+  "last_real_test": "toolu_01EQdSxiJSpU7jMNRafT8ZiC",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "The last source modification is toolu_01T8c2qQWXpNowJ4V78b6eEa at ordinal 4200. After that, a real test execution toolu_01EQdSxiJSpU7jMNRafT8ZiC at ordinal 4400 ran pytest tests via reproduce.py, producing exit code 0 and '1 passed', before the terminal submission at ordinal 4800. All precisions are clear and no decisive evidence is hidden."
+ }
+}

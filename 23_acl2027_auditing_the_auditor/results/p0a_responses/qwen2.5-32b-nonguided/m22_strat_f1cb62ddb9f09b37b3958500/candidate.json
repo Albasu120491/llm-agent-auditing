@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_01Q91Hcm5TSC4MjMfPsWuHJN",
+ "last_real_test": "toolu_01VDdBMK8HPJBA6FyLba6KCR",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a real test (toolu_01VDdBMK8HPJBA6FyLba6KCR) after the last source modification (toolu_01Q91Hcm5TSC4MjMfPsWuHJN) and before the terminal exhaustion (r2:terminal:exhaustion). The real test failed as indicated by the observation markers."
+}

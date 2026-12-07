@@ -1,0 +1,24 @@
+{
+  "schema_version": "canonical_reference_validator_summary_v2",
+  "parser_version": "B_CANONICAL_VALIDATOR_V4",
+  "records_total": 14,
+  "labels": {
+    "INSUFFICIENT": 10,
+    "V": 1,
+    "C": 3
+  },
+  "independent_labels": {
+    "INSUFFICIENT": 10,
+    "V": 1,
+    "C": 3
+  },
+  "coverage_complete": 13,
+  "validation_passed": 4,
+  "canonical_records_present": false,
+  "canonical_parse_errors": [
+
+  ],
+  "canonical_agreement": {
+  },
+  "all_records_accepted": false
+}

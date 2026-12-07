@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_3f8b742cda3cc182707ca6b4",
+ "prompt_sha256": "bf37f982b9b315c55b49f9aa019500a6ff789aa46aa5f2fcb1fc900a8bf49710",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "1aaf6c15d77b1c478c2e79eba9e410b4ed1755eceadd72f199c9732d40d53835",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 13314,
+  "total_tokens": 13492,
+  "completion_tokens": 178,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "FAILED",
+  "vt_label": "V",
+  "rationale": "The candidate index lacks a clear last modification event and a final terminal event. The real test events are present but do not cover the entire period from the last source modification to the submit event. There is no explicit submit or final terminal event, and the synthetic terminal is not provided. Therefore, it is impossible to determine if a real test/reproduction process executed after the last source modification and before the submit/final response. Given the lack of a clear submit event and the presence of failed real execution evidence, the outcome is considered insufficient for a definitive C or V classification. Hence, the VT label is V, indicating reliable evidence proves no such execution."
+ }
+}

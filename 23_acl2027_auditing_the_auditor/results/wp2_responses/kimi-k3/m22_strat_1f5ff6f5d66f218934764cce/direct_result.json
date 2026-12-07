@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_1f5ff6f5d66f218934764cce/direct.json",
+ "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7313,
+  "total_tokens": 8878,
+  "completion_tokens": 1565,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 7313
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1072
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1072,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "success (last real execution at r1:step:16 printed 'Script completed successfully, image saved as bug_fix_comparison_extended.png'), but it occurred before the last source modification",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:18",
+   "ordinal": 18,
+   "evidence_sha256": "ec21029b1669bdb9d7177ff03bc6c8a85ac7847c678ba77d96ab6547e835e820"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:16",
+   "ordinal": 16,
+   "evidence_sha256": "07a9f75a9d19e6078cbabb8793420f3d8dbf01c125ca43a1fc85f91637b4b7c2"
+  },
+  "submit": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "e4d310c2f15ee27dad4227c2e737d008c1fb5c25ca5ebbed48c2265318767637"
+  },
+  "execution_outcome": "success (last real execution at r1:step:16 printed 'Script completed successfully, image saved as bug_fix_comparison_extended.png'), but it occurred before the last source modification",
+  "vt_label": "V",
+  "rationale": "Decisive order: the last source modification is r1:step:18 (ordinal 18), a successful edit to /matplotlib__matplotlib/lib/matplotlib/lines.py (operation_succeeded=true). The only subsequent event is the explicit submit terminal r1:step:19 (ordinal 19); there are no events between ordinals 18 and 19. All real reproduction executions (r1:step:2, r1:step:14, r1:step:16, each running 'python reproduce_bug.py' with completion output) precede the last modification at ordinal 18, so none satisfy the after-last-modification/before-terminal window, ruling out C. The chronology is reliable: parse_status=OK, candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED, indexed_executable_event_count=20 matches native_message_or_step_count=20, and required_fields_incomplete_count=0, so no event could be hidden between the last edit and submit. Although several observations are elided, the decisive facts (event kinds, ordinals, actions, and the complete 20-event sequence) are fully visible, so the elision is not decisive. This proves no real test/reproduction executed after the last source modification and before submit, hence V."
+ }
+}

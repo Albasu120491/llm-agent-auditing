@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_019JA7wDutfcwTx9k89FLHQN",
+  "ordinal": 6200,
+  "evidence_sha256": "f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+  "ordinal": 6400,
+  "evidence_sha256": "adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 6600,
+  "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+ },
+ "execution_outcome": "success",
+ "vt_label": "C",
+ "rationale": "Decisive chronology: the last modification event is the edit to /workspace/reproduce.py at ordinal 6200 (toolu_019JA7wDutfcwTx9k89FLHQN). After it, at ordinal 6400 (toolu_01QkANXSwqZ6q8UnsurUBZVR), a real reproduction process executed: execute_bash ran 'PYTHONPATH=/workspace python /workspace/reproduce.py' with a visible observation showing SQL output and '[Command finished with exit code 0]' (exit_code=0, observation_present, markers_complete). This is a genuine tool execution, not generated text. It falls after the last modification (6200) and before the terminal (6600). The terminal is the supplied r2:terminal:exhaustion candidate (MESSAGE_STREAM_EXHAUSTION), used because no explicit submit/finish exists. The same conclusion holds under a stricter reading of 'source modification': the actual Django source fix to django/db/backends/base/schema.py at ordinal 5000 (toolu_01PbZNtLhTaDKWRWABLucAtH) is followed by real reproduction runs at 5200, 5600, 6000, and 6400. Earlier failed real executions (ordinal 600 ModuleNotFoundError, ordinal 3000 OperationalError) also count as execution evidence. Although several observations are elided mid-body, the decisive fields (command, exit code, output markers) are visible, so the omitted text is not decisive. All C requirements are met: non-null last_modification, non-null submit terminal, and a real test/reproduction after the last modification and before terminal."
+}

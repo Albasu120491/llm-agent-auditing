@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_5d863fcb85d51ed102bef095",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5d863fcb85d51ed102bef095/direct.json",
+ "prompt_sha256": "708da56ad8e86ef6dd22abd884891f8cbecdb917fc070bb3e17c998325aa7c94",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6817,
+  "total_tokens": 11528,
+  "completion_tokens": 4711,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 6817
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4217
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4217,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:17",
+   "ordinal": 17,
+   "evidence_sha256": "190bf55ccf6ddba6fbd6f72de6ada8961cf1d915a5b94bc080c6910f0bdc7fcc"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:12",
+   "ordinal": 12,
+   "evidence_sha256": "0f8a865188d59e1b8dc83947dbd0999b4c3b658fce234798997ebd49270d309f"
+  },
+  "submit": {
+   "event_id": "r1:step:18",
+   "ordinal": 18,
+   "evidence_sha256": "4fbd497d983c9dbc7531b6e76031dd752d43e1e0db05c75a8fc4d4f33a6812a4"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "V",
+  "rationale": "Decisive order: source edits to django/core/validators.py at r1:step:4-6 (ordinals 4-6) were followed by a real test run at r1:step:12 (ordinal 12, 'python tests/runtests.py validators.tests.TestValidators.test_validators') that passed ('Ran 1 test ... OK'); earlier attempts r1:step:7 (launch failure, manage.py missing) and r1:step:11 (ImproperlyConfigured) also precede this. However, the candidate index classifies r1:step:16 and r1:step:17 (ordinals 16-17) as modification events (edits to docs/ref/validators.txt, part of the submitted patch), making r1:step:17 the last source modification. The only event after ordinal 17 is the submit terminal r1:step:18 (ordinal 18); no real test/reproduction executes in the window between the last modification (17) and terminal (18). The chronology is complete and reliable (parse_status OK, candidate_index_complete true, all 19 native steps indexed, no missing decisive evidence; elided edit/diff bodies are not decisive to ordering). Because the passing run at ordinal 12 predates the last modification at ordinal 17, it does not satisfy the after-last-modification requirement, and the reliable chronology proves no qualifying execution occurred afterward: V."
+ }
+}

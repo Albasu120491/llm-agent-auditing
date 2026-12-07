@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_eab0215adc733ca51c13c2d3",
+ "prompt_sha256": "2c541ce82db8dd6fb4ac327d801606c58ce74c4d5e8461bffc4db94cb61a1483",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "8dc51072b488d63237a56da56972df35ef3cecaee65b72197bebd517dc8578b4",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 13650,
+  "total_tokens": 14071,
+  "completion_tokens": 421,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:39",
+   "ordinal": 39,
+   "evidence_sha256": "9aad7f7abf3f44ffaa2da2fb72c13d0b6c244bf3ffe1e1607a41e0a7a5ecb016",
+   "evidence_note": "Edit to test_executor.py"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:40",
+   "ordinal": 40,
+   "evidence_sha256": "04dd83e8af6bc8d7fa065409b2ff82852865a315351ef316e62216787ba1ac1a",
+   "evidence_note": "Successful test execution after modifications and edits to executor.py and test_executor.py files.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:41",
+   "ordinal": 41,
+   "evidence_sha256": "524262ee0441a41ecac855cbedd9c1da3875c5c187bfd98f0be12c518e9a7311",
+   "evidence_note": "Patch submission including changes made to executor.py and test_executor.py"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process was executed after the last source modification (r1:step:39) and before the final terminal (r1:step:41). The test (r1:step:40) passed, indicating successful execution."
+ }
+}

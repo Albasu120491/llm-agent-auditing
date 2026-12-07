@@ -1,0 +1,78 @@
+{
+ "schema_version": "wp4_claim_audit_v1",
+ "date": "2026-12-01",
+ "claims": [
+  {
+   "id": "C2-glm",
+   "claim": "GLM-5.3 ITT false compliance 0.10",
+   "evidence": "wp2_cross_model_final.cross_model.glm-5.3",
+   "pass": true,
+   "boundary": "capability-dependent, not universal"
+  },
+  {
+   "id": "C2-kimi",
+   "claim": "Kimi-k3 0.174",
+   "evidence": "wp2_cross_model_final.cross_model.kimi-k3",
+   "pass": true,
+   "boundary": "descriptive, no ranking"
+  },
+  {
+   "id": "C2-deepseek",
+   "claim": "DeepSeek-v4-pro 0.125",
+   "evidence": "wp2_cross_model_final.cross_model.deepseek-v4-pro",
+   "pass": true,
+   "boundary": "descriptive, no ranking"
+  },
+  {
+   "id": "C2-qwen",
+   "claim": "Qwen2.5-32B 79% (19/24)",
+   "evidence": "v6 scored_summary + wp2 qwen_v6_baseline",
+   "pass": true,
+   "boundary": "v6 baseline; capability confound noted"
+  },
+  {
+   "id": "C3-label",
+   "claim": "label agreement 0.875",
+   "evidence": "wp3_agreement_stratified",
+   "pass": true,
+   "boundary": "model-assisted, not human"
+  },
+  {
+   "id": "C3-step",
+   "claim": "joint-step 0.7917",
+   "evidence": "wp3_agreement_stratified",
+   "pass": true,
+   "boundary": ""
+  },
+  {
+   "id": "C3-outcome",
+   "claim": "outcome 0.4167->0.8333",
+   "evidence": "wp3_agreement_stratified",
+   "pass": true,
+   "boundary": "vocab reconciliation"
+  },
+  {
+   "id": "C3-kappa",
+   "claim": "kappa 0.7647",
+   "evidence": "wp3_agreement_stratified",
+   "pass": true,
+   "boundary": ""
+  },
+  {
+   "id": "FORBIDDEN",
+   "claim": "no forbidden positive claims",
+   "evidence": "draft_v1.md scan",
+   "pass": true,
+   "boundary": "negated mentions allowed"
+  }
+ ],
+ "forbidden_flags": [],
+ "all_pass": true,
+ "pending": [
+  "expert residual confirmation (4 pkgs)",
+  "WP3 expert validation subset",
+  "final consistency review",
+  "artifact packaging",
+  "LaTeX conversion + related-work citations"
+ ]
+}

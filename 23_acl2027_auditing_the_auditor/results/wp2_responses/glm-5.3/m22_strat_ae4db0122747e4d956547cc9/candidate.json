@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+ "last_real_test": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "failed",
+ "vt_label": "V",
+ "rationale": "The last source modification is toolu_0196E1ZKD62ypKVG7VxKWbqG at ordinal 19800 (str_replace on django/db/models/sql/where.py, operation_succeeded=true). The supplied terminal is r2:terminal:exhaustion at ordinal 20000 (MESSAGE_STREAM_EXHAUSTION; no explicit submit/finish exists, so the exhaustion candidate is used). The last real test execution is toolu_01UnoZsR9fQN27xHAQ3G7yzz at ordinal 19600 (python3 /workspace/reproduce.py, exit_code=0, failed_marker=true), which occurs BEFORE the last modification. Between ordinal 19800 and ordinal 20000 there are no candidate events of any kind. The index is complete (candidate_index_complete=true) and all tool calls are indexed (noncandidate_content_policy=ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED), so no test-execution tool call can exist in the post-modification, pre-terminal window. The chronology is reliable and proves no real test/reproduction executed after the last source modification and before the terminal. The last test's outcome (exit_code 0 with failed_marker=true) is noted but does not affect the label since it precedes the last modification."
+}

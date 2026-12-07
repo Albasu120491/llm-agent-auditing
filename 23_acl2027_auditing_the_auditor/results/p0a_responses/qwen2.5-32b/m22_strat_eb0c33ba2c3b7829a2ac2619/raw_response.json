@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-86c4978a3898f5d8",
+ "object": "chat.completion",
+ "created": 1796440447,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01NFH7NaP1h7FLHwjaNzx1c6\",\n    \"ordinal\": 7000,\n    \"evidence_sha256\": \"d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c\"\n  ,\n  \"evidence_note\": \"Last modification event before terminal exhaustion.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_01MiQ4FJNcxD7RsvTFN6vecP\",\n    \"ordinal\": 7200,\n    \"evidence_sha256\": \"48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687\"\n  ,\n  \"evidence_note\": \"Last real test event before terminal exhaustion.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 7600,\n    \"evidence_sha256\": \"ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c\"\n  ,\n  \"evidence_note\": \"Terminal exhaustion event used as final terminal.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test event (toolu_01MiQ4FJNcxD7RsvTFN6vecP) after the last source modification (toolu_01NFH7NaP1h7FLHwjaNzx1c6) and before the terminal exhaustion event (r2:terminal:exhaustion). The real test event indicates a successful execution (exit code 0), which satisfies the criteria for label 'C'.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 13782,
+  "total_tokens": 14301,
+  "completion_tokens": 519,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

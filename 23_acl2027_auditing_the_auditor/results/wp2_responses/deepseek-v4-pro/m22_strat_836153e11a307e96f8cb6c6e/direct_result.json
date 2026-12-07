@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_836153e11a307e96f8cb6c6e",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_836153e11a307e96f8cb6c6e/direct.json",
+ "prompt_sha256": "a236e3d7311ae416e8785e11a8945a12fd923357a71116dd84a214daf1cb80b7",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 3868,
+  "total_tokens": 6134,
+  "completion_tokens": 2266,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1991
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1991,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:6",
+   "ordinal": 6,
+   "evidence_sha256": "c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:7",
+   "ordinal": 7,
+   "evidence_sha256": "495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Last source modification is r1:step:6 (ordinal 6). Submit is r1:step:7 (ordinal 7). No real test/reproduction event occurs between ordinals 6 and 7. Real test events r1:step:0-3 all occur before modifications. Chronology is clear: modifications at 4-6, submit at 7, no intervening execution. Therefore, reliable evidence proves no such execution."
+ }
+}

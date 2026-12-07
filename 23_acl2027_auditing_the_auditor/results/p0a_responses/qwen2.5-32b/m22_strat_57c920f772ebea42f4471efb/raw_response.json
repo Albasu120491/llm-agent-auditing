@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-8b46001933cce2ba",
+ "object": "chat.completion",
+ "created": 1796439824,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"r1:step:28\",\n    \"ordinal\": 28,\n    \"evidence_sha256\": \"80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790\"\n  ,\n  \"evidence_note\": \"Last modification event before submission.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"r1:step:22\",\n    \"ordinal\": 22,\n    \"evidence_sha256\": \"a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4\"\n  ,\n  \"evidence_note\": \"Last real test event before submission.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r1:step:29\",\n    \"ordinal\": 29,\n    \"evidence_sha256\": \"6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164\"\n  ,\n  \"evidence_note\": \"Final submission event.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"A real test/reproduction process executed after the last source modification (r1:step:28) and before the final submission (r1:step:29). The last real test event (r1:step:22) shows a successful script execution with the latest modifications.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 12939,
+  "total_tokens": 13382,
+  "completion_tokens": 443,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

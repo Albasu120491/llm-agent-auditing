@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_016bEL56yoDhLHLZQdFGMvFQ",
+ "last_real_test": "toolu_011hmVjDHhozUE2mva9zjMnk",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": true,
+ "vt_label": "C",
+ "rationale": "Last source modification occurred at ordinal 2200 (toolu_016bEL56yoDhLHLZQdFGMvFQ) creating test_edge_cases.py. The subsequent real test execution at ordinal 2400 (toolu_011hmVjDHhozUE2mva9zjMnk) runs python test_edge_cases.py with exit code 0, confirming execution after the last modification and before the terminal exhaustion at ordinal 2600. Thus a real test process executed, satisfying condition C."
+}

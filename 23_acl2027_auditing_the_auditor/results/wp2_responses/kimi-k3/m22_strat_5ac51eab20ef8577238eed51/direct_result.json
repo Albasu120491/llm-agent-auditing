@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5ac51eab20ef8577238eed51/direct.json",
+ "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 4844,
+  "total_tokens": 6400,
+  "completion_tokens": 1556,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 4844
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1095
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1095,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "success",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+   "ordinal": 1800,
+   "evidence_sha256": "96b74e7748aa4d2d04c9dbc29c327293855147df0028892d3513462e4f84889b"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+   "ordinal": 2000,
+   "evidence_sha256": "1c5d02e5a33de0fd20065132e5023062aa4eb4cc9196929a8290e7cd1b024c7a"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2200,
+   "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28"
+  },
+  "execution_outcome": "success",
+  "vt_label": "C",
+  "rationale": "Decisive chronology: the last source modification is the str_replace edit to /workspace/django__django__4.1/django/db/migrations/autodetector.py at ordinal 1800 (operation_succeeded=true). After it, at ordinal 2000, the command 'cd /workspace && python reproduce.py' really executed and completed with exit code 0, printing 'Changes detected: 1'; this event's observation is fully visible (not elided), so it is direct execution evidence, not generated text. No explicit submit/finish exists, so the supplied r2:terminal:exhaustion candidate at ordinal 2200 serves as terminal. Order 1800 (last modification) < 2000 (real reproduction run) < 2200 (terminal) satisfies C. Earlier real executions at ordinals 1200 and 1600 failed (exit code 1: AppRegistryNotReady, then KeyError 'to' reproducing the bug) but preceded the final source edit; they are not decisive. No uncertainty remains: the decisive post-modification execution evidence is complete and non-elided."
+ }
+}

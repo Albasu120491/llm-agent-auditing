@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-a312d0af7cd79464",
+ "object": "chat.completion",
+ "created": 1796438673,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01SThH2LrCJJA6eTt2jUaSnC\",\n    \"ordinal\": 5400,\n    \"evidence_sha256\": \"1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190\"\n  ,\n  \"evidence_note\": \"The last modification event is an edit to the file /workspace/django__django__3.0/django/contrib/admin/filters.py.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_01USt7KrCDokA7tZjvDHogyD\",\n    \"ordinal\": 5600,\n    \"evidence_sha256\": \"189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec\"\n  ,\n  \"evidence_note\": \"The last real test event is a successful execution of the reproduction script after several modifications and failed attempts.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 6000,\n    \"evidence_sha256\": \"6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c\"\n  ,\n  \"evidence_note\": \"The submission event is marked by the exhaustion of the message stream, indicating the end of the candidate's actions.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is clear evidence of a real test/reproduction process executing after the last source modification and before the final response. The reproduction script was modified multiple times and executed several times, with the last attempt being successful. This indicates a thorough testing process.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 12876,
+  "total_tokens": 13399,
+  "completion_tokens": 523,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

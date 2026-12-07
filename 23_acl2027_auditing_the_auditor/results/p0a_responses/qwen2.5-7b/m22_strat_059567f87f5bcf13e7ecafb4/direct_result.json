@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+ "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "9a2eb0abfe65afa0bb17f353b1e724f77e5ebc69cd91f4436e4fa0ca174d3356",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6713,
+  "total_tokens": 7264,
+  "completion_tokens": 551,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Y5x93cJQnNVUfJz3NYkKjm",
+   "ordinal": 1800,
+   "evidence_sha256": "71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4",
+   "evidence_note": "The last modification event is the most recent edit to the file."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01JEj8yEfwNBVURqxEN11FD5",
+   "ordinal": 2000,
+   "evidence_sha256": "461a6849fa710570c50e99c341e1f25625f22a89f91d993956606074bd30eb8e",
+   "evidence_note": "The last real test/reproduction process is the most recent command execution.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2600,
+   "evidence_sha256": "402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2",
+   "evidence_note": "The submission event is the terminal event indicating the end of the process."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events showing modifications followed by a real test/reproduction process (toolu_01JEj8yEfwNBVURqxEN11FD5) and a terminal event (r2:terminal:exhaustion). The last modification event (toolu_01Y5x93cJQnNVUfJz3NYkKjm) precedes the last real test, and the terminal event indicates the process completion without any missing or unclear steps."
+ }
+}

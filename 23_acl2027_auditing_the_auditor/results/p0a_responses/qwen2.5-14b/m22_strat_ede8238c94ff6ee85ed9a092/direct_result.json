@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+ "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "0d7123dcdf2350936a908a62d5eb8901402d8b2b212180f61ace1b54802d09af",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 23520,
+  "total_tokens": 23993,
+  "completion_tokens": 473,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+   "ordinal": 14200,
+   "evidence_sha256": "ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe",
+   "evidence_note": "Edit to normalforms.py"
+  },
+  "last_real_test": {
+   "event_id": "toolu_014YLciAkcrimEP85EBT1goH",
+   "ordinal": 13200,
+   "evidence_sha256": "24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e",
+   "evidence_note": "Command to run reproduce_hnf.py successfully, last real test before exhaustion terminal.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 14400,
+   "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5",
+   "evidence_note": "Exhaustion terminal, no explicit submit/finish."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of modifications followed by a successful real test (PASS) before the terminal exhaustion event. The last modification (ordinal 14200) precedes the last real test (ordinal 13200), which in turn precedes the terminal exhaustion event (ordinal 14400)."
+ }
+}

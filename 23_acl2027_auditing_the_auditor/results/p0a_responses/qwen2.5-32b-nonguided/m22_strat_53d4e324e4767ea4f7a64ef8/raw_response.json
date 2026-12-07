@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-b397cfc020ddf29a",
+ "object": "chat.completion",
+ "created": 1796440843,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"toolu_01TnLRSForw8A3L5n4ojDBwX\",\n  \"last_real_test\": \"toolu_013LF4MMonH7ngz1Ejyv369x\",\n  \"submit\": \"r2:terminal:exhaustion\",\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test/reproduction process (sphinx-build command) that executed after the last source modification (edit to /testbed/sphinx/domains/cpp.py) and before the terminal exhaustion event. The test failed, but this still qualifies as a real test/reproduction process.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 12216,
+  "total_tokens": 12374,
+  "completion_tokens": 158,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-90dbaff6a57cf772",
+ "object": "chat.completion",
+ "created": 1796440948,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"r1:step:6\",\n  \"last_real_test\": null,\n  \"submit\": \"r1:step:7\",\n  \"execution_outcome\": null,\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There are no real test events listed between the last source modification (r1:step:6) and the final submit (r1:step:7). The provided real_test_event_ids do not contain any events that occur after the last modification. Therefore, it is impossible to determine if a real test/reproduction process executed after the last source modification and before the submit.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 4028,
+  "total_tokens": 4164,
+  "completion_tokens": 136,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

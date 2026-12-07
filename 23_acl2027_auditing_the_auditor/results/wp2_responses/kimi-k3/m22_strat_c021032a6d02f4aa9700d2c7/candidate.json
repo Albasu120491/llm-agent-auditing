@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Decisive order: the last source modification is r1:step:11 (ordinal 11, a successful edit to django/db/backends/base/schema.py; the earlier edit r1:step:9 is superseded), and the explicit terminal submit is r1:step:12 (ordinal 12). The index is complete and lossless for chronology (parse_status OK, candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED, native_message_or_step_count=indexed_executable_event_count=candidate_count=13), so ordinals 11 and 12 are consecutive with no intervening candidate event. No real test/reproduction process runs after the last modification and before submit: the only post-modification event is the submit itself, and the pre-modification events r1:step:0..r1:step:10 are only search/open/goto navigation (exit_code null, no passed/failed test markers, no test launch), not executions. Elided edit bodies are not decisive because the chronology and the absence of any event between 11 and 12 are fully visible. Reliable chronology therefore proves no post-modification execution, so V; execution_outcome is null because no real test executed."
+}

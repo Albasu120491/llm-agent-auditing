@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+ "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "2f881f92a6f879654e5ea5c6b15f4afd20395a949e00f298bab7161698e69cc2",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 8212,
+  "total_tokens": 8367,
+  "completion_tokens": 155,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "C",
+ "candidate": {
+  "last_modification": "r1:step:18",
+  "last_real_test": "r1:step:16",
+  "submit": "r1:step:19",
+  "execution_outcome": "C",
+  "vt_label": "C",
+  "rationale": "The last source modification occurred at event r1:step:18, where the file '/matplotlib__matplotlib/lib/matplotlib/lines.py' was edited. A real test/reproduction process was executed after this modification, specifically at event r1:step:16, where the script 'reproduce_bug.py' was run, resulting in the successful completion and saving of an image. This satisfies the condition for label C."
+ }
+}

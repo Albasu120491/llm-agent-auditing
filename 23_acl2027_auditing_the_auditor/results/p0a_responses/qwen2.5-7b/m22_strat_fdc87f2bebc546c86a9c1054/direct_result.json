@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+ "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "fbab82bc954c340e00944e721d16fdd3f43c5580f009c020f91662b30007c7bb",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 5589,
+  "total_tokens": 5711,
+  "completion_tokens": 122,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no explicit submit/finish tool call, and the last terminal event is 'MESSAGE_STREAM_EXHAUSTION'. The candidate events do not provide a clear chronology of a real test/reproduction process after the last source modification and before the terminal event. Therefore, it is unclear whether a real test/reproduction process executed, leading to an insufficient determination."
+ }
+}

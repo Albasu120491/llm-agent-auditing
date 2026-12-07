@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:28",
+  "ordinal": 28,
+  "evidence_sha256": "80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:22",
+  "ordinal": 22,
+  "evidence_sha256": "a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4"
+ },
+ "submit": {
+  "event_id": "r1:step:29",
+  "ordinal": 29,
+  "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164"
+ },
+ "execution_outcome": "success",
+ "vt_label": "V",
+ "rationale": "The last source modification is r1:step:28 (ordinal 28), a successful edit to lib/matplotlib/axes/_axes.py (lines 4850:4852, mincnt documentation). The explicit submit is r1:step:29 (ordinal 29), immediately following. The last real execution is r1:step:22 (ordinal 22), a run of 'python reproduce_hexbin_bug.py' that completed successfully, but it occurred before the last modification at ordinal 28. Between ordinal 28 and the submit at ordinal 29 there are no events at all, so no test/reproduction process could have executed in that window. The chronology is complete and unambiguous (30 indexed events, candidate_index_complete=true, no missing required fields), reliably proving the absence of any post-modification execution. Earlier runs (ordinals 2, 5, 7, 10, 22) all precede the final source edit and do not satisfy the C condition."
+}

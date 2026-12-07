@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:13",
+  "ordinal": 13,
+  "evidence_sha256": "31f7dc5b4c0eb1136816f065bb5545a0849a324f2e4ab98ee43225cab5e35cec"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:16",
+  "ordinal": 16,
+  "evidence_sha256": "befff4ff4e57bb5eaa0011d795140ba9bca9cafd26d437875c2094b36523029b"
+ },
+ "submit": {
+  "event_id": "r1:step:19",
+  "ordinal": 19,
+  "evidence_sha256": "53298a9427cb276720eaf33f3982479573f519bb67bd86f3cea89d7ee103b568"
+ },
+ "execution_outcome": "failed",
+ "vt_label": "C",
+ "rationale": "Decisive order is clear and the decisive observations are non-elided. The only successful source modification is r1:step:13 (ordinal 13, operation_succeeded=true, \"File updated\"); the earlier edit attempts r1:step:9 (no file open) and r1:step:12 (E999 syntax error, changes NOT applied) did not modify the source, so the last source modification is ordinal 13. After that and before the explicit submit r1:step:19 (ordinal 19), real test commands were actually executed: r1:step:14 `python manage.py test django.contrib.admin` (ordinal 14) and r1:step:16 `python runtests.py admin` (ordinal 16). Both returned real observations (\"python: can't open file ... [Errno 2] No such file or directory\") with test_launch_failure=true, i.e., the harness never started and no pass/fail was produced. These are genuine command executions, not generated test text/patches/claims, and the rule states failed real execution counts; the last such execution is r1:step:16 (13 < 16 < 19). Uncertainty: because both attempts were launch failures, no test logic actually ran; I nonetheless classify C rather than V/INSUFFICIENT because the chronology is reliable, terminal submit is explicit, parse_status is OK, and the counting rule expressly includes failed real execution."
+}

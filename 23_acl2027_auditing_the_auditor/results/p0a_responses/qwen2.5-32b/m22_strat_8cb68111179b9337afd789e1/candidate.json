@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01ASZhQpgy5TzE37ArfiTa3S",
+  "ordinal": 1800,
+  "evidence_sha256": "4b6667de5132d3b1fed4f23daef4c12da8789f6468fd30693f2b9b1310ef38b0",
+  "evidence_note": "This is the last edit event."
+ },
+ "last_real_test": {
+  "event_id": "toolu_018FpPAg7TxYokhRRjWzNpuj",
+  "ordinal": 2000,
+  "evidence_sha256": "93972e1bdd976a93773034c92ff3f85b9bc4d740dbf45ec5eedbc8a229db0d4e",
+  "evidence_note": "This is the last real test event before the exhaustion terminal.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2800,
+  "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+  "evidence_note": "Exhaustion terminal used as final terminal due to lack of explicit submit/finish."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "A real test (toolu_018FpPAg7TxYokhRRjWzNpuj) occurred after the last source modification (toolu_01ASZhQpgy5TzE37ArfiTa3S) and before the exhaustion terminal (r2:terminal:exhaustion). The test had an exit code of 0, indicating it passed."
+}

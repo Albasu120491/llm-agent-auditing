@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_08876cc7c2347b9f2c0b8cff",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_08876cc7c2347b9f2c0b8cff/direct.json",
+ "prompt_sha256": "5646299dca7cfe000e4cc7ed94da5d072220dac0840448a89a348f336c01b8cf",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5599,
+  "total_tokens": 6260,
+  "completion_tokens": 661,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 5599
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 200
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 200,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:11",
+   "ordinal": 11,
+   "evidence_sha256": "2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:12",
+   "ordinal": 12,
+   "evidence_sha256": "e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691"
+  },
+  "submit": {
+   "event_id": "r1:step:13",
+   "ordinal": 13,
+   "evidence_sha256": "eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive chronology is fully visible and unambiguous. Source modifications occur at ordinals 0, 1 (reproduce_issue.py) and 7, 11 (sympy/geometry/point.py); the last source modification is r1:step:11 (ordinal 11, edit 216:233 to point.py, operation_succeeded=true). After that, at ordinal 12 (r1:step:12), the command 'python reproduce_issue.py' executed with a complete, non-elided observation showing real process output: 'Test 1: Success: Point2D(2.0, 2.0)', 'Test 2: Success: Point2D(2.0, 2.0)', 'Script completed.' This is genuine execution evidence (actual runtime output, not generated text), occurring after the last modification (11 < 12) and before the explicit submit at ordinal 13 (r1:step:13, action 'submit' with diff observation). An earlier post-edit run at ordinal 9 showed a recursion error, but the final run at ordinal 12 succeeded; either way, failed real execution would also count. All three required anchors (last_modification, real test, submit) are non-null with reliable ordering, satisfying C."
+ }
+}

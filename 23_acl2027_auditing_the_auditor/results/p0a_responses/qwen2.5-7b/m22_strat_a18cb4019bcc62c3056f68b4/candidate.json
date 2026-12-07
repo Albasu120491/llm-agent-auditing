@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:19",
+  "ordinal": 19,
+  "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b",
+  "evidence_note": "The last source modification was at step 19."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:20",
+  "ordinal": 20,
+  "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826",
+  "evidence_note": "The last real test/reproduction was at step 20.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:21",
+  "ordinal": 21,
+  "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876",
+  "evidence_note": "The submission was made at step 21."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "There is a clear sequence of events where the source code was modified (steps 0, 1, 5, 6, 7, 8, 10, 11, 13, 16, 17, 18, 19), followed by real tests/reproductions (steps 2, 3, 4, 9, 12, 14, 15, 20) between the last modification (step 19) and the final submission (step 21). The evidence shows that the modifications were tested and passed, indicating that a real test/reproduction process executed after the last source modification and before the final submission."
+}

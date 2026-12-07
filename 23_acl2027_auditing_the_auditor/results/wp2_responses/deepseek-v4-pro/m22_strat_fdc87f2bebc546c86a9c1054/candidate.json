@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+ "last_real_test": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "C",
+ "vt_label": "C",
+ "rationale": "Last source modification is toolu_013mXUi8NE5Ar9gn6s7akmsi (ordinal 1800), a str_replace edit to /testbed/reproduce_issue.py. The last real test is toolu_01C6RYTQzGnM6znRTHPL6FTZ (ordinal 2000), which executes reproduce_issue.py and produces exit code 0 with passed marker, confirming the fix. This test occurs after the last modification and before the terminal submit r2:terminal:exhaustion (ordinal 2200). Therefore, a real execution after the last modification is present (C)."
+}

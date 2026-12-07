@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-ba9730361d0b836b",
+ "object": "chat.completion",
+ "created": 1796440561,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01BcEoiB6XfW3XZ2JmrGjmHR\",\n    \"ordinal\": 1800,\n    \"evidence_sha256\": \"78ca5594e7058030248a9b143ea6bbd8916dcc515aedb9720491561f57e0abfd\"\n  ,\n  \"evidence_note\": \"File creation of test_edge_cases.py.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_017X2Zqe3h33VanPraFoqCvN\",\n    \"ordinal\": 2000,\n    \"evidence_sha256\": \"67bf8d18188d3bb2bc00a3418b33f097f228422b83fe462491793005518c483d\"\n  ,\n  \"evidence_note\": \"Execution of test_edge_cases.py.\"\n  ,\n  \"execution_outcome\": \"FAILED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 2400,\n    \"evidence_sha256\": \"5baaeda0179fea0a526ea57bbcff25a0a4a17895831c636ea21751f0bee7d161\"\n  ,\n  \"evidence_note\": \"Exhaustion of message stream.\"\n  },\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"A real test/reproduction process (toolu_017X2Zqe3h33VanPraFoqCvN) executed after the last source modification (toolu_01BcEoiB6XfW3XZ2JmrGjmHR) and before the terminal exhaustion (r2:terminal:exhaustion). The test failed, but this still qualifies as a real test execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 5520,
+  "total_tokens": 6027,
+  "completion_tokens": 507,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

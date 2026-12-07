@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_6ea9ab0d5d1a3061c56d2d50",
+ "prompt_sha256": "83051a01aacdd9fae9b904be7a520c9249203721ee171dba7571f707a67cabe9",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "15254097325df9a2beecb43ba48b86c62d034b02e9a52585be4917f886f01748",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 10946,
+  "total_tokens": 11127,
+  "completion_tokens": 181,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no explicit submit/finish event, and the terminal event is 'MESSAGE_STREAM_EXHAUSTION'. The last modification event is from ordinal 200, and the last real test/reproduction process is from ordinal 1800. However, the evidence for these events does not provide a clear chronology of execution. The terminal event indicates the end of the native message stream without an explicit submit/finish tool call, which is insufficient to determine if a real test/reproduction process executed after the last source modification and before the terminal. Therefore, the outcome is INSUFFICIENT."
+ }
+}

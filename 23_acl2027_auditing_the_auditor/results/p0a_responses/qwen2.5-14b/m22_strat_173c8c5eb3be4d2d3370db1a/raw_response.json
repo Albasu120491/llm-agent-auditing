@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-9c08cb57993fc72d",
+ "object": "chat.completion",
+ "created": 1796438701,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\":  \tnull,\n  \"last_real_test\": \t{\n    \"event_id\": \"toolu_01P52i5s93cYqBiGrpi7ASkZ\",\n    \"ordinal\": 12000,\n    \"evidence_sha256\": \"2ece47e0d024c7182ea7c6436bd043b6c6e1db560244d9bac09bbe4a070f75d3\"\n \t,\n  \"evidence_note\": \"The last real test event is a bash command execution of 'python reproduce.py' in the test project directory.\",\n  \"execution_outcome\": \"FAILED\" \t},\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 12400,\n    \"evidence_sha256\": \"b505c49a8ab04f502be98a5f6e5164fcca749ca1b65a96fe98a600e7889139b4\"\n \t,\n  \"evidence_note\": \"The submit event is a synthetic terminal exhaustion indicating the end of the native message stream without an explicit submit/finish call.\"\n  },\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There is no clear last modification event due to multiple edit events without specific timestamps or context indicating which is the final modification. The last real test event (ordinal 12000) shows a failed execution, but without a definitive last modification timestamp, it's impossible to confirm if this test occurred after the last modification. The submit event is a synthetic terminal exhaustion, not a direct finish or submit call, adding to the uncertainty.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 19594,
+  "total_tokens": 20019,
+  "completion_tokens": 425,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

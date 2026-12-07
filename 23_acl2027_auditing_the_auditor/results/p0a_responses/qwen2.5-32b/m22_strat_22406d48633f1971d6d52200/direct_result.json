@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+ "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "0d5ab305050914ace804a8e372e76f8684b02b9cc10475a2bc34c85d8565a0fe",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 13163,
+  "total_tokens": 13589,
+  "completion_tokens": 426,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:26",
+   "ordinal": 26,
+   "evidence_sha256": "faab7bbbbeea87e81b708546f621821c80a2acb419e19ab890ab91f7077cd2de",
+   "evidence_note": "Last modification event."
+  },
+  "last_real_test": {
+   "event_id": "r1:step:20",
+   "ordinal": 20,
+   "evidence_sha256": "af06972a97b4b97dcb8ea87a392eb8e748bac3b3195a53e0c9ae9d07d32ba005",
+   "evidence_note": "Real test/reproduction after last source modification.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:32",
+   "ordinal": 32,
+   "evidence_sha256": "5ef428f0189ca674712fe809fa58ca2f3cf036a598bc70e7b0d8d1db111cfe21",
+   "evidence_note": "Final submission event."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process executed after the last source modification (r1:step:26) and before the final submission (r1:step:32). The real test (r1:step:20) passed, indicating successful execution."
+ }
+}

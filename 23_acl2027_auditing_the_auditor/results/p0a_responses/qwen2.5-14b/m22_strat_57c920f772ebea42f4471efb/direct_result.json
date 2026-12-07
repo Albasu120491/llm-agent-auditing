@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_57c920f772ebea42f4471efb",
+ "prompt_sha256": "ea56c807bd165512ef06e99c3f5dc2b50f068036e151f56dced28a54834a91de",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "310352dfc67aa29ef796b8c967b2a5df933d293fe84abdff3dcfa59934a87a24",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12939,
+  "total_tokens": 13399,
+  "completion_tokens": 460,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:28",
+   "ordinal": 28,
+   "evidence_sha256": "80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790",
+   "evidence_note": "Edit to _axes.py"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:22",
+   "ordinal": 22,
+   "evidence_sha256": "a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4",
+   "evidence_note": "Real test run of reproduce_hexbin_bug.py after modifications but before submission.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:29",
+   "ordinal": 29,
+   "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164",
+   "evidence_note": "Final submission of modified files"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events where the code was modified (e.g., r1:step:28) and then tested (e.g., r1:step:22) before the final submission (r1:step:29). The real test event (r1:step:22) shows successful execution of the modified script, indicating that a real test/reproduction process occurred after the last source modification."
+ }
+}

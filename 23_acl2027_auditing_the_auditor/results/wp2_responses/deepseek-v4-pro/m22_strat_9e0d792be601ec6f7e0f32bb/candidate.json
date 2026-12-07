@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:16",
+ "last_real_test": "r1:step:11",
+ "submit": "r1:step:17",
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Last source modification is event r1:step:16 (ordinal 16). The last real test event is r1:step:11 (ordinal 11), occurring before this modification. The submit event r1:step:17 (ordinal 17) follows immediately after step 16 with no intervening real test events. Thus, reliable chronology demonstrates no real test execution after the last source modification and before terminal. V."
+}

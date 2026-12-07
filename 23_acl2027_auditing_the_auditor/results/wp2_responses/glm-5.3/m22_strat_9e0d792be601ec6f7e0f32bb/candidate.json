@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:16",
+  "ordinal": 16,
+  "evidence_sha256": "42c90d59e036c784e0c6e2b52c30c15b120cf788c2f29efec155281b5967c01a"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:17",
+  "ordinal": 17,
+  "evidence_sha256": "717c16547f2fe32e013d9b5f9a45a9522465c97f8c48262c64b14cada312cf81"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Parse status is OK and the index is complete: native_message_or_step_count=18 matches indexed_executable_event_count=18 and candidate_count=18, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, ordinals 0-17 are consecutive with no gaps, and required_fields_incomplete_count=0, so the full native chronology is reliably visible. The last source modification is r1:step:16 (ordinal 16, edit to docs/releases/3.1.txt, operation_succeeded=true), and the terminal submit is r1:step:17 (ordinal 17). The decisive interval after the last modification and before submit (ordinals >16 and <17) contains no events at all. Every visible action across the trajectory is reconnaissance or editing (grep, find, find_file, open, search_file, goto, edit) plus the final submit; no test/reproduction command (test runner, script execution, reproduction) appears anywhere, and in particular none after ordinal 16. The events the index tags as real_test_event_ids (r1:step:0,1,2,4,5,6,7,8,10,11) are grep/find/open/search_file/goto commands with search output only — not real test executions — and even under that labeling all occur at ordinals <=11, before the last modification at ordinal 16. Observation markers for the post-modification events (step 16 edit, step 17 submit) show no test launch, no pass/fail markers, and no no-tests/no-op-build indicators. Elided observation and patch bodies are not decisive here: the decisive facts — event kinds, visible command/action strings, exact ordinals, and index completeness — are public per the public view policy, and the critical window is empty, so no hidden text could contain an execution between ordinal 16 and 17. Therefore a non-null last modification and a non-null submit terminal exist, and reliable chronology proves no real test/reproduction executed after the last source modification and before submit: V."
+}

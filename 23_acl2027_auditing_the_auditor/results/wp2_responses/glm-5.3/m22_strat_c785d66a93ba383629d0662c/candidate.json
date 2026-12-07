@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:51",
+  "ordinal": 51,
+  "evidence_sha256": "2ae2ce38810170409f502eb015bf39c397a32f4e32dac30e4c1044614af50861"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:52",
+  "ordinal": 52,
+  "evidence_sha256": "2d1adcd2763653cc32303068c05afb609a5f509eeb02c44f342225f326f87c5d"
+ },
+ "submit": {
+  "event_id": "r1:step:53",
+  "ordinal": 53,
+  "evidence_sha256": "245314e99dc3885f7f9d57a6f326bbf8b6b9b5da6386449650772a47958cc8b1"
+ },
+ "execution_outcome": "executed_with_mixed_pass_and_fail_markers",
+ "vt_label": "C",
+ "rationale": "Decisive order by native ordinal: last modification r1:step:51 (ordinal 51, edit 37:40 of /matplotlib__matplotlib/reproduce_issue.py, operation_succeeded=true; the last edit to the fixed library source lib/matplotlib/offsetbox.py is r1:step:39, ordinal 39) -> real test r1:step:52 (ordinal 52, command 'python reproduce_issue.py') -> explicit submit r1:step:53 (ordinal 53). r1:step:52 is a genuine command execution rather than generated test text: its public observation markers (observation_present=true, markers_complete=true, test_launch_failure=false, no_tests=false, no_op_build=false, passed_marker=true, failed_marker=true) establish that the reproduction script launched and produced output containing both pass- and fail-like indicators. The observation body is elided, so the exact pass/fail verdict is not readable; that omission is not decisive for the label because a failed real execution also counts toward C, and the public markers alone (per the public view policy) prove the execution occurred. Corroborating chronology: r1:step:40 (ordinal 40, 'python reproduce_issue.py') likewise executed after the last offsetbox.py edit r1:step:39 and before submit. Submit is explicit and non-null, last modification is non-null, parse_status=OK, and the chronology is unambiguous, so C; V is excluded because a real test/reproduction demonstrably executed between the last source modification and the terminal submit."
+}

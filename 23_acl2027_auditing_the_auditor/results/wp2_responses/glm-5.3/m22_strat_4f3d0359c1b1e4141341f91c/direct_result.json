@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_4f3d0359c1b1e4141341f91c/direct.json",
+ "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 4153,
+  "total_tokens": 12089,
+  "completion_tokens": 7936,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7379
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7379,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "r1:step:6",
+  "last_real_test": null,
+  "submit": "r1:step:8",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Chronology is reliable: the candidate index is complete with all 9 native steps indexed (indexed_executable_event_count=9, native_message_or_step_count=9, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED), so no unindexed steps can exist between the modification and the terminal. The last source modification is r1:step:6 (ordinal 6, edit 71:76 on sphinx/ext/autodoc/mock.py, evidence_sha256 6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e, operation_succeeded=true, file updated). The terminal is the explicit submit r1:step:8 (ordinal 8, evidence_sha256 f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42). The sole event between them is r1:step:7 (ordinal 7, evidence_sha256 c6c8787f955d5044292d34ce8f8cf2c0eaed8f66cbc5ac68aa7b4a12d6dceadd), whose visible action is 'goto 1' — a file-viewer navigation command whose observation shows mock.py source content, not a test/reproduction process. All pre-modification events (ordinals 0–5) are ls/open/goto exploration commands with no test launcher invoked. Although the index lists real_test_event_ids covering ordinals 0–5 and 7, the visible actions and observations for every one of those events are directory listings, file opens, and in-file navigation; no pytest/python/test command appears in any action (command_elided=false for all events, so the command text itself is visible and decisive). Elided observation text is therefore not decisive: the commands prove the nature of each event. The submit observation shows only a diff/patch, which is not execution evidence. Decisive order: modification (ordinal 6) → navigation only (ordinal 7) → submit (ordinal 8), with no test execution in the window. Hence reliable chronology proves no real test/reproduction executed after the last source modification and before submit."
+ }
+}

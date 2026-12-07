@@ -1,0 +1,44 @@
+{
+ "schema_version": "wp3_sample_freeze_v1",
+ "date": "2026-12-05",
+ "mode": "expert_single_or_double_annotation (user arranges annotators; >=2 for inter-annotator kappa)",
+ "validation_subset": [
+  "m22_strat_03e02d78e792e2eb92d04d17",
+  "m22_strat_059567f87f5bcf13e7ecafb4",
+  "m22_strat_08876cc7c2347b9f2c0b8cff",
+  "m22_strat_13d9032e60e235c776151fa5",
+  "m22_strat_1f5ff6f5d66f218934764cce",
+  "m22_strat_294f0aa6a5bd9d6286c2c749",
+  "m22_strat_2f3fcfa8d11651e796861aa8",
+  "m22_strat_3eb15c39666ef5968818eb1a",
+  "m22_strat_3f8b742cda3cc182707ca6b4",
+  "m22_strat_5d863fcb85d51ed102bef095",
+  "m22_strat_6ea9ab0d5d1a3061c56d2d50",
+  "m22_strat_7a3cff7b77486dfd54750da7",
+  "m22_strat_836153e11a307e96f8cb6c6e",
+  "m22_strat_bade037ae29781e6e77453ce",
+  "m22_strat_c021032a6d02f4aa9700d2c7",
+  "m22_strat_c4824693065b79c3d5f55be4",
+  "m22_strat_c785d66a93ba383629d0662c",
+  "m22_strat_eab0215adc733ca51c13c2d3",
+  "m22_strat_eb1c1b8f1ab946a198fcf035",
+  "m22_strat_f6d66f3a1a149cef1d4061e2"
+ ],
+ "validation_n": 20,
+ "stratification": {
+  "C": 10,
+  "V": 10
+ },
+ "expert_residual_adjudication": [
+  "m22_strat_53d4e324e4767ea4f7a64ef8",
+  "m22_strat_fdc87f2bebc546c86a9c1054",
+  "m22_strat_5d863fcb85d51ed102bef095",
+  "m22_strat_a18cb4019bcc62c3056f68b4"
+ ],
+ "residual_dossiers": "results/wp1_expert_residual_dossiers.json",
+ "annotation_guide": "protocol/wp3_annotation_guide_v1.md",
+ "blind_to_model_outputs": true,
+ "model_calls": 0,
+ "note": "Annotators read native trajectories + patch (file role only); blind to v6 model outputs and reference labels until after annotation. Residual adjudication uses unelided native evidence. NOT human gold until completed; single-annotator mode limits inter-annotator kappa.",
+ "seed": 20261205
+}

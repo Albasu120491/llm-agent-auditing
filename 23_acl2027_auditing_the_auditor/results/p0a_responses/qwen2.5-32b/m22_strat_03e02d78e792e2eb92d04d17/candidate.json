@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01UDho3nmnAcjpZAKnaCX6DX",
+  "ordinal": 17400,
+  "evidence_sha256": "facff2b5940df530b1094b827076145f1d1279cfe1830e4bb6091f66d75d083d",
+  "evidence_note": "Last modification event."
+ },
+ "last_real_test": {
+  "event_id": "toolu_018B7Zyk83j8jgXudRm7LtUQ",
+  "ordinal": 15600,
+  "evidence_sha256": "1ca1e96bd9e665dfd20347b6fa4c2abee19f9daf0420cfc6f174ef7dc4087a8f",
+  "evidence_note": "Last real test event.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 17600,
+  "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57",
+  "evidence_note": "Exhaustion terminal event."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a real test event (toolu_018B7Zyk83j8jgXudRm7LtUQ) after the last source modification (toolu_01UDho3nmnAcjpZAKnaCX6DX) and before the exhaustion terminal (r2:terminal:exhaustion). The real test event has a failed marker, indicating a failed execution."
+}

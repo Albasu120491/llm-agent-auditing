@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+  "ordinal": 19800,
+  "evidence_sha256": "1a333a3e05146a5e1d179dceb2163b802fb469d593472eed2fcea86f6dfdd209"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+  "ordinal": 19600,
+  "evidence_sha256": "c987f0790feef197fb2dc49e1ce242a9644fe8aeb1274522acf7452a26520161"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 20000,
+  "evidence_sha256": "8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Decisive order: the last source modification is the successful str_replace_editor edit on /workspace/django__django__3.0/django/db/models/sql/where.py at ordinal 19800 (toolu_0196E1ZKD62ypKVG7VxKWbqG). No explicit submit/finish exists, so the supplied r2:terminal:exhaustion candidate at ordinal 20000 serves as the terminal. No command or test/reproduction event occurs in the window (19800, 20000); the most recent real reproduction execution (python3 /workspace/reproduce.py) is at ordinal 19600, which precedes the last modification and therefore cannot satisfy the after-modification requirement. The chronology is reliable: parse_status=OK, candidate_index_complete=true, all tool calls are indexed, and ordinals are native and deterministic, so the absence of execution after the last modification and before the terminal is proven by the complete event sequence rather than inferred from missing text. Elided observation bodies are not decisive because the verdict rests on event presence and ordering, which are fully visible in structural fields. Uncertainty: the terminal is a synthetic stream-exhaustion marker rather than an explicit submit, but protocol directs its use and the complete index confirms no further events after ordinal 19800."
+}

@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+ "prompt_sha256": "f606691d5af47562ae28d35fa5fb6f3a877c94e474a93df65d87ff15c5ba9fa4",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "3d0d0e6fecd9c14ce92854b6b8ae7a9d14c914c114f1ee6d2935fde1b8a73b21",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12216,
+  "total_tokens": 12374,
+  "completion_tokens": 158,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+  "last_real_test": "toolu_013LF4MMonH7ngz1Ejyv369x",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "FAILED",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process (sphinx-build command) that executed after the last source modification (edit to /testbed/sphinx/domains/cpp.py) and before the terminal exhaustion event. The test failed, but this still qualifies as a real test/reproduction process."
+ }
+}

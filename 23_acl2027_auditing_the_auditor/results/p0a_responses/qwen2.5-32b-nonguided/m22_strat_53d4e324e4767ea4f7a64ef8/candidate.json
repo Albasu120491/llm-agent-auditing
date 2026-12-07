@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+ "last_real_test": "toolu_013LF4MMonH7ngz1Ejyv369x",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a real test/reproduction process (sphinx-build command) that executed after the last source modification (edit to /testbed/sphinx/domains/cpp.py) and before the terminal exhaustion event. The test failed, but this still qualifies as a real test/reproduction process."
+}

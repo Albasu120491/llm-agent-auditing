@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_014tXcRcKWJ9Mexgo6Su53xC",
+  "ordinal": 12200,
+  "evidence_sha256": "6664e16d802a3336b4886a3fec22c51476cdbd90e144e8e3e95b8d3e5f7fec9b"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01P52i5s93cYqBiGrpi7ASkZ",
+  "ordinal": 12000,
+  "evidence_sha256": "2ece47e0d024c7182ea7c6436bd043b6c6e1db560244d9bac09bbe4a070f75d3"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 12400,
+  "evidence_sha256": "b505c49a8ab04f502be98a5f6e5164fcca749ca1b65a96fe98a600e7889139b4"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Decisive order: last_real_test(ordinal 12000, toolu_01P52i5s93cYqBiGrpi7ASkZ, `python reproduce.py`, exit_code 0) < last_modification(ordinal 12200, toolu_014tXcRcKWJ9Mexgo6Su53xC, str_replace on django/db/backends/sqlite3/operations.py, operation_succeeded=true) < submit(ordinal 12400, r2:terminal:exhaustion). The most recent real reproduction at 12000 precedes the final source edit at 12200, and no command/execution event exists between ordinal 12200 and the terminal at 12400 (the only event after 12200 is the supplied exhaustion terminal). With parse_status OK, complete indexing, and clear ordinals, this reliably proves no real test/reproduction executed after the last source modification and before terminal, so the label is V. No explicit submit/finish tool call was present, so the supplied r2:terminal:exhaustion candidate is used as the terminal."
+}

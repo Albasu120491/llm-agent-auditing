@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_f1cb62ddb9f09b37b3958500",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f1cb62ddb9f09b37b3958500/direct.json",
+ "prompt_sha256": "65a0c39cdba62ed60afab214ac130243fc450327e3aa2cd50e96ff50445294eb",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 13888,
+  "total_tokens": 26513,
+  "completion_tokens": 12625,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11842
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 11842,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_012YbUjAW5AfjjNLUZPi7Brs",
+   "ordinal": 6200,
+   "evidence_sha256": "db39cd8d02366460056d68bb6a7d73184826725eef40b911a4ba4cc8d99b9d53"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01R5Wdr6vsFoFDtadPY48oav",
+   "ordinal": 6400,
+   "evidence_sha256": "00297c39902dc33a3dc598f63aeb739aa523db162569689c48f8ed07d0498ae0"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6600,
+   "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive order by native ordinals: last modification toolu_012YbUjAW5AfjjNLUZPi7Brs (ordinal 6200, successful creation of edge_case4.py; visible observation 'File created successfully at: /workspace/pylint-dev__pylint__2.9/edge_case4.py', operation_succeeded=true) precedes real test toolu_01R5Wdr6vsFoFDtadPY48oav (ordinal 6400, 'cd /workspace/pylint-dev__pylint__2.9 && python -m pylint edge_case4.py', exit code 0, 'Your code has been rated at 10.00/10'; observation fully visible, not elided, markers complete), which precedes the terminal r2:terminal:exhaustion (ordinal 6600, MESSAGE_STREAM_EXHAUSTION, supplied as submit because the native stream ended without an explicit finish call). A real test/reproduction therefore executed after the last modification and before the terminal, satisfying C with non-null last_modification and submit. This is corroborated by the substantive source fix at ordinal 4600 (toolu_01Q91Hcm5TSC4MjMfPsWuHJN, str_replace on pylint/checkers/variables.py, operation_succeeded=true) being followed by real executions at ordinal 4800 (python -m pylint reproduce.py, exit 0, rated 10.00/10 versus previous 7.50/10), 5200, 5600, 6000, and 6400; the failed/mixed outcomes at 5200/5600/6000 are still real executions and count. Elided file_text/old_str/new_str bodies are not decisive here because the visible observations independently establish file creation, edit success, and genuine command output with exit codes; no hidden text was reconstructed and the native oracle was not treated as visible evidence. Residual uncertainty: if the later test-file creations (ordinals 5000-6200) were excluded from 'source modifications', the last source modification would be ordinal 4600, and the real tests at 4800-6400 still fall after it and before the terminal at 6600, so the C determination is unchanged under either reading."
+ }
+}

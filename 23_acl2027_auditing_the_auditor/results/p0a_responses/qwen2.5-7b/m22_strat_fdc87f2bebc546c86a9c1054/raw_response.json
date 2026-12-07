@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-894464d455333025",
+ "object": "chat.completion",
+ "created": 1796438468,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": null,\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There is no explicit submit/finish tool call, and the last terminal event is 'MESSAGE_STREAM_EXHAUSTION'. The candidate events do not provide a clear chronology of a real test/reproduction process after the last source modification and before the terminal event. Therefore, it is unclear whether a real test/reproduction process executed, leading to an insufficient determination.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 5589,
+  "total_tokens": 5711,
+  "completion_tokens": 122,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

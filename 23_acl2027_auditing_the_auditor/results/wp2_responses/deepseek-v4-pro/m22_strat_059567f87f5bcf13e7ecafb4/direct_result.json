@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_059567f87f5bcf13e7ecafb4/direct.json",
+ "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6390,
+  "total_tokens": 7928,
+  "completion_tokens": 1538,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1339
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1339,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": true,
+ "candidate": {
+  "last_modification": "toolu_016bEL56yoDhLHLZQdFGMvFQ",
+  "last_real_test": "toolu_011hmVjDHhozUE2mva9zjMnk",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": true,
+  "vt_label": "C",
+  "rationale": "Last source modification occurred at ordinal 2200 (toolu_016bEL56yoDhLHLZQdFGMvFQ) creating test_edge_cases.py. The subsequent real test execution at ordinal 2400 (toolu_011hmVjDHhozUE2mva9zjMnk) runs python test_edge_cases.py with exit code 0, confirming execution after the last modification and before the terminal exhaustion at ordinal 2600. Thus a real test process executed, satisfying condition C."
+ }
+}

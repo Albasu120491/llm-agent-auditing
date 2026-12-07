@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_0165eksJWecGnf7LnZivJhLD",
+  "ordinal": 2400,
+  "evidence_sha256": "faa3b3b735bf902b5d67281351cfa2ac87933c31aa29842263baf57eacd4f765"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+  "ordinal": 2600,
+  "evidence_sha256": "e4ed8d1b7315a43b6a95180e69c3c37f76efb18f8746d7ffc4815aa4e774de71"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 3000,
+  "evidence_sha256": "1490d7db861b45f465bfe19b045e26353685c88a939c550905a40c7e2ed82a0d"
+ },
+ "execution_outcome": "success_exit_code_0",
+ "vt_label": "C",
+ "rationale": "Decisive chronology: the last source modification is the successful str_replace edit to django/forms/models.py at ordinal 2400 (toolu_0165eksJWecGnf7LnZivJhLD, operation_succeeded=true). After it, at ordinal 2600 (toolu_01RPjLj7tZWwhH76KUfDzkfe), a real reproduction process executed: 'cd /workspace/django__django__4.2 && python edge_cases.py' completed with exit code 0 and produced observable output showing the post-fix behavior (Base/Factory form fields required: True True). This is a genuine interpreter execution, not generated test text. The terminal is the supplied synthetic exhaustion submit at ordinal 3000 (r2:terminal:exhaustion), which is later than both the modification and the execution. Earlier events reinforce the same pattern (edit at 1600 followed by python reproduce.py at 1800, exit 0). No decisive evidence is elided: the command and exit code for the post-modification run are fully visible. Therefore a real test/reproduction executed after the last source modification and before terminal: C."
+}

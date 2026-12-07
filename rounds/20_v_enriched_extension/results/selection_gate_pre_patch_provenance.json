@@ -1,0 +1,19 @@
+{
+  "schema_version": "v_enriched_design_gate_v1",
+  "status": "STRATIFIED_DESIGN_BLOCKED_INSUFFICIENT_CLASS",
+  "passed": false,
+  "candidate_class_counts": {
+    "V": 54,
+    "INSUFFICIENT": 356,
+    "C": 288
+  },
+  "selected_class_counts": {
+  },
+  "class_quota_ok": false,
+  "sample_sha256": "4eee838c5cb4c4416bedbec39903dcdcb8cf4816fb2f792ce58a472edb74f1a4",
+  "combined_semantic_records_sha256": "6c5cefb91f319062c8fd93d2e41f1acc7c8c979de44d40d1cf29ed17548fa85c",
+  "formal_model_execution_authorized": false,
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false
+}

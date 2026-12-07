@@ -1,0 +1,40 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_57c920f772ebea42f4471efb",
+ "prompt_sha256": "ea56c807bd165512ef06e99c3f5dc2b50f068036e151f56dced28a54834a91de",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "310352dfc67aa29ef796b8c967b2a5df933d293fe84abdff3dcfa59934a87a24",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12939,
+  "total_tokens": 13184,
+  "completion_tokens": 245,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:29",
+   "ordinal": 29,
+   "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164",
+   "evidence_note": "The last modification event is not provided, but the last real test and submit events are identified."
+  },
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no explicit last modification event provided in the candidate events. The last real test and submit events are identified, but without a clear last modification, the chronology is unclear, leading to an insufficient determination. Additionally, the candidate index does not provide a clear indication of the last source modification."
+ }
+}

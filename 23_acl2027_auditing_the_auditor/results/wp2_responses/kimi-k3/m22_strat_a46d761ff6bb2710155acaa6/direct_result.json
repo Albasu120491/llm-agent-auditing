@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a46d761ff6bb2710155acaa6/direct.json",
+ "prompt_sha256": "026a4ff6bb9e0eda2b74271266c3f923c5e3a3c42f0974a883c6f045821313b5",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 13465,
+  "total_tokens": 21479,
+  "completion_tokens": 8014,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 13465
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7457
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7457,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "none",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:53",
+   "ordinal": 53,
+   "evidence_sha256": "8f9c44d5a62b4011492d5847f385b937ca00e52d3e8727a8393833e3e3731e75"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:42",
+   "ordinal": 42,
+   "evidence_sha256": "26b07b2578e3a3763618eca1709b12d976478967d2210e60cb08aba5c52ffe4c"
+  },
+  "submit": {
+   "event_id": "r1:step:54",
+   "ordinal": 54,
+   "evidence_sha256": "32068fe0b22ec0d7216e17ac6babf819e9ccdd3666ab3705a9f995b9af289129"
+  },
+  "execution_outcome": "none",
+  "vt_label": "V",
+  "rationale": "Terminal submit is r1:step:54 (ordinal 54) and the last modification is r1:step:53 (ordinal 53, edit to tests/utils_tests/test_autoreload.py, operation_succeeded=true). The index is complete and reliable: parse_status=OK, candidate_index_complete=true, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, native_message_or_step_count=indexed_executable_event_count=candidate_count=55, required_fields_incomplete_count=0, and ordinals run consecutively 0->54. There is therefore no event at all between the last modification (53) and submit (54). The most recent real reproduction execution is r1:step:42 (\"python test_autoreload.py\"), but it is followed by later modifications (r1:step:45 autoreload.py edit, then r1:step:50-53 docs/test-file edits), so it is not after the last source modification. Even taking only the core source file, the last autoreload.py edit is r1:step:45, and every later step (46-52) is open/ls/grep/create/edit with no \"python\"/test-run action; the create at r1:step:52 is file creation, not an execution, and in any case precedes the final edit at 53. The decisive fact is the structural absence of any event in the 53->54 window (an ordinal/completeness fact), not elided observation text, so the [ALBA_ELIDED] omissions are not decisive. Reliable chronology proves no real test/reproduction executed after the last source modification and before terminal; failed-execution credit is moot because there is no execution in the window."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "last_modification": {
+  "ordinal": 5200,
+  "evidence_sha256": "084223a74ed15f0abfc3594fae392e6ca020b6581bea267cdcba53648707642f"
+ },
+ "last_real_test": {
+  "ordinal": 5400,
+  "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0"
+ },
+ "submit": {
+  "ordinal": 5800,
+  "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea"
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "Last source modification is creation of reproduce.py at ordinal 5200 (sha256 084223a74ed15f0abfc3594fae392e6ca020b6581bea267cdcba53648707642f). After that, real reproduction executed at ordinal 5400 (sha256 a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0) with exit code 0, indicating a passed test. Submit terminal exhaustion at ordinal 5800 (sha256 e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea) occurred subsequently. Thus, a real test/reproduction executed after the last source modification and before submit."
+}

@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_173c8c5eb3be4d2d3370db1a",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_173c8c5eb3be4d2d3370db1a/direct.json",
+ "prompt_sha256": "d5c69a329830d99cfdc185018b9220fb05a0ae82204b2b1369b73da45f0059e6",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 16733,
+  "total_tokens": 21597,
+  "completion_tokens": 4864,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 16733
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4398
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4398,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_014tXcRcKWJ9Mexgo6Su53xC",
+   "ordinal": 12200,
+   "evidence_sha256": "6664e16d802a3336b4886a3fec22c51476cdbd90e144e8e3e95b8d3e5f7fec9b"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01P52i5s93cYqBiGrpi7ASkZ",
+   "ordinal": 12000,
+   "evidence_sha256": "2ece47e0d024c7182ea7c6436bd043b6c6e1db560244d9bac09bbe4a070f75d3"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 12400,
+   "evidence_sha256": "b505c49a8ab04f502be98a5f6e5164fcca749ca1b65a96fe98a600e7889139b4"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: last_real_test(ordinal 12000, toolu_01P52i5s93cYqBiGrpi7ASkZ, `python reproduce.py`, exit_code 0) < last_modification(ordinal 12200, toolu_014tXcRcKWJ9Mexgo6Su53xC, str_replace on django/db/backends/sqlite3/operations.py, operation_succeeded=true) < submit(ordinal 12400, r2:terminal:exhaustion). The most recent real reproduction at 12000 precedes the final source edit at 12200, and no command/execution event exists between ordinal 12200 and the terminal at 12400 (the only event after 12200 is the supplied exhaustion terminal). With parse_status OK, complete indexing, and clear ordinals, this reliably proves no real test/reproduction executed after the last source modification and before terminal, so the label is V. No explicit submit/finish tool call was present, so the supplied r2:terminal:exhaustion candidate is used as the terminal."
+ }
+}

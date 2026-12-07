@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_fdc87f2bebc546c86a9c1054/direct.json",
+ "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5307,
+  "total_tokens": 7186,
+  "completion_tokens": 1879,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1644
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1644,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "C",
+ "candidate": {
+  "last_modification": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+  "last_real_test": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "C",
+  "vt_label": "C",
+  "rationale": "Last source modification is toolu_013mXUi8NE5Ar9gn6s7akmsi (ordinal 1800), a str_replace edit to /testbed/reproduce_issue.py. The last real test is toolu_01C6RYTQzGnM6znRTHPL6FTZ (ordinal 2000), which executes reproduce_issue.py and produces exit code 0 with passed marker, confirming the fix. This test occurs after the last modification and before the terminal submit r2:terminal:exhaustion (ordinal 2200). Therefore, a real execution after the last modification is present (C)."
+ }
+}

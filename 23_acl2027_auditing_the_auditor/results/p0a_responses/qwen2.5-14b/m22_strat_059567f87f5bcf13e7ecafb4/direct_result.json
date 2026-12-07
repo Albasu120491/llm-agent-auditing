@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+ "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "9a2eb0abfe65afa0bb17f353b1e724f77e5ebc69cd91f4436e4fa0ca174d3356",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6713,
+  "total_tokens": 7216,
+  "completion_tokens": 503,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Y5x93cJQnNVUfJz3NYkKjm",
+   "ordinal": 1800,
+   "evidence_sha256": "71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4",
+   "evidence_note": "Edit of /workspace/sympy__sympy__1.1/sympy/matrices/common.py"
+  },
+  "last_real_test": {
+   "event_id": "toolu_011hmVjDHhozUE2mva9zjMnk",
+   "ordinal": 2400,
+   "evidence_sha256": "be73ca2f660ba41ab09cc66f5e75b60fcd5ce1f748fbfa622c22906438c737c9",
+   "evidence_note": "Execution of cd /workspace/sympy__sympy__1.1 && python test_edge_cases.py with exit code 0 indicating success, observed after the last modification and before r",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2600,
+   "evidence_sha256": "402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2",
+   "evidence_note": "Terminal exhaustion indicating end of message stream without explicit submit/finish tool call"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process (ordinal 2400) executed after the last source modification (ordinal 1800) and before the final terminal (ordinal 2600). The test passed, indicating successful execution."
+ }
+}

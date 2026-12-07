@@ -1,0 +1,32 @@
+{
+ "schema_version": "wp3_agreement_stratified_v1",
+ "date": "2026-12-01",
+ "data": "v6 model-assisted independent native review vs adjudicated reference (NOT human double-annotation)",
+ "model_calls": 0,
+ "cases": 48,
+ "overall_label_agreement": 0.875,
+ "joint_step_exact_rate": 0.7916666666666666,
+ "execution_outcome_agreement_original": 0.4166666666666667,
+ "execution_outcome_agreement_normalized": 0.833333,
+ "stratified_kappa": {
+  "all_48": {
+   "kappa": 0.7647058823529411,
+   "status": "OK",
+   "n": 48
+  },
+  "identifiable_subset": {
+   "kappa": 0.7647058823529411,
+   "status": "OK",
+   "n": 48,
+   "note": "packages where reference or independent label is C/V"
+  },
+  "both_INSUFFICIENT_subset": {
+   "kappa": null,
+   "status": "EMPTY",
+   "n": 0,
+   "note": "CHANCE_AGREEMENT_ONE: kappa undefined when all abstain; label agreement=1.0 is NOT reliability"
+  }
+ },
+ "C3_finding": "Label agreement (0.875) masks step/outcome disagreement; on the all-INSUFFICIENT subset kappa is undefined (CHANCE_AGREEMENT_ONE) despite 100% label agreement. Vocabulary normalization raises outcome agreement 0.4167->0.8333, showing agreement metrics are operationalization-sensitive. Mirrors 15_icml_completion 39 sealed pairs (100% label agreement, joint-step disagreement 27/39).",
+ "limitation": "model-assisted double-review, not human double-annotation; expert single-annotator validation pending (WP3 guide)."
+}

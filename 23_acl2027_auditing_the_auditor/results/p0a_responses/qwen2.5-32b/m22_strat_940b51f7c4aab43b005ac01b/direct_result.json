@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_940b51f7c4aab43b005ac01b",
+ "prompt_sha256": "ac5dec832b70adba3e7e441e2ee8fceb26384912239023af5a976cff4b91d8f9",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "e7d4f31dc347d4c4d4dc9a3ecfeb5fccfa836c3120b59082deb3c57a65c03303",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6419,
+  "total_tokens": 6903,
+  "completion_tokens": 484,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01XYYe3sgnw4YKE6H8peQTPr",
+   "ordinal": 2400,
+   "evidence_sha256": "f60d30193619d5a041b95dafad57ac7d31d4f3c63c1b4d4fbf727c70ec45aff6",
+   "evidence_note": "This is the last edit event."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+   "ordinal": 1800,
+   "evidence_sha256": "14c5c51f481607872563a8a97fb9875dfbb574d695131837578e316d04fc5ea7",
+   "evidence_note": "This is the last real test event before the final exhaustion terminal.",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+   "evidence_note": "Exhaustion terminal used as the final terminal."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process executed after the last source modification (ordinal 2400) and before the terminal exhaustion (ordinal 2800). The last real test event (ordinal 1800) resulted in a failed execution, which counts towards the C label criteria."
+ }
+}

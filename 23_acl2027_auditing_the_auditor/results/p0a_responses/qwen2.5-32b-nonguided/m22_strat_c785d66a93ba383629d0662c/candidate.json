@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:51",
+ "last_real_test": "r1:step:52",
+ "submit": "r1:step:53",
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "The last source modification occurred at event r1:step:51, followed by a real test/reproduction process at event r1:step:52 (python reproduce_issue.py), which failed. The final submission event is r1:step:53."
+}

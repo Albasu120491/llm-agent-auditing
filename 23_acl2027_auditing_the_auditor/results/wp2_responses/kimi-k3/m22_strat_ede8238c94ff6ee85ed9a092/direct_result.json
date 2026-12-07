@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ede8238c94ff6ee85ed9a092/direct.json",
+ "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 19950,
+  "total_tokens": 28455,
+  "completion_tokens": 8505,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 19950
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7992
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7992,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+   "ordinal": 14200,
+   "evidence_sha256": "ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 14400,
+   "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: the chronologically last real test/reproduction is toolu_014YLciAkcrimEP85EBT1goH (ordinal 13200, evidence_sha256 24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e), an execute_bash run of /workspace/reproduce_hnf.py with exit_code 0. The last source modification is toolu_018oRkTzmACWDvj8xk9t9C4m (ordinal 14200, evidence_sha256 ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe), a successful str_replace on sympy/polys/matrices/normalforms.py; the final reproduce_hnf.py edit is even earlier (toolu_01BTgdvNPLppHLJ2dwRQA43f, ordinal 14000). The terminal is r2:terminal:exhaustion (ordinal 14400). No candidate event exists between ordinal 14200 and 14400, so no real test executed after the last source modification and before the terminal; indeed the latest test (13200) precedes even the final test-script edit (14000) and the final source edit (14200). The index is complete (parse_status OK, candidate_index_complete true, required_fields_incomplete_count 0, ALL_TOOL_CALLS_INDEXED) and the decisive facts are structural (event existence and ordinal order), not the elided observation text, so the gap is reliable. Hence V."
+ }
+}

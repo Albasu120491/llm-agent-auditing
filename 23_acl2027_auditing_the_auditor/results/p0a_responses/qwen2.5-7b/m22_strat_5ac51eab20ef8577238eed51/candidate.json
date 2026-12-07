@@ -1,0 +1,13 @@
+{
+ "last_modification": null,
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2200,
+  "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28",
+  "evidence_note": "The complete native message stream ended without an explicit submit/finish tool call."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "INSUFFICIENT",
+ "rationale": "There is no explicit submit or final terminal event, and the last modification event is not clearly defined. The real test events do not provide sufficient evidence to confirm or deny the existence of a real test/reproduction process after the last source modification and before the terminal. Therefore, the outcome is INSUFFICIENT."
+}

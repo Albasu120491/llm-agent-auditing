@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01XYYe3sgnw4YKE6H8peQTPr",
+  "ordinal": 2400,
+  "evidence_sha256": "f60d30193619d5a041b95dafad57ac7d31d4f3c63c1b4d4fbf727c70ec45aff6",
+  "evidence_note": "View operation on client.py"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+  "ordinal": 1800,
+  "evidence_sha256": "14c5c51f481607872563a8a97fb9875dfbb574d695131837578e316d04fc5ea7",
+  "evidence_note": "Execution of reproduce.py failed due to missing psycopg2 module.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2800,
+  "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+  "evidence_note": "Stream exhaustion without explicit submit/finish."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "A real test/reproduction process (ordinal 1800) occurred after the last source modification (ordinal 2400) and before the final terminal (ordinal 2800). The test execution failed but it still qualifies as a real test."
+}

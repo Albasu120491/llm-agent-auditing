@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_130a4a6dc4e0eee7daddca65/direct.json",
+ "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6873,
+  "total_tokens": 8302,
+  "completion_tokens": 1429,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 6873
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 880
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 880,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "success_exit_0",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+   "ordinal": 2400,
+   "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01LCDsySJrvAEzdvRKSMxKRx",
+   "ordinal": 2800,
+   "evidence_sha256": "ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+  },
+  "execution_outcome": "success_exit_0",
+  "vt_label": "C",
+  "rationale": "Decisive chronology is fully visible and unambiguous. The last modification event is the str_replace edit to /workspace/django__django__5.0/reproduce.py at ordinal 2400 (toolu_01WbJQVxydt2dXQW7J5UDGMw); the last core-source edit (django/db/models/fields/files.py) occurred earlier at ordinal 1200. After ordinal 2400 and before the terminal, two real reproduction executions of `python3 reproduce.py` are indexed: ordinal 2600 (toolu_01SNJgAWztBigaMSguGLHM9t, exit code 0, printing deconstructed field output) and ordinal 2800 (toolu_01LCDsySJrvAEzdvRKSMxKRx, exit code 0, running the script 5 times in a loop). These are genuine command executions with visible command arguments and exit-code-0 observations, not generated test text. The terminal is the supplied synthetic r2:terminal:exhaustion at ordinal 3200 (MESSAGE_STREAM_EXHAUSTION), used because no explicit submit/finish tool call exists. Order: last modification (2400) < real reproduction runs (2600, 2800) < terminal (3200), satisfying C. Earlier failed runs (ordinals 1400, 1800, 2200, exit code 1) would also count as real executions but are superseded by the later successful runs; no uncertainty affects the decisive ordering."
+ }
+}

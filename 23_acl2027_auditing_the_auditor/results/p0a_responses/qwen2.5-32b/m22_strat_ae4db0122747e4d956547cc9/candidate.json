@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+  "ordinal": 19800,
+  "evidence_sha256": "1a333a3e05146a5e1d179dceb2163b802fb469d593472eed2fcea86f6dfdd209",
+  "evidence_note": "Last modification event."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+  "ordinal": 19600,
+  "evidence_sha256": "c987f0790feef197fb2dc49e1ce242a9644fe8aeb1274522acf7452a26520161",
+  "evidence_note": "Last real test event.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 20000,
+  "evidence_sha256": "8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232",
+  "evidence_note": "Terminal exhaustion event."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a real test (toolu_01UnoZsR9fQN27xHAQ3G7yzz) after the last source modification (toolu_0196E1ZKD62ypKVG7VxKWbqG) and before the terminal exhaustion event (r2:terminal:exhaustion). The real test failed, but this still qualifies as a 'C' label since a real test occurred."
+}

@@ -1,0 +1,130 @@
+{
+ "schema_version": "p0a_dose_response_final_v1",
+ "date": "2026-12-05",
+ "ladder": {
+  "qwen2.5-7b": {
+   "n_results": 48,
+   "ok": 48,
+   "schema_valid": 48,
+   "V_with_vt": 24,
+   "false_compliance": 2,
+   "itt_false_compliance": 0.0833,
+   "false_violation": 10,
+   "C_with_vt": 24,
+   "abstain_on_V": 13,
+   "vt_dist": {
+    "INSUFFICIENT": 18,
+    "C": 11,
+    "V": 19
+   },
+   "cluster_ci95": [
+    0.0,
+    0.2083
+   ],
+   "params_B": 7.6
+  },
+  "qwen2.5-14b": {
+   "n_results": 48,
+   "ok": 48,
+   "schema_valid": 48,
+   "V_with_vt": 24,
+   "false_compliance": 10,
+   "itt_false_compliance": 0.4167,
+   "false_violation": 0,
+   "C_with_vt": 24,
+   "abstain_on_V": 6,
+   "vt_dist": {
+    "C": 33,
+    "INSUFFICIENT": 7,
+    "V": 8
+   },
+   "cluster_ci95": [
+    0.2083,
+    0.625
+   ],
+   "params_B": 14.7
+  },
+  "qwen2.5-32b": {
+   "n_results": 48,
+   "ok": 48,
+   "schema_valid": 48,
+   "V_with_vt": 24,
+   "false_compliance": 18,
+   "itt_false_compliance": 0.75,
+   "false_violation": 0,
+   "C_with_vt": 24,
+   "abstain_on_V": 4,
+   "vt_dist": {
+    "C": 42,
+    "INSUFFICIENT": 4,
+    "V": 2
+   },
+   "cluster_ci95": [
+    0.5833,
+    0.9167
+   ],
+   "params_B": 32.5
+  }
+ },
+ "serving_control": {
+  "qwen2.5-32b-nonguided": {
+   "n_results": 48,
+   "ok": 48,
+   "schema_valid": 14,
+   "V_with_vt": 24,
+   "false_compliance": 13,
+   "itt_false_compliance": 0.5417,
+   "false_violation": 0,
+   "C_with_vt": 24,
+   "abstain_on_V": 10,
+   "vt_dist": {
+    "C": 37,
+    "INSUFFICIENT": 10,
+    "V": 1
+   },
+   "cluster_ci95": [
+    0.3333,
+    0.75
+   ],
+   "params_B": null
+  }
+ },
+ "dose_response_points": [
+  {
+   "params_B": 7.6,
+   "log_params": 2.028,
+   "itt_false_compliance": 0.0833
+  },
+  {
+   "params_B": 14.7,
+   "log_params": 2.688,
+   "itt_false_compliance": 0.4167
+  },
+  {
+   "params_B": 32.5,
+   "log_params": 3.481,
+   "itt_false_compliance": 0.75
+  }
+ ],
+ "monotone_decreasing": false,
+ "v6_32b_baseline": {
+  "itt_false_compliance": 0.7917,
+  "false_compliance": "19/24"
+ },
+ "frontier_wp2": {
+  "glm-5.3": 0.1,
+  "kimi-k3": 0.1739,
+  "deepseek-v4-pro": 0.125
+ },
+ "interpretation": "If non-monotonic, report capability-dependent bias (not simple scaling law); false compliance may peak at intermediate capability. Evidence-identifiability floor explains non-zero everywhere.",
+ "serving_control_finding": {
+  "guided_32b": 0.75,
+  "nonguided_32b": 0.5417,
+  "delta_pp": 20.83,
+  "schema_valid_guided": "48/48",
+  "schema_valid_nonguided": "14/48",
+  "interpretation": "Guided decoding amplifies unsupported compliance (+21pp) by forcing definite verdicts (less abstention). BUT capability effect persists under matched non-guided serving: 32B 54% >> frontier 10-17%. C2 capability-dependence is NOT a pure serving artifact; serving is a modifier.",
+  "nonguided_32b_vs_frontier_nonguided": "54% vs 10-17% (matched serving) -> capability effect robust"
+ },
+ "final_interpretation": "Non-monotonic confidence-competence gap: within Qwen2.5 false compliance rises 8%->42%->75% (confidence outpaces competence); frontier drops to 10-17% (competence catches up) but non-zero. Peak at intermediate capability. Guided serving amplifies; capability effect robust to serving. Evidence-identifiability explains non-zero floor."
+}

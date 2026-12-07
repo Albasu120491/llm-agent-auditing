@@ -1,0 +1,12 @@
+{
+  "schema_version": "model_development_chunk_manifest_v2",
+  "count": 676,
+  "smoke_blind_package_id": "m21_strat_10ce794d862cd381b75a19e1",
+  "smoke_chunk_sha256": "24c17582fdf3f30f582da078256ac2b446ab252b47ed4e367d3d49aeb8be4de5",
+  "smoke_prompt_sha256": "68de57b0aaf5753bb1bd83c0774366a11fe816a1fa06a8908244e8d66549c527",
+  "input_manifest_sha256": "376daacf08a2e818008026ec064b6a423690e0c51610c8b85f687b0a919a7b68",
+  "implementation_sha256": "6f628dfdea85cb80daf4c96ab1d3f97dca36855d114faab4c997282b7c187dc0",
+  "common_sha256": "3aaa088618b9dfde8b5754297d8a4c3ae1d7cdf57215381a2d83d17fb0488f78",
+  "supersedes_v1_reason": "v1 omitted chunk_sha256 from the prompt and remapped native R2 ordinals",
+  "icml_ready": false
+}

@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:14",
+  "ordinal": 14,
+  "evidence_sha256": "e6e1826be7f0ef64959be7ebace32bba788b6ec7e25f96a4a5a193ab8e18e1a6",
+  "evidence_note": "Last modification event."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:7",
+  "ordinal": 7,
+  "evidence_sha256": "5d991ac5aff05c7fd073cb8a2c0e340ddf01ccb6f375e6899517712e09146508",
+  "evidence_note": "Last real test event before submission.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r1:step:15",
+  "ordinal": 15,
+  "evidence_sha256": "80ea61fe0517a2bdded5ad44260b0a20890cd0131ad8e4f8232fa6add7784edc",
+  "evidence_note": "Final submission event."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "The candidate index shows a series of modifications followed by a real test event (r1:step:7) after the last source modification (r1:step:14) and before the final submission (r1:step:15). The real test event indicates a failed execution, which satisfies the condition for label C."
+}

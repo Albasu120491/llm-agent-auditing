@@ -1,0 +1,73 @@
+{
+  "archives": {
+    "A_final_complete": {
+      "actual_sha256": "7eba843c54c5c272fe20dac89a5d994e595ec5a71fc9a562461a2013654642a1",
+      "expected_sha256": "7eba843c54c5c272fe20dac89a5d994e595ec5a71fc9a562461a2013654642a1",
+      "passed": true,
+      "path": "15_icml_completion/reproducibility/external_v5_repro_A_final_minimal_complete.tar.gz"
+    },
+    "A_original_transfer_preserved": {
+      "actual_sha256": "d5752e04f4b5aceab5b71952b145ba9b5ee4ded53c412f2c8ef5b2c8052ee2ea",
+      "expected_sha256": "d5752e04f4b5aceab5b71952b145ba9b5ee4ded53c412f2c8ef5b2c8052ee2ea",
+      "passed": true,
+      "path": "15_icml_completion/reproducibility/external_v5_repro_A_final_minimal.tar.gz"
+    },
+    "B_GLM": {
+      "actual_sha256": "264ce090bce1d18124896f723ff9fa709be5efc6936f9aafea4151ffc2d6ea94",
+      "expected_sha256": "264ce090bce1d18124896f723ff9fa709be5efc6936f9aafea4151ffc2d6ea94",
+      "passed": true,
+      "path": "15_icml_completion/reproducibility/external_v5_repro_B_GLM_minimal.tar.gz"
+    },
+    "history": {
+      "actual_sha256": "dd77a3ffd1f6e4fafad9dbd8d0163ed2a3c557b2f46c8936190a95edfc90bc18",
+      "expected_sha256": "dd77a3ffd1f6e4fafad9dbd8d0163ed2a3c557b2f46c8936190a95edfc90bc18",
+      "passed": true,
+      "path": "15_icml_completion/reproducibility/external_v5_repro_history_minimal.tar.gz"
+    }
+  },
+  "campaign_gate_sha256": "a885fb79aedbd5ea3654b7ff61620b9156b022dc2a9a53f0c25b2a1b4e997635",
+  "delivery_consistency_review_sha256": "c923974422458f1cb49e39ed35e0199bd283526237d848ac861a516260756221",
+  "exclusions": [
+    "transfer chunk directories after their reconstructed archives were verified",
+    "extracted archive duplicates after internal manifests and path safety were verified",
+    "__pycache__ and .DS_Store",
+    "the manifest and summary outputs themselves"
+  ],
+  "file_count": 18105,
+  "global_checker_soundness": "open",
+  "icml_ready": false,
+  "invoice_cost": "not_measured",
+  "manifest": "15_icml_completion/delivery_file_manifest.jsonl",
+  "manifest_sha256": "4638bb1ea6891b197d7164c0796d18681fb404a04f8b91c62bb674b571dd098e",
+  "model_calls_by_manifest": 0,
+  "passed": true,
+  "production_external_validity": "open",
+  "raw_coverage_note": "All non-excluded campaign raw/final files and experiment code are individually hashed. External archives additionally retain their complete internal minimal manifests; reconstructible prompt/canonical omissions are descriptors, not claims that original public assets are embedded.",
+  "required_delivery_files_present": true,
+  "resource_cleanup_sha256": "7f93c165079dfd81d6f71fdc63b3cd12809601eed53a4b07507d7fa6f31814b4",
+  "reviewed_false_positive_count": 2,
+  "reviewed_false_positives": [
+    {
+      "path": "03_实验代码/README.md",
+      "reason": "Documented ALIYUN_API_KEY placeholder; value classification matched placeholder, not an environment reference or credential",
+      "rule": "literal_api_key_assignment",
+      "source_sha256": "646857dba40a70d5f5ba4308d3937fa02348ffdd1827f4db6d3336f89ab333e7"
+    },
+    {
+      "path": "03_实验代码/external_v5_test_verify_download.py",
+      "reason": "Unit-test canary written to secret.txt to verify the scanner; not an Authorization header or credential",
+      "rule": "bearer_token",
+      "source_sha256": "5f40f1a6d842376e52dea4fbf0d68292fc3c11e9193b1967c73b509dbf9fbbb0"
+    }
+  ],
+  "schema_version": "icml_completion_delivery_manifest_summary_v1",
+  "secret_finding_count": 0,
+  "secret_findings": [
+
+  ],
+  "symlink_count": 0,
+  "symlinks": [
+
+  ],
+  "total_bytes": 286719051
+}

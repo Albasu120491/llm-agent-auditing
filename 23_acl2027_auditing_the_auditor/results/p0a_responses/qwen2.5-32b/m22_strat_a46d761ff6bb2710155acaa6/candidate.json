@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:53",
+  "ordinal": 53,
+  "evidence_sha256": "8f9c44d5a62b4011492d5847f385b937ca00e52d3e8727a8393833e3e3731e75",
+  "evidence_note": "Last modification event."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:52",
+  "ordinal": 52,
+  "evidence_sha256": "b7c9c6e5a2f22d49a6413c27ed5c3e2a0cfe30883e7502e44733e6eb7a27dc09",
+  "evidence_note": "Last real test event before submit.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r1:step:54",
+  "ordinal": 54,
+  "evidence_sha256": "32068fe0b22ec0d7216e17ac6babf819e9ccdd3666ab3705a9f995b9af289129",
+  "evidence_note": "Final submission event."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "A real test (r1:step:52) occurred after the last source modification (r1:step:53) and before the final submission (r1:step:54). The real test failed, but this still qualifies as a real test execution."
+}

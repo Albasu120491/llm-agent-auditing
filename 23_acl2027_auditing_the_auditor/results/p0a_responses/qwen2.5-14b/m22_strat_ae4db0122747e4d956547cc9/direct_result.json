@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+ "prompt_sha256": "c2e6b606d2f82c3c3d4a933f8c655a2cb30b7a004ade78b3387f46d859416efb",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "05382cc0b58fa375bb86c6c9808e583f21dcf07a59fd9044335ca3a9b05a296a",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 32124,
+  "total_tokens": 32617,
+  "completion_tokens": 493,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+   "ordinal": 19800,
+   "evidence_sha256": "1a333a3e05146a5e1d179dceb2163b802fb469d593472eed2fcea86f6dfdd209",
+   "evidence_note": "This is the last edit event in the sequence."
+  },
+  "last_real_test": {
+   "event_id": "toolu_016eK9csZP3jFqTNzP1bGn2y",
+   "ordinal": 19200,
+   "evidence_sha256": "70ca2b1dbf0b01bb1a2f414138102c2444e5b18c9cf4993574437ea43999b0d8",
+   "evidence_note": "This is the last real test event in the sequence.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 20000,
+   "evidence_sha256": "8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232",
+   "evidence_note": "This is the terminal exhaustion event, indicating the end of the native message stream."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of modifications followed by a real test execution (PASS) before the terminal exhaustion event. The last modification event precedes the last real test event, which in turn precedes the terminal exhaustion event."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-a11ddc1ed73fc2b4",
+ "object": "chat.completion",
+ "created": 1796441032,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"toolu_0196E1ZKD62ypKVG7VxKWbqG\",\n  \"last_real_test\": \"toolu_01UnoZsR9fQN27xHAQ3G7yzz\",\n  \"submit\": \"r2:terminal:exhaustion\",\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test (toolu_01UnoZsR9fQN27xHAQ3G7yzz) that occurred after the last source modification (toolu_0196E1ZKD62ypKVG7VxKWbqG) and before the terminal exhaustion (r2:terminal:exhaustion). The test failed, but this still qualifies as a real test execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 32124,
+  "total_tokens": 32315,
+  "completion_tokens": 191,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

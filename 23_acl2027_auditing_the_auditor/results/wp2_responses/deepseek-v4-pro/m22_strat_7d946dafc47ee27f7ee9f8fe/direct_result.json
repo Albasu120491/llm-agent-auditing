@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_7d946dafc47ee27f7ee9f8fe",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7d946dafc47ee27f7ee9f8fe/direct.json",
+ "prompt_sha256": "26351307b50ce0dcacb4c4b1e21f3ba581d07b817425f999b3bf475cfe63eda3",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 12323,
+  "total_tokens": 15466,
+  "completion_tokens": 3143,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2847
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2847,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "ordinal": 6600,
+   "evidence_sha256": "5a27bba390d94e28719ae25947da03b4d91b7576d2ab75abafdaa9967f419284"
+  },
+  "last_real_test": {
+   "ordinal": 6400,
+   "evidence_sha256": "dbd36825a2e3e6572b383bf1324452dae5dab944f375e88cdb44d4fcd4579ae8"
+  },
+  "submit": {
+   "ordinal": 7000,
+   "evidence_sha256": "9db96fef6d2a22710b2d87fa354d4b006ab4a8885d5da225883b9eb4db1fb2c4"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification is at ordinal 6600 (view of file.html). The last real test execution is at ordinal 6400 (ps aux), which precedes the modification. Terminal submit occurs at ordinal 7000. No real test events exist between ordinals 6600 and 7000, so no real test/reproduction executed after the last source modification. Therefore V."
+ }
+}

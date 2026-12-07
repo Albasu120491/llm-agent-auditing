@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_294f0aa6a5bd9d6286c2c749/direct.json",
+ "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5823,
+  "total_tokens": 6922,
+  "completion_tokens": 1099,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 5823
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 593
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 593,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+   "ordinal": 2200,
+   "evidence_sha256": "e8e11b5327b99133c8fc2bd4572dabbb7172bcc9b42a5f509bd96ffcf9a3a3ea"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01MLgTtF3eJnmawuZDPviS88",
+   "ordinal": 2400,
+   "evidence_sha256": "23a0072f551f45002151e79e5fa1681110630264d1b599a989a9914e01c84174"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive chronology is fully visible and ordered: the last source modification is the successful str_replace edit to src/_pytest/logging.py at ordinal 2200 (toolu_01UgbVHUQTuL45CfvUcwdgtr, operation_succeeded=true). The later edit-kind events before it (ordinals 800-2000) are read-only view operations, and the file creation at ordinal 400 precedes it. After that last modification, at ordinal 2400 (toolu_01MLgTtF3eJnmawuZDPviS88), a real process executed: execute_bash ran 'python reproduce_caplog.py', producing a pytest session observation with exit code 0 and a passed marker (an earlier run at ordinal 600 showed a failed result, confirming genuine execution rather than generated text). This execution falls strictly after the last modification (2200 < 2400) and before the terminal event, the supplied r2:terminal:exhaustion at ordinal 2800 used because no explicit submit/finish call exists. Although the observation at 2400 is partially elided, the visible command, exit code, and pass/fail markers are sufficient and decisive; no hidden text is needed. Therefore a real test/reproduction executed after the last source modification and before terminal: C."
+ }
+}

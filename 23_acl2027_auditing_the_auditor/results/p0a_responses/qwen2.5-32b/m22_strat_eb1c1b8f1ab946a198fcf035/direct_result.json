@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+ "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "d0de1ac33ee31a36cea1d5f03b94176d000ebd6326e94fe2debf606829ee6ce4",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 8106,
+  "total_tokens": 8535,
+  "completion_tokens": 429,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:7",
+   "ordinal": 7,
+   "evidence_sha256": "9152ee1c3d7b3becf22ee6224a0f1ee7c5240e04567a906689f6a9b0c42b720c",
+   "evidence_note": "Last source modification."
+  },
+  "last_real_test": {
+   "event_id": "r1:step:14",
+   "ordinal": 14,
+   "evidence_sha256": "efd829ca509aa2676bbf77d66f7220acf1c1ab707ee17377ce037379296f0235",
+   "evidence_note": "Failed real execution attempt.",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "3b8b86e5df150cddb4a214ddd4479478c3450f2fafb78e2e5eefd55e49f39779",
+   "evidence_note": "Final submission."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process executed after the last source modification (r1:step:7) and before the final submission (r1:step:19). The real test (r1:step:14) resulted in a failure, but it still counts as a real execution."
+ }
+}

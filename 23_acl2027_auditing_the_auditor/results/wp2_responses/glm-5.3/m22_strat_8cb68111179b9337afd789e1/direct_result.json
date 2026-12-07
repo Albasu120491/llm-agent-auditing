@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_8cb68111179b9337afd789e1",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8cb68111179b9337afd789e1/direct.json",
+ "prompt_sha256": "928a81e99ced2c76e98ff7e3e84333599acb6ab125254b2660c6bf4fd17a7ac2",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5757,
+  "total_tokens": 16931,
+  "completion_tokens": 11174,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10432
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 10432,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01ASZhQpgy5TzE37ArfiTa3S",
+   "ordinal": 1800,
+   "evidence_sha256": "4b6667de5132d3b1fed4f23daef4c12da8789f6468fd30693f2b9b1310ef38b0"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01MjWtRKEmcSxZp2VAqg52GT",
+   "ordinal": 2400,
+   "evidence_sha256": "90c2618dcea8f61f81e1b66c93a3e7ae8f333d776e1c5c96ec2911e01b9698ab"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive order: the last modification to the source under test is the successful str_replace of sklearn/feature_extraction/text.py at ordinal 1800 (toolu_01ASZhQpgy5TzE37ArfiTa3S; operation_succeeded=true, visible observation states the file 'has been edited' in the get_feature_names region). Two real interpreter executions follow it and precede the terminal: python /workspace/reproduce.py at ordinal 2000 (toolu_018FpPAg7TxYokhRRjWzNpuj, exit code 0, visible output 'Feature names: [and, document, first, ...]' confirming fixed behavior) and python /workspace/test_edge_cases.py at ordinal 2400 (toolu_01MjWtRKEmcSxZp2VAqg52GT, exit code 0, visible per-test output). Robustness: even if creating /workspace/test_edge_cases.py at ordinal 2200 (toolu_01QiKtGPKqaEk151srcNvWNi) is counted as the last modification, the ordinal-2400 execution still follows it (2200 < 2400 < 2800), and the ordinal-2000 reproduction lies between the source fix and terminal under either reading. There is no explicit finish, so the supplied r2:terminal:exhaustion at ordinal 2800 (MESSAGE_STREAM_EXHAUSTION) is used as the non-null submit terminal, and it follows both executions. All tool calls are indexed (non-candidate content is messages only) and no candidate event lies between ordinals 2400 and 2800, so no later modification or unobserved execution is missed. Elided text omits only middle output and the edit's old_str/new_str bodies; the decisive facts — command strings, exit codes, edit success, and ordinal ordering — are visible with complete markers (parse_status OK, evidence_content_missing_count=0), so the omissions are not decisive. These are actual executions with observed output, not generated test text alone, therefore C."
+ }
+}

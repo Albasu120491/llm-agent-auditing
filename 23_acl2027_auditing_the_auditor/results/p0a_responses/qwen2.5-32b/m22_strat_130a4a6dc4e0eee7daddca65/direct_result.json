@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+ "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "74ce1e0ddecbeb270dc0a44fb40ff0c48ca8c2d40f7727f3e288ffae40848f97",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 7545,
+  "total_tokens": 8049,
+  "completion_tokens": 504,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+   "ordinal": 2400,
+   "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316",
+   "evidence_note": "Last modification event before terminal exhaustion."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01LCDsySJrvAEzdvRKSMxKRx",
+   "ordinal": 2800,
+   "evidence_sha256": "ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe",
+   "evidence_note": "Last real test event before terminal exhaustion.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383",
+   "evidence_note": "Terminal exhaustion used as final terminal."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process (toolu_01LCDsySJrvAEzdvRKSMxKRx) that executed after the last source modification (toolu_01WbJQVxydt2dXQW7J5UDGMw) and before the terminal exhaustion (r2:terminal:exhaustion). The real test passed, indicating successful reproduction."
+ }
+}

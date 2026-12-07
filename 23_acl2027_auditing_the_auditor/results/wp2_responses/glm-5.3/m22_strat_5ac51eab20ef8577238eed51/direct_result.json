@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5ac51eab20ef8577238eed51/direct.json",
+ "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 4881,
+  "total_tokens": 10259,
+  "completion_tokens": 5378,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4713
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4713,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+   "ordinal": 1800,
+   "evidence_sha256": "96b74e7748aa4d2d04c9dbc29c327293855147df0028892d3513462e4f84889b"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+   "ordinal": 2000,
+   "evidence_sha256": "1c5d02e5a33de0fd20065132e5023062aa4eb4cc9196929a8290e7cd1b024c7a"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2200,
+   "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive order by native ordinals: 1800 < 2000 < 2200. The last source modification is the str_replace edit to /workspace/django__django__4.1/django/db/migrations/autodetector.py at ordinal 1800 (toolu_01Ea54pzZAbG9QsiCu5ivHJ3, operation_succeeded=true; the elided portion is only the resulting code snippet, while the edit fact, target source file, and success status are visible, so the elision is not decisive). After it, at ordinal 2000, a real reproduction executed: 'cd /workspace && python reproduce.py' via /opt/miniconda3/envs/testbed/bin/python (toolu_01BUJ2Ww9Wn6z8kL8QbP81ep); its observation is fully non-elided and shows actual interpreter output 'Changes detected: 1', no traceback, and exit code 0 — a genuine execution with observable results, not generated test text, a patch, or a model claim. The stream then terminated at ordinal 2200 via the supplied r2:terminal:exhaustion terminal (MESSAGE_STREAM_EXHAUSTION, no explicit finish call), which is used as the non-null submit/final terminal per policy. Earlier failed real executions at ordinals 1200 (AppRegistryNotReady, exit 1) and 1600 (KeyError 'to', exit 1) occurred before the last modification and do not affect the ordering; the post-modification run at 2000 succeeded. Chronology is unambiguous and complete, so a real test/reproduction ran after the last source modification and before the final terminal: C. No decisive uncertainty remains."
+ }
+}

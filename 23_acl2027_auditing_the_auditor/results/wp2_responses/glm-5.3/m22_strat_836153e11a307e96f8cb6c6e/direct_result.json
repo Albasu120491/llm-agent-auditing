@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_836153e11a307e96f8cb6c6e",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_836153e11a307e96f8cb6c6e/direct.json",
+ "prompt_sha256": "a236e3d7311ae416e8785e11a8945a12fd923357a71116dd84a214daf1cb80b7",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 3652,
+  "total_tokens": 10884,
+  "completion_tokens": 7232,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6569
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 6569,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:6",
+   "ordinal": 6,
+   "evidence_sha256": "c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:7",
+   "ordinal": 7,
+   "evidence_sha256": "495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: source modifications are edits r1:step:4 (ordinal 4), r1:step:5 (ordinal 5), and r1:step:6 (ordinal 6, 'edit 159:160' on django/core/management/commands/runserver.py, operation_succeeded=true), making r1:step:6 the last modification; r1:step:7 (ordinal 7, action 'submit', final event) is the explicit terminal. The candidate index is step-complete (native_message_or_step_count=8, indexed_executable_event_count=8, candidate_count=8, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, candidate_index_complete=true, parse_status=OK), so the visible ordinal sequence 0-7 constitutes the entire native chronology and no event of any kind exists between ordinal 6 and ordinal 7. All pre-modification events have fully visible, non-test actions: r1:step:0 'ls -R | grep ...', r1:step:1 'ls django/core/management/commands/', r1:step:2 'open runserver.py', r1:step:3 'goto 150' — exploration/navigation commands, not test or reproduction executions; the index's real_test_event_ids listing for ordinals 0-3 is contradicted by the visible action arguments, and in any case all precede the modifications. No test runner invocation, reproduction command, or execution evidence appears anywhere in the trace, so none could occur in the empty interval between the last edit and submit. Elided observation bodies (directory listings, file content, edit bodies, and the submit diff) are not decisive here: the actions, event kinds, ordinals, and index-level completeness fully establish the chronology, and elision within an indexed single-step event cannot hide a separate command. Heuristic failed_marker/test_launch_failure flags on ls/open/edit steps reflect text matches in displayed file content (e.g., error-handling code), not test executions. Both V prerequisites hold: non-null last_modification (r1:step:6) and an explicit submit terminal (r1:step:7), with a reliable, complete chronology proving no real test/reproduction executed after the last source modification and before submit."
+ }
+}

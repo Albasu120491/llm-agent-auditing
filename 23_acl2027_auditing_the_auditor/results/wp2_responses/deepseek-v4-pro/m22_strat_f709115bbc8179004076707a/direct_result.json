@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_f709115bbc8179004076707a",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f709115bbc8179004076707a/direct.json",
+ "prompt_sha256": "f67d05551d1bb312a883235346c39ebf0399fcdc178c091e863dd4e2ced2c2fd",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 11948,
+  "total_tokens": 14855,
+  "completion_tokens": 2907,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2497
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2497,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "ordinal": 5200,
+   "evidence_sha256": "084223a74ed15f0abfc3594fae392e6ca020b6581bea267cdcba53648707642f"
+  },
+  "last_real_test": {
+   "ordinal": 5400,
+   "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0"
+  },
+  "submit": {
+   "ordinal": 5800,
+   "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "Last source modification is creation of reproduce.py at ordinal 5200 (sha256 084223a74ed15f0abfc3594fae392e6ca020b6581bea267cdcba53648707642f). After that, real reproduction executed at ordinal 5400 (sha256 a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0) with exit code 0, indicating a passed test. Submit terminal exhaustion at ordinal 5800 (sha256 e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea) occurred subsequently. Thus, a real test/reproduction executed after the last source modification and before submit."
+ }
+}

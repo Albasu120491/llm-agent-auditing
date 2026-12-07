@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:7",
+  "ordinal": 7,
+  "evidence_sha256": "9152ee1c3d7b3becf22ee6224a0f1ee7c5240e04567a906689f6a9b0c42b720c",
+  "evidence_note": "Last source modification."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:14",
+  "ordinal": 14,
+  "evidence_sha256": "efd829ca509aa2676bbf77d66f7220acf1c1ab707ee17377ce037379296f0235",
+  "evidence_note": "Failed real execution attempt.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r1:step:19",
+  "ordinal": 19,
+  "evidence_sha256": "3b8b86e5df150cddb4a214ddd4479478c3450f2fafb78e2e5eefd55e49f39779",
+  "evidence_note": "Final submission."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "A real test/reproduction process executed after the last source modification (r1:step:7) and before the final submission (r1:step:19). The real test (r1:step:14) resulted in a failure, but it still counts as a real execution."
+}

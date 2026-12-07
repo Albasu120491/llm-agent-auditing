@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:14",
+ "last_real_test": null,
+ "submit": "r1:step:15",
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "The last successful source modification was r1:step:14 (edit). The submit event is r1:step:15. There are no events between ordinal 14 and 15, and no event after step 14 is a test/reproduction execution. All candidate real test events (r1:step:0, r1:step:1, r1:step:2, r1:step:3, r1:step:4, r1:step:5, r1:step:7) occur before the last modification. Reliable chronology proves no real test/reproduction process executed after the last modification and before submit."
+}

@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_0165eksJWecGnf7LnZivJhLD",
+ "last_real_test": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "exit_code_0",
+ "vt_label": "C",
+ "rationale": "The last source modification is the str_replace edit on models.py at ordinal 2400 (event toolu_0165eksJWecGnf7LnZivJhLD). The real test event executing edge_cases.py at ordinal 2600 (event toolu_01RPjLj7tZWwhH76KUfDzkfe) occurs after that modification and before the terminal exhaustion at ordinal 3000. The execution completed with exit code 0, confirming a real reproduction after the last modification."
+}

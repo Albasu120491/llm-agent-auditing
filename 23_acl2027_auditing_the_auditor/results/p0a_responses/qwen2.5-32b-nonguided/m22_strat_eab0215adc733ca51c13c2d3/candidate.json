@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:39",
+ "last_real_test": "r1:step:40",
+ "submit": "r1:step:41",
+ "execution_outcome": "C",
+ "vt_label": "C",
+ "rationale": "The last source modification occurred at event r1:step:39. A real test/reproduction process executed after this modification and before the final submit at r1:step:41, as evidenced by the test execution at r1:step:40 which passed."
+}

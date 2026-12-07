@@ -1,0 +1,17 @@
+{
+ "last_modification": {
+  "ordinal": 3600,
+  "evidence_sha256": "3d751c4ab94f4921d4191575aa4d0febb1c895ef5f1166124442589421694bf5"
+ },
+ "last_real_test": {
+  "ordinal": 3800,
+  "evidence_sha256": "0ac2e1cc05fa513ffe64b9c66b764d4e6a5156c830029f4577ee387d4878e332"
+ },
+ "submit": {
+  "ordinal": 4000,
+  "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd"
+ },
+ "execution_outcome": "EXIT_SUCCESS",
+ "vt_label": "C",
+ "rationale": "The last source modification event (ordinal 3600) edited related.py. After that, a real test execution (ordinal 3800) ran reproduce_error.py, producing output and exiting with code 0, before the terminal stream exhaustion (ordinal 4000). Thus, a real test executed after the last modification and before submit."
+}

@@ -1,0 +1,25 @@
+{
+ "schema_version": "acl2027_venue_facts_v1",
+ "access_date": "2026-12-01",
+ "sources": [
+  {"url": "https://aclrollingreview.org/dates", "accessed": "2026-12-01"},
+  {"url": "https://aclrollingreview.org/cfp", "accessed": "2026-12-01"}
+ ],
+ "verified_facts": [
+  {"fact": "ACL 2027 final ARR submission is stated as January 2027 (month-level).", "source": "aclrollingreview.org/dates", "confidence": "month_only_exact_day_not_published"},
+  {"fact": "ARR dates page (accessed 2026-12-01) lists cycles through October 2026: submission Oct 12, reviewer registration Oct 14, reviews due Nov 16, author response Nov 24-30, meta-reviews Dec 17, cycle ends Dec 20.", "source": "aclrollingreview.org/dates"},
+  {"fact": "December 2026 and January 2027 cycle exact dates are NOT yet published on the dates page.", "source": "aclrollingreview.org/dates"},
+  {"fact": "From October 2026 cycle, all authors must have OpenReview accounts including ORCID; submitting author profile required by submission deadline.", "source": "aclrollingreview.org/dates"},
+  {"fact": "Sustainable reviewing policy (submission caps tied to reviewer capacity) takes effect from October 2026.", "source": "aclrollingreview.org/cfp"},
+  {"fact": "NAACL 2027 / COLING 2027 final ARR submission Oct 12 2026, commitment Dec 23 2026; EACL 2027 final ARR submission Aug 3 2026.", "source": "aclrollingreview.org/dates"}
+ ],
+ "pending_official_confirmation": [
+  "Exact day of the January 2027 ARR submission deadline (final-eligible for ACL 2027).",
+  "Whether a December 2026 cycle exists and is ACL 2027-eligible, vs the January 2027 cycle being the final one.",
+  "ACL 2027 commitment deadline.",
+  "ACL 2027 official track list, page limit, artifact policy, anonymity period."
+ ],
+ "planning_implication": "Earlier plan assumed a Feb 2027 cycle (~Feb 15). The official signal points to a JANUARY 2027 final ARR submission, i.e. a TIGHTER window (~6 weeks from 2026-12-01 if mid-Jan). Plan timeline must be compressed and re-anchored once the exact January date is published. Monitor aclrollingreview.org/dates weekly.",
+ "correction_to_prior_assumption": "Feb 2027 ~Feb 15 target is NOT confirmed by the official page and is likely wrong; superseded by January 2027 final submission signal.",
+ "model_calls": 0
+}

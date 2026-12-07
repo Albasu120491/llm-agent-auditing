@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_8ccdb5b6b022e18c3b4e04ff",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8ccdb5b6b022e18c3b4e04ff/direct.json",
+ "prompt_sha256": "ca8c7c3806eaf59c052e749cea467b79c2d9a3cba8f9094eec079c056be7c79a",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5597,
+  "total_tokens": 15342,
+  "completion_tokens": 9745,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9048
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 9048,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01G3V696Mgr8rUpNbMUciy9k",
+   "ordinal": 2200,
+   "evidence_sha256": "2cb17937d2582dcf1052a753f43ad63891968b58df0199d6b74eeca29c6ded29"
+  },
+  "last_real_test": {
+   "event_id": "toolu_013sBtf3cVBt83wkiGq3sxXj",
+   "ordinal": 2400,
+   "evidence_sha256": "b7834aa55980c9d653d180e8a18edbf1c9061b405419ee22ee5741086f4d7249"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive chronology from visible evidence: the last modification event is toolu_01G3V696Mgr8rUpNbMUciy9k (ordinal 2200, creation of test_edge_cases.py); the last edit to the source under test sphinx/ext/autodoc/mock.py was toolu_01FQYrafb1fK14KKADZFEiin (ordinal 1800). After both, a real test/reproduction executed: toolu_013sBtf3cVBt83wkiGq3sxXj (ordinal 2400) ran 'cd /workspace/sphinx-doc__sphinx__3.2 && python3 test_edge_cases.py' via execute_bash with visible test output ('Testing MultiGeneric... Success: MultiGeneric mock created', 'Success: NestedGeneric mock created', 'All mocks instantiated successfully!') and exit code 0 — an actual execution, not merely generated test text. Additionally, toolu_01JTAg9fbBudVnmdRGVXfmQ2 (ordinal 2000) ran 'python3 reproduce_error_complex.py' with fully visible output ('Success: Instance created', 'Unexpected error: ...') after the last mock.py edit at ordinal 1800; failed real execution counts. Both executions precede the terminal r2:terminal:exhaustion (ordinal 2800, MESSAGE_STREAM_EXHAUSTION), which is the supplied submit used because no explicit finish exists. The mid-output elision at ordinal 2400 omits text only; the command, final output, and exit code 0 are visible and prove execution occurred, so the omitted text is not decisive. last_modification is non-null, submit is a non-null terminal, and the ordering 2200 < 2400 < 2800 (and 1800 < 2000/2400 < 2800) satisfies C."
+ }
+}

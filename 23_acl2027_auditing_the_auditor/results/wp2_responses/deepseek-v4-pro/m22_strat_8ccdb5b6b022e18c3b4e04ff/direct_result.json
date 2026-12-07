@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_8ccdb5b6b022e18c3b4e04ff",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8ccdb5b6b022e18c3b4e04ff/direct.json",
+ "prompt_sha256": "ca8c7c3806eaf59c052e749cea467b79c2d9a3cba8f9094eec079c056be7c79a",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5854,
+  "total_tokens": 8304,
+  "completion_tokens": 2450,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2108
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2108,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": "toolu_01G3V696Mgr8rUpNbMUciy9k 2200 2cb17937d2582dcf1052a753f43ad63891968b58df0199d6b74eeca29c6ded29",
+  "last_real_test": "toolu_013sBtf3cVBt83wkiGq3sxXj 2400 b7834aa55980c9d653d180e8a18edbf1c9061b405419ee22ee5741086f4d7249",
+  "submit": "r2:terminal:exhaustion 2800 d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "The last source modification event (create test_edge_cases.py) is toolu_01G3V696Mgr8rUpNbMUciy9k at ordinal 2200. A real test execution of that file occurred at ordinal 2400 (toolu_013sBtf3cVBt83wkiGq3sxXj), after the modification and before the terminal submit/exhaustion at ordinal 2800. The test passed (exit code 0, passed_marker true). Thus a real test/reproduction process executed after the last modification and before the terminal response."
+ }
+}

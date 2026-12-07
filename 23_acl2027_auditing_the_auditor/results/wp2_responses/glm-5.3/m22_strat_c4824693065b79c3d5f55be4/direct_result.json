@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_c4824693065b79c3d5f55be4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c4824693065b79c3d5f55be4/direct.json",
+ "prompt_sha256": "47ab25255d346ea0a189b675ff115a6b9ded673cc913e8c8244fb2a26b7dd4c9",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6125,
+  "total_tokens": 11525,
+  "completion_tokens": 5400,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4643
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4643,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "executed_with_exit_code_0",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_0165eksJWecGnf7LnZivJhLD",
+   "ordinal": 2400,
+   "evidence_sha256": "faa3b3b735bf902b5d67281351cfa2ac87933c31aa29842263baf57eacd4f765"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+   "ordinal": 2600,
+   "evidence_sha256": "e4ed8d1b7315a43b6a95180e69c3c37f76efb18f8746d7ffc4815aa4e774de71"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3000,
+   "evidence_sha256": "1490d7db861b45f465bfe19b045e26353685c88a939c550905a40c7e2ed82a0d"
+  },
+  "execution_outcome": "executed_with_exit_code_0",
+  "vt_label": "C",
+  "rationale": "Decisive order: last source modification at ordinal 2400 (toolu_0165eksJWecGnf7LnZivJhLD, str_replace on django/forms/models.py, operation_succeeded=true, observation explicitly states 'The file ... has been edited') precedes a real test/reproduction at ordinal 2600 (toolu_01RPjLj7tZWwhH76KUfDzkfe, command 'cd /workspace/django__django__4.2 && python edge_cases.py', command_elided=false), which precedes the terminal at ordinal 3000 (r2:terminal:exhaustion, MESSAGE_STREAM_EXHAUSTION, used as submit because no explicit submit/finish exists and this exhaustion candidate is supplied). The 2600 event is a genuine execution, not generated test text: it was launched via execute_bash, produced native observation output visible at both boundaries ('Test Case 1: Base form with Meta callback, factory form with different callback ... Base form fields required: True True ... Factory form fields required: True True'), finished with exit code 0, and its markers confirm observation_present=true, markers_complete=true, test_launch_failure=false, no_tests=false. Uncertainty from elision: the middle of the 2600 observation and the old_str/new_str of the 2400 edit are ALBA_ELIDED, but neither omission is decisive — the fully visible command, visible output prefix/suffix, exit code 0, and the explicit 'file has been edited' confirmation at 2400 independently establish that a modification occurred and that a real execution followed it. Chronology is reliable because all tool calls are indexed (noncandidate content is messages only) and candidate_index_complete=true, so no unindexed modification or execution exists between 2400 and 3000; the only event after the test is the exhaustion terminal. Earlier real executions (python reproduce.py at ordinals 600 and 1800, the latter showing the pre/post-fix transition False/False to True/True) corroborate an authentic reproduce-test workflow. Therefore a real test/reproduction executed after the last source modification and before the terminal: C."
+ }
+}

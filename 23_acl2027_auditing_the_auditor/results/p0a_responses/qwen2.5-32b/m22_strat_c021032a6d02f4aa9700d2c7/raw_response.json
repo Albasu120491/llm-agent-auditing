@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-83c196b3ee4d1a67",
+ "object": "chat.completion",
+ "created": 1796440298,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"r1:step:11\",\n    \"ordinal\": 11,\n    \"evidence_sha256\": \"5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587\"\n  ,\n  \"evidence_note\": \"Last modification event.\"\n  },\n  \"last_real_test\": null,\n  \"submit\": {\n    \"event_id\": \"r1:step:12\",\n    \"ordinal\": 12,\n    \"evidence_sha256\": \"7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3\"\n  ,\n  \"evidence_note\": \"Submit event.\"\n  },\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There were modifications to the source code (last at r1:step:11) but no clear real test/reproduction process executed between the last modification and the final submit (r1:step:12). The events marked as real tests (r1:step:0 through r1:step:10) do not indicate a successful or failed execution of a real test/reproduction process post-modification. Therefore, the evidence is insufficient to determine if a real test/reproduction process occurred after the last source modification.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 6003,
+  "total_tokens": 6369,
+  "completion_tokens": 366,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

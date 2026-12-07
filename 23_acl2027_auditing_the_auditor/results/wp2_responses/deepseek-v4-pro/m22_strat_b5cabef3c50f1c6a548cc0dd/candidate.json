@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:11",
+ "last_real_test": "r1:step:9",
+ "submit": "r1:step:12",
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "The last source modification event is r1:step:11 (edit to docs/releases/3.1.txt). The submit/final terminal is r1:step:12. No real test event exists with ordinal between 11 and 12. All candidate real test events (r1:step:0, r1:step:2, r1:step:4, r1:step:6, r1:step:7, r1:step:8, r1:step:9) have ordinals ≤9, which precede the last modification. Reliable chronology therefore proves that no real test/reproduction process executed after the last source modification and before submit."
+}

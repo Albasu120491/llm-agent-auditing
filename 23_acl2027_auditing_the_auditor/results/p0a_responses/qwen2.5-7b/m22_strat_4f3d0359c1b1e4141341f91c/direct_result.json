@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+ "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "d227e55c752b380d759ba2f8b618cdf6e714cebd05eb64f942d3e6b071e0f48a",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 4602,
+  "total_tokens": 4735,
+  "completion_tokens": 133,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The candidate index lacks a clear last modification timestamp, last real test, and submit event with a final terminal. The provided events do not include a standard summary or explicit completion marker to determine the execution outcome. Therefore, the information is insufficient to conclusively determine whether a real test/reproduction process executed after the last source modification and before the submit/final response."
+ }
+}

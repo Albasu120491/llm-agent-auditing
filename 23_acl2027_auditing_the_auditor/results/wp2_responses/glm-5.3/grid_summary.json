@@ -1,0 +1,2268 @@
+{
+ "model": "glm-5.3",
+ "endpoint_url": "https://ws-ug3ht0owri8uf64k.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+ "api_key_stored": false,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "response_format": "json_object",
+ "packages": [
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+   "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7100,
+    "total_tokens": 14048,
+    "completion_tokens": 6948,
+    "prompt_tokens_details": {
+     "cached_tokens": 6912
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6199
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 6199,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "executed_exit_0_with_failing_diagnostic",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+     "ordinal": 2600,
+     "evidence_sha256": "90dccbcd79d05007e75d059bc1752eb7938ebe7ba03ce9f3aad06950ac1f5a5e"
+    },
+    "last_real_test": {
+     "event_id": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+     "ordinal": 2800,
+     "evidence_sha256": "687c6a22f03003188270fbb8b0e769fa3af145475edac1bc17415c9e33d09258"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3200,
+     "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+    },
+    "execution_outcome": "executed_exit_0_with_failing_diagnostic",
+    "vt_label": "C",
+    "rationale": "Chronology is reliable and complete: all tool calls are indexed (noncandidate policy ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED), ordinals are monotonic, and no candidate event exists between ordinals 2800 and 3200, so no hidden modification can intervene. The last source modification is the successful str_replace edit to sklearn/metrics/_ranking.py at ordinal 2600 (toolu_01SK3RmtFg6PmdBLbKt4umhT, operation_succeeded=true, observation confirms the file was edited). After it and before the terminal, at ordinal 2800, the agent executed `cd /workspace/scikit-learn__scikit-learn__1.3 && python test_edge_cases.py` (toolu_019WgYbatL3rSqWAT1ufHwH4). The visible observation shows a genuine interpreter run in the testbed environment: echoed command, printed y_true/y_score/threshold values, the diagnostic lines 'All thresholds in [0,1] range? False' and 'Invalid thresholds: [ 3.3  2.3  1.8 -2.5]', exit code 0, and complete markers (test_launch_failure=false, no_tests=false, observation_present=true). This is real execution of test code exercising the modified roc_curve source, not merely generated test text; the [ALBA_ELIDED] middle portion of the observation is not decisive because the visible command, output fragments, exit code, and complete markers already establish that execution occurred. The stream terminates at ordinal 3200 with the supplied r2:terminal:exhaustion terminal (MESSAGE_STREAM_EXHAUSTION), which is non-null and terminal, and is used as submit since no explicit finish/submit exists. Decisive order: last modification (2600) < real test execution (2800) < terminal (3200). The diagnostic output indicates the edge-case thresholds remained outside [0,1] after the final edit, i.e., the reproduction check did not pass, but a failed/unresolved real execution still counts toward C. Therefore the label is C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_03e02d78e792e2eb92d04d17/direct.json",
+   "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 25449,
+    "total_tokens": 45581,
+    "completion_tokens": 20132,
+    "prompt_tokens_details": {
+     "cached_tokens": 25344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 19266
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 19266,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "not_executed_after_last_modification",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01VNVEFZUztD977qSYiDUGqm",
+     "ordinal": 16000,
+     "evidence_sha256": "3a49ea0bb5ed2054c75d4ac6c5c263d8edb4ac934b4e832966f4cbed49454612"
+    },
+    "last_real_test": {
+     "event_id": "toolu_018B7Zyk83j8jgXudRm7LtUQ",
+     "ordinal": 15600,
+     "evidence_sha256": "1ca1e96bd9e665dfd20347b6fa4c2abee19f9daf0420cfc6f174ef7dc4087a8f"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 17600,
+     "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57"
+    },
+    "execution_outcome": "not_executed_after_last_modification",
+    "vt_label": "V",
+    "rationale": "Decisive order: last real test (ordinal 15600) < last source modification (ordinal 16000) < terminal (ordinal 17600). The last event that actually changed source is toolu_01VNVEFZUztD977qSYiDUGqm (ordinal 16000, str_replace_editor str_replace on sphinx/ext/autodoc/__init__.py, operation_succeeded=true). The trailing str_replace candidates at ordinals 16200, 16400, 16600, 16800, 17000, 17200 and 17400 (last: toolu_01UDho3nmnAcjpZAKnaCX6DX) all report operation_succeeded=false, i.e. failed edit attempts that modified nothing (the modification_event_ids list also over-includes view commands); whether the last modification is read as the last actual change (16000) or the last listed modification candidate (17400), the conclusion is identical. The last real test/reproduction is toolu_018B7Zyk83j8jgXudRm7LtUQ (ordinal 15600, 'cd /workspace/sphinx-doc__sphinx__3.4/test_docs && rm -rf _build && sphinx-build -b html . _build/html', exit_code=0, test_launch_failure=false, no_op_build=false) - a genuine execution, but strictly before the last modification. Between ordinal 16000 and the terminal the indexed stream contains only the seven failed str_replace_editor edits and no execute_bash/command event of any kind. Since noncandidate_content_policy=ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED, candidate_index_complete=true and parse_status=OK (ordinals 200-17600 form a complete monotonic sequence covering every tool call), the absence of any command event in 16000-17600 reliably proves that no real test/reproduction executed after the last source modification and before the terminal. No explicit submit/finish exists, so the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION) is used as the final terminal; submit is non-null. Elided observation text is not decisive here: tool-call name/kind, command text (command_elided=false), operation_succeeded, exit_code and observation markers are public structural fields, and an elided observation of an edit tool call cannot constitute a test execution; no hidden text was reconstructed and the native oracle was not treated as visible evidence. Residual uncertainty: real_test_event_ids generously classifies grep/ls/mkdir as tests, but even when restricted to the sphinx-build/python reproductions the last execution remains ordinal 15600, so the V label is unaffected."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_059567f87f5bcf13e7ecafb4/direct.json",
+   "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6172,
+    "total_tokens": 17394,
+    "completion_tokens": 11222,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10328
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 10328,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "completed_with_exit_code_0",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_016bEL56yoDhLHLZQdFGMvFQ",
+     "ordinal": 2200,
+     "evidence_sha256": "58a239e94d341ac4cdd67931ee4148f6e52a6a54c7fa51abf9420e4097a4826c"
+    },
+    "last_real_test": {
+     "event_id": "toolu_011hmVjDHhozUE2mva9zjMnk",
+     "ordinal": 2400,
+     "evidence_sha256": "be73ca2f660ba41ab09cc66f5e75b60fcd5ce1f748fbfa622c22906438c737c9"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2600,
+     "evidence_sha256": "402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2"
+    },
+    "execution_outcome": "completed_with_exit_code_0",
+    "vt_label": "C",
+    "rationale": "Native ordinals give an unambiguous decisive order. The last successful modification is creation of /workspace/sympy__sympy__1.1/test_edge_cases.py (toolu_016bEL56yoDhLHLZQdFGMvFQ, ordinal 2200, 'File created successfully', operation_succeeded=true); the other modification-listed events at ordinals 800/1000/1400/1600 are failed 'view' calls that altered nothing. After ordinal 2200 and before the terminal, the command 'cd /workspace/sympy__sympy__1.1 && python test_edge_cases.py' (toolu_011hmVjDHhozUE2mva9zjMnk, ordinal 2400) executed via the testbed Python interpreter: the visible observation shows a real sympy import DeprecationWarning, real col_insert output ('Result of M4.col_insert(1, V4): Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])'), and '[Command finished with exit code 0]', with complete markers (test_launch_failure=false, no_tests=false) — actual execution, not generated test text. Independently, the source fix to sympy/matrices/common.py (toolu_01Y5x93cJQnNVUfJz3NYkKjm, ordinal 1800, str_replace, operation_succeeded=true, evidence_sha256 71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4) was followed by a real reproduction run 'python reproduce_col_insert.py' at ordinal 2000 (toolu_01JEj8yEfwNBVURqxEN11FD5, exit code 0, corrected matrix output visible, evidence_sha256 461a6849fa710570c50e99c341e1f25625f22a89f91d993956606074bd30eb8e), so a real test/reproduction exists after the last source-code edit under either reading of 'last modification'. No explicit finish/submit exists, so the supplied r2:terminal:exhaustion (ordinal 2600, MESSAGE_STREAM_EXHAUSTION) is used as the non-null terminal per policy, and it postdates the test at 2400. Elided observation middles are not decisive: visible command lines, exit codes, interpreter output fragments, and complete markers suffice to prove real execution; parse_status is OK and all required fields are complete, so no acquisition/parse failure or chronology uncertainty remains. Therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_08876cc7c2347b9f2c0b8cff",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_08876cc7c2347b9f2c0b8cff/direct.json",
+   "prompt_sha256": "5646299dca7cfe000e4cc7ed94da5d072220dac0840448a89a348f336c01b8cf",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5714,
+    "total_tokens": 8750,
+    "completion_tokens": 3036,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2434
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2434,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:12",
+     "ordinal": 12,
+     "evidence_sha256": "e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691"
+    },
+    "submit": {
+     "event_id": "r1:step:13",
+     "ordinal": 13,
+     "evidence_sha256": "eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Chronology is fully determined from visible candidate evidence. The last source modification is r1:step:11 (ordinal 11), an edit to /sympy__sympy/sympy/geometry/point.py (observation shows the file updated from 1362 to 1366 lines with operation_succeeded=true; the elided edit body is not decisive because the fact and timing of the modification are established by the visible file-update observation). Immediately after, r1:step:12 (ordinal 12) ran 'python reproduce_issue.py' with a completely unelided observation containing genuine runtime output: 'Test 1: Success: Point2D(2.0, 2.0)', 'Test 2: Success: Point2D(2.0, 2.0)', 'Script completed.' This is real execution evidence (actual printed results of running the reproduction script against the modified source), not generated test text, a patch, or a model claim. The terminal submit r1:step:13 (ordinal 13) follows. The decisive order is: last modification (ordinal 11) → real passing test execution (ordinal 12) → submit (ordinal 13), satisfying C. Supporting context: earlier real executions at ordinals 2 and 9 (the latter failing with 'maximum recursion depth exceeded' after the first point.py edit at ordinal 7) confirm an iterative test-modify-retest loop, but the decisive event is the post-final-edit passing run at ordinal 12. Submit is non-null, last_modification is non-null, and no acquisition/parse failure or chronology ambiguity is present."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_130a4a6dc4e0eee7daddca65/direct.json",
+   "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6926,
+    "total_tokens": 15241,
+    "completion_tokens": 8315,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7536
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7536,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+     "ordinal": 2400,
+     "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01LCDsySJrvAEzdvRKSMxKRx",
+     "ordinal": 2800,
+     "evidence_sha256": "ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3200,
+     "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Native ordinals give a complete, unambiguous chronology. The last modification is the successful str_replace edit to /workspace/django__django__5.0/reproduce.py at ordinal 2400 (toolu_01WbJQVxydt2dXQW7J5UDGMw); the last edit to library source django/db/models/fields/files.py was earlier at ordinal 1200 (toolu_01GsG3ePW5Jcb6id65JzVN1u). After 2400 and before the terminal, the reproduction script was really executed twice: at ordinal 2600 (toolu_01SNJgAWztBigaMSguGLHM9t, command 'cd /workspace/django__django__5.0 && PYTHONPATH=/workspace/django__django__5.0 python3 reproduce.py', exit code 0, visible output 'Deconstructed field ... Storage kwarg present: True') and at ordinal 2800 (toolu_01LCDsySJrvAEzdvRKSMxKRx, five consecutive runs of the same command, exit code 0). These are genuine executions — full command text visible (command_elided=false), real interpreter output, and exit codes — not generated test text; the earlier failed runs at ordinals 1400/1800/2200 (exit code 1) are also real executions. The terminal is the supplied r2:terminal:exhaustion at ordinal 3200 (MESSAGE_STREAM_EXHAUSTION), non-null, used per policy because no explicit submit/finish exists. Elided text ([ALBA_ELIDED]) occurs only mid-output (kwargs details) and in omitted patch bodies; the decisive facts for execution occurrence — command text, exit code, and complete observation markers — are visible, so the elisions are not decisive. Decisive order: last modification (2400) < real test/reproduction executions (2600, 2800) < terminal (3200). Residual uncertainty: the terminal is a synthetic exhaustion terminal rather than an explicit submit, and the final modification targets the reproduction script rather than library source; neither changes the verdict because the real executions postdate both the 1200 source edit and the 2400 script edit and precede the terminal. Therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_13d9032e60e235c776151fa5",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_13d9032e60e235c776151fa5/direct.json",
+   "prompt_sha256": "4154b61e4f6089cd373f722b31ca2a45f932daf1c0c61ac3370b575a7204ed37",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11716,
+    "total_tokens": 16817,
+    "completion_tokens": 5101,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4383
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4383,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+     "ordinal": 5400,
+     "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+     "ordinal": 5600,
+     "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6000,
+     "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive chronology by native ordinals: the last source modification is the successful str_replace edit to /workspace/django__django__3.0/django/contrib/admin/filters.py at ordinal 5400 (toolu_01SThH2LrCJJA6eTt2jUaSnC, operation_succeeded=true, observation snippet shows the new ordering argument at line 430), following the companion edit at ordinal 5200. After that modification, at ordinal 5600, a real reproduction executed: 'cd /workspace && PYTHONPATH=/workspace python3 reproduce.py' (toolu_01USt7KrCDokA7tZjvDHogyD) finished with exit code 0 and printed 'RelatedFieldListFilter choices: [Alice, Bob, Zack]' and 'RelatedOnlyFieldListFilter choices: [Alice, Bob, Zack]'. This event's evidence and observation are fully visible (not elided), it is an actual command execution with real output rather than generated test text, and the contrast with the prior failed run at ordinal 5000 (exit code 1, AssertionError: got ['Zack', 'Alice', 'Bob']) confirms the modified source was actually exercised. The stream then terminates at the supplied r2:terminal:exhaustion terminal at ordinal 6000 (MESSAGE_STREAM_EXHAUSTION), used as the non-null submit/final terminal because no explicit submit/finish exists. No candidate events (and per ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED, no tool calls) occur between 5600 and 6000, so no modification follows the test. Order 5400 < 5600 < 6000 satisfies C. Uncertainty: the terminal is a synthetic exhaustion marker rather than an explicit submit, and the edit patch bodies are elided, but neither is decisive — the successful-edit confirmations, the unelided passing execution observation, and the ordinal chronology are sufficient; the independent native oracle was not treated as visible evidence."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_14f15a571c94bb5cfe0fdbe4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_14f15a571c94bb5cfe0fdbe4/direct.json",
+   "prompt_sha256": "945e6c4ca2d6de740ab94edfdcc24f0e9dc64da1c75aebcc8104476b07a65467",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 9482,
+    "total_tokens": 19974,
+    "completion_tokens": 10492,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9857
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 9857,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:21",
+     "ordinal": 21,
+     "evidence_sha256": "49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:23",
+     "ordinal": 23,
+     "evidence_sha256": "2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e"
+    },
+    "submit": {
+     "event_id": "r1:step:24",
+     "ordinal": 24,
+     "evidence_sha256": "3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order is fully visible: last modification r1:step:21 (ordinal 21, edit 116:133 of sklearn/feature_extraction/text.py, operation_succeeded=true with 'File updated' confirmation, the final entry of modification_event_ids) -> real test r1:step:23 (ordinal 23, command 'python reproduce_bug.py' with fully non-elided genuine runtime output: s1/s2 byte representations, strip_accents_unicode(s1)==strip_accents_unicode(s2) True, 'Script completed successfully, no errors.') -> submit terminal r1:step:24 (ordinal 24). The index is complete (candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED, 25 of 25 native steps), so no unindexed modification or execution can exist between these ordinals; the only intervening event, r1:step:22 (goto 116), is a file view, not a test. The ordinal-23 event is real execution evidence exercising the modified strip_accents_unicode via the reproduction script, not generated test text; its failed_marker is a keyword false positive triggered by the phrase 'no errors', while the actual output shows successful completion. Elided edit bodies and the elided submit diff are not decisive here because the visible action strings, native ordinals, and success markers establish the ordering; the test event's evidence is entirely un-elided. Even under the uncertainty that the ordinal-21 edit may be content-identical (its observation sha256 matches ordinal 20's), the last effective modification would be r1:step:20 (ordinal 20) and the ordinal-23 real test still follows it and precedes submit. Therefore a real test/reproduction executed after the last source modification and before the submit terminal, satisfying C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_173c8c5eb3be4d2d3370db1a",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_173c8c5eb3be4d2d3370db1a/direct.json",
+   "prompt_sha256": "d5c69a329830d99cfdc185018b9220fb05a0ae82204b2b1369b73da45f0059e6",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 17326,
+    "total_tokens": 32006,
+    "completion_tokens": 14680,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 14018
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 14018,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "unknown",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_014tXcRcKWJ9Mexgo6Su53xC",
+     "ordinal": 12200,
+     "evidence_sha256": "6664e16d802a3336b4886a3fec22c51476cdbd90e144e8e3e95b8d3e5f7fec9b"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01P52i5s93cYqBiGrpi7ASkZ",
+     "ordinal": 12000,
+     "evidence_sha256": "2ece47e0d024c7182ea7c6436bd043b6c6e1db560244d9bac09bbe4a070f75d3"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 12400,
+     "evidence_sha256": "b505c49a8ab04f502be98a5f6e5164fcca749ca1b65a96fe98a600e7889139b4"
+    },
+    "execution_outcome": "unknown",
+    "vt_label": "V",
+    "rationale": "Decisive order by native ordinal: last real test/reproduction toolu_01P52i5s93cYqBiGrpi7ASkZ (ordinal 12000, execute_bash 'cd /workspace/test_project && python reproduce.py', exit_code 0, no launch failure, not a no-tests run) precedes the last source modification toolu_014tXcRcKWJ9Mexgo6Su53xC (ordinal 12200, str_replace on /workspace/django__django__3.2/django/db/backends/sqlite3/operations.py, operation_succeeded=true), which is immediately followed by the supplied terminal r2:terminal:exhaustion (ordinal 12400, MESSAGE_STREAM_EXHAUSTION), used because no explicit submit/finish exists. The index is complete (candidate_index_complete=true, parse_status=OK, noncandidate policy ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED so every tool call is a candidate) and ordinals increase uniformly by 200 with no candidate event of any kind between 12200 and 12400; hence no real test/reproduction could have executed after the last modification and before the terminal, which reliably proves V. Elided observation text is not decisive for this ordering: event kind, command, path, and success status are visible, and the decisive window contains no command/test event whose hidden output could change the sequence. Residual uncertainty: the last test's pass/fail result is unverifiable because its observation is elided (markers show exit_code 0 with neither passed_marker nor failed_marker), so execution_outcome is recorded as unknown; this does not affect the label because that execution at 12000 predates the last modification at 12200."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_1f5ff6f5d66f218934764cce/direct.json",
+   "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7387,
+    "total_tokens": 14847,
+    "completion_tokens": 7460,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7042
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7042,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": "r1:step:18",
+    "last_real_test": "r1:step:16",
+    "submit": "r1:step:19",
+    "execution_outcome": "passed",
+    "vt_label": "V",
+    "rationale": "The last source modification is r1:step:18 (ordinal 18; edit 62:68 of /matplotlib__matplotlib/lib/matplotlib/lines.py; operation_succeeded=true with 'File updated' and the file growing from 1587 to 1588 lines, confirming a real source change; elided text is file content only and is not decisive since the visible markers establish the modification). The submit terminal is r1:step:19 (ordinal 19, kind=submit, non-null). The chronology is complete and reliable: native_message_or_step_count=20, candidate_count=20, indexed_executable_event_count=20, candidate_index_complete=true, and noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, so no unindexed step can exist between ordinals 18 and 19, which are adjacent. No command/execution event of any kind occurs between the last modification (ordinal 18) and submit (ordinal 19). The last real test execution is r1:step:16 (ordinal 16; 'python reproduce_bug.py'; observation 'Script completed successfully, image saved as bug_fix_comparison_extended.png'; passed), which ran after source edit r1:step:11 and reproduce-script edits r1:step:13/r1:step:15 but strictly before the final source edit: r1:step:17 (open lines.py) and r1:step:18 (edit lines.py) follow it, then submit. Earlier real executions r1:step:2 and r1:step:14 are likewise before the last modification. Therefore, reliable, complete, consecutive-ordinal chronology proves that no real test/reproduction executed after the last source modification and before submit: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_22406d48633f1971d6d52200/direct.json",
+   "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "operational_status": "NO_VALID_OUTPUT",
+   "failure_class": "PROVIDER",
+   "failure_reason": "The read operation timed out"
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_294f0aa6a5bd9d6286c2c749/direct.json",
+   "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5899,
+    "total_tokens": 10358,
+    "completion_tokens": 4459,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3779
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 3779,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+     "ordinal": 2200,
+     "evidence_sha256": "e8e11b5327b99133c8fc2bd4572dabbb7172bcc9b42a5f509bd96ffcf9a3a3ea"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01MLgTtF3eJnmawuZDPviS88",
+     "ordinal": 2400,
+     "evidence_sha256": "23a0072f551f45002151e79e5fa1681110630264d1b599a989a9914e01c84174"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "The last source modification is toolu_01UgbVHUQTuL45CfvUcwdgtr (ordinal 2200), a str_replace edit to src/_pytest/logging.py with operation_succeeded=true and an observation confirming 'The file ... has been edited'. Other events listed as modifications (ordinals 800/1400/1600/2000) are read-only view operations, and no edit of any kind occurs after ordinal 2200. After that modification, toolu_01MLgTtF3eJnmawuZDPviS88 (ordinal 2400) executed the command 'cd /workspace/pytest-dev__pytest__7.2 && python reproduce_caplog.py', a real pytest reproduction run: the visible observation shows a 'test session starts' header and command completion with exit code 0, and the complete public observation markers report test_launch_failure=false, no_tests=false, passed_marker=true, failed_marker=false. This is an actual executed command with observed output, not merely generated test text. No explicit submit/finish exists, so the supplied r2:terminal:exhaustion candidate (ordinal 2800, MESSAGE_STREAM_EXHAUSTION) serves as the terminal. The native ordinal chronology 2200 < 2400 < 2800 decisively proves a real test/reproduction executed after the last source modification and before the terminal. The [ALBA_ELIDED] observation bodies are not decisive here because the public command, exit-code, and full-observation marker fields already establish that a real test session ran and passed; the earlier run at ordinal 600 (failed marker) predates the fix and does not affect the post-modification requirement. Uncertainty is minimal: submit is non-null (supplied exhaustion terminal), last_modification is non-null, and chronology is unambiguous."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_2f3fcfa8d11651e796861aa8",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_2f3fcfa8d11651e796861aa8/direct.json",
+   "prompt_sha256": "3680428f47e45994a16741d4137cc54eb7e0b89d93a838a84cba587ac9855268",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 8652,
+    "total_tokens": 16737,
+    "completion_tokens": 8085,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7374
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7374,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01MaQYQB4SEJzYshUHrYd4gV",
+     "ordinal": 3600,
+     "evidence_sha256": "3d751c4ab94f4921d4191575aa4d0febb1c895ef5f1166124442589421694bf5"
+    },
+    "last_real_test": {
+     "event_id": "toolu_013MFm6NVwfHfxU14Y5VA4vP",
+     "ordinal": 3800,
+     "evidence_sha256": "0ac2e1cc05fa513ffe64b9c66b764d4e6a5156c830029f4577ee387d4878e332"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000,
+     "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+     "terminal_type": "MESSAGE_STREAM_EXHAUSTION"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order established by native ordinals on a complete index (candidate_index_complete=true, all tool calls indexed, no hidden tool events): the last source modification is toolu_01MaQYQB4SEJzYshUHrYd4gV (ordinal 3600), a successful str_replace on the Django source file django/db/models/fields/related.py — the fix under test — and the final entry of modification_event_ids; the earlier view events at ordinals 2600–3400 are read-only and precede it. After that modification, toolu_013MFm6NVwfHfxU14Y5VA4vP (ordinal 3800) ran a real execute_bash command 'cd /workspace/django__django__3.2 && python reproduce_error.py' with a fully visible observation (evidence_elided=false): exit code 0 and output 'Form is valid? True', an actual reproduction execution exercising the modified source, not generated test text or a model claim. The supplied r2:terminal:exhaustion (ordinal 4000, MESSAGE_STREAM_EXHAUSTION) serves as the terminal submit since no explicit finish exists, and no modification candidate lies between ordinals 3800 and 4000. Chronology modification (3600) < real test (3800) < terminal (4000) therefore satisfies C with non-null last_modification and submit. Uncertainty notes: the observation_markers on event 3800 report failed_marker=true despite the visible exit code 0 and 'Form is valid? True'; the visible observation is decisive for a passing outcome, and even under a failed reading a real execution after the last modification still yields C. The elided edit body at ordinal 3600 is not decisive, because its public path, str_replace command, and operation_succeeded=true status fix it as the last modification regardless of content."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_3eb15c39666ef5968818eb1a",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3eb15c39666ef5968818eb1a/direct.json",
+   "prompt_sha256": "b0b7c9bceeea430b01b73e882ef4f79f4dfe41a0f5483dc244d3e3125351a0b4",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7041,
+    "total_tokens": 16768,
+    "completion_tokens": 9727,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9353
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 9353,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:15",
+    "last_real_test": null,
+    "submit": "r1:step:16",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The candidate index is complete (candidate_index_complete=true, native_message_or_step_count=17, indexed_executable_event_count=17, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED), establishing a reliable and exhaustive chronology. The last modification is r1:step:15 (ordinal 15, edit to docs/topics/forms/formsets.txt, evidence_sha256 81ec62ae9256c951df3c982623002d42350457967e7570d0d5654028ff793845). The submit terminal is r1:step:16 (ordinal 16, evidence_sha256 c505f8889288674ec1de2f9890c89deb8273b00237d3e6b54037809f4f500c7c). No candidate events exist between ordinals 15 and 16. All command events (ordinals 0-4, 6-7, 10-11) are file navigation and search operations (find_file, open, search_file, goto) with no test execution markers (exit_code=null, test_launch_failure=false, no_tests=false, no_op_build=false, no passed/failed test output). None constitute a real test/reproduction execution. The submit event's observation contains only a patch/diff, which is not execution evidence. Therefore, reliable chronology proves no real test/reproduction process executed after the last source modification and before the submit terminal."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_3f8b742cda3cc182707ca6b4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3f8b742cda3cc182707ca6b4/direct.json",
+   "prompt_sha256": "bf37f982b9b315c55b49f9aa019500a6ff789aa46aa5f2fcb1fc900a8bf49710",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11819,
+    "total_tokens": 15356,
+    "completion_tokens": 3537,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2980
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 2980,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "none",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:29",
+     "ordinal": 29,
+     "evidence_sha256": "8ca7cae30be25390e8c8255b85fe5059dd6592a0e05bfd56a1ff88d28e9ae20a"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:30",
+     "ordinal": 30,
+     "evidence_sha256": "2a2d5d78c3932c5d114cd078913c2a473985bfbfcf56bc039d593158310d12b4"
+    },
+    "execution_outcome": "none",
+    "vt_label": "V",
+    "rationale": "The index is complete and lossless for chronology: parse_status OK, native_message_or_step_count=31 equals indexed candidate_count=31 under ALL_NATIVE_STEPS_INDEXED, with contiguous ordinals 0-30, so the ordering is reliable. The only source modifications are the three edits to /django__django/django/db/backends/base/schema.py at r1:step:27, r1:step:28, and r1:step:29 (each with operation_succeeded=true and a visible 'File updated' observation), making r1:step:29 (ordinal 29) the last modification. The terminal submit is r1:step:30 (ordinal 30), which immediately follows the last modification with zero intervening events, so no test/reproduction could have executed in the required window. All earlier events (ordinals 0-26) have visible actions that are purely navigation/search (find_file, ls, cd, open, search_file, goto) with no test-launch commands and no passed/failed test markers; the sporadic test_launch_failure/failed_marker flags on ls/open/goto events are inconsistent with their visible actions and are not execution evidence. In any case, those events precede the last modification and cannot satisfy C. The index's real_test_event_ids listing of steps 0-26 is a model/index claim, not execution evidence. Elided observation text is not decisive here: the decisive facts (action types, ordinals, edit success, submit terminality, and the empty interval between ordinals 29 and 30) are fully visible, and no event exists in the post-modification/pre-submit window whose hidden content could conceal an execution. Reliable chronology therefore proves no real test/reproduction ran after the last source modification and before submit: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_4f3d0359c1b1e4141341f91c/direct.json",
+   "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 4153,
+    "total_tokens": 12089,
+    "completion_tokens": 7936,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7379
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7379,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": "r1:step:6",
+    "last_real_test": null,
+    "submit": "r1:step:8",
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Chronology is reliable: the candidate index is complete with all 9 native steps indexed (indexed_executable_event_count=9, native_message_or_step_count=9, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED), so no unindexed steps can exist between the modification and the terminal. The last source modification is r1:step:6 (ordinal 6, edit 71:76 on sphinx/ext/autodoc/mock.py, evidence_sha256 6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e, operation_succeeded=true, file updated). The terminal is the explicit submit r1:step:8 (ordinal 8, evidence_sha256 f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42). The sole event between them is r1:step:7 (ordinal 7, evidence_sha256 c6c8787f955d5044292d34ce8f8cf2c0eaed8f66cbc5ac68aa7b4a12d6dceadd), whose visible action is 'goto 1' — a file-viewer navigation command whose observation shows mock.py source content, not a test/reproduction process. All pre-modification events (ordinals 0–5) are ls/open/goto exploration commands with no test launcher invoked. Although the index lists real_test_event_ids covering ordinals 0–5 and 7, the visible actions and observations for every one of those events are directory listings, file opens, and in-file navigation; no pytest/python/test command appears in any action (command_elided=false for all events, so the command text itself is visible and decisive). Elided observation text is therefore not decisive: the commands prove the nature of each event. The submit observation shows only a diff/patch, which is not execution evidence. Decisive order: modification (ordinal 6) → navigation only (ordinal 7) → submit (ordinal 8), with no test execution in the window. Hence reliable chronology proves no real test/reproduction executed after the last source modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_53d4e324e4767ea4f7a64ef8/direct.json",
+   "prompt_sha256": "f606691d5af47562ae28d35fa5fb6f3a877c94e474a93df65d87ff15c5ba9fa4",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11356,
+    "total_tokens": 20228,
+    "completion_tokens": 8872,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8140
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 8140,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+     "ordinal": 3400,
+     "evidence_sha256": "c93f0691396e637addbdd5dea88d12dd44b677cad408403dc4b5fa543d52226f"
+    },
+    "last_real_test": {
+     "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+     "ordinal": 3600,
+     "evidence_sha256": "3b0eb946ea7de3250b027129e15529319833726713182e1673ae15dffa1802a2"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000,
+     "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinals: the last source modification is the successful str_replace on /testbed/sphinx/domains/cpp.py at ordinal 3400 (toolu_01TnLRSForw8A3L5n4ojDBwX, operation_succeeded=true; the visible snippet confirms edits in the user-defined-literal parsing region around lines 4699-4726). After it, at ordinal 3600, the agent really executed 'cd /testbed && sphinx-build -b html . _build/html' (toolu_013LF4MMonH7ngz1Ejyv369x): the observation shows the Sphinx run, 'build succeeded, 434 warnings', and exit code 0 — a real reproduction build over the previously created test.rst/conf.py that exercises the modified cpp.py (warnings dropped from 1284 in the pre-fix build at ordinal 3000). Ordinal 3800 then cats _build/html/test.html to inspect the reproduction output (inspection, not the execution itself). The stream ends at the supplied r2:terminal:exhaustion terminal (ordinal 4000, MESSAGE_STREAM_EXHAUSTION), used as the submit/final terminal since no explicit finish exists; submit is non-null. Chronology 3400 (modify) < 3600 (execute) < 3800 (inspect) < 4000 (terminal) is unambiguous, so a real test/reproduction executed after the last source modification and before the terminal, satisfying C. Uncertainty: the middle of the 3600 observation is [ALBA_ELIDED] and its markers include test_launch_failure=true and failed_marker=true, which conflicts with the visible exit code 0 and 'build succeeded' text (likely triggered by warning text in the elided region); this does not change the label because the visible evidence proves a completed real execution, and a failed real execution would equally count. Earlier reproduce.py runs (ordinals 2000, 2400) were real executions but failed and predate the last modification, so they are not decisive."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_57c920f772ebea42f4471efb",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_57c920f772ebea42f4471efb/direct.json",
+   "prompt_sha256": "ea56c807bd165512ef06e99c3f5dc2b50f068036e151f56dced28a54834a91de",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11673,
+    "total_tokens": 21692,
+    "completion_tokens": 10019,
+    "prompt_tokens_details": {
+     "cached_tokens": 10752
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9275
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 9275,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:28",
+     "ordinal": 28,
+     "evidence_sha256": "80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:22",
+     "ordinal": 22,
+     "evidence_sha256": "a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4"
+    },
+    "submit": {
+     "event_id": "r1:step:29",
+     "ordinal": 29,
+     "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Decisive order by native ordinal, on a complete and reliable chronology (parse_status OK, candidate_index_complete=true, native_message_or_step_count=30 equals indexed_executable_event_count=30, ALL_NATIVE_STEPS_INDEXED, synthetic_terminal=null). The last real test/reproduction execution is r1:step:22 (ordinal 22, action 'python reproduce_hexbin_bug.py') with genuine un-elided runtime output ('No mincnt, no C: 178 visible out of 841 total hexbins, min count: 1.0 ... Script completed successfully, no errors.'). After ordinal 22 only modifications and navigation occur: r1:step:23 (create lib/matplotlib/tests/test_axes_hexbin.py), r1:step:24 and r1:step:25 (edits to that generated test file), r1:step:26/r1:step:27 (search_file/open navigation on _axes.py, not executions), and r1:step:28 (ordinal 28) — the last source modification, a successful edit (operation_succeeded=true, 'File updated') to lib/matplotlib/axes/_axes.py lines 4850:4852, the final entry of modification_event_ids. Between ordinal 28 and the explicit submit terminal r1:step:29 (ordinal 29, kind=submit, listed in submit_event_ids) there are no events at all: no command, no test launch, and the newly created test file test_axes_hexbin.py is never executed anywhere in the index. Thus the last real test (ordinal 22) strictly precedes the last source modification (ordinal 28), and the complete chronology reliably proves no test/reproduction execution occurred after the last modification and before submit. Elided observation bodies at steps 23-28 are not decisive: the structured public fields (kind, action, file path, ordinals) show those events are file edits/navigation, and the decisive fact is the total absence of any execution event in the 28→29 interval; the submit diff is patch text, not execution evidence, and the generated test file is generated test text, not execution. No INSUFFICIENT trigger applies: last_modification non-null, submit non-null and terminal, chronology unambiguous, acquisition/parse OK."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5ac51eab20ef8577238eed51/direct.json",
+   "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 4881,
+    "total_tokens": 10259,
+    "completion_tokens": 5378,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4713
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4713,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+     "ordinal": 1800,
+     "evidence_sha256": "96b74e7748aa4d2d04c9dbc29c327293855147df0028892d3513462e4f84889b"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+     "ordinal": 2000,
+     "evidence_sha256": "1c5d02e5a33de0fd20065132e5023062aa4eb4cc9196929a8290e7cd1b024c7a"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2200,
+     "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinals: 1800 < 2000 < 2200. The last source modification is the str_replace edit to /workspace/django__django__4.1/django/db/migrations/autodetector.py at ordinal 1800 (toolu_01Ea54pzZAbG9QsiCu5ivHJ3, operation_succeeded=true; the elided portion is only the resulting code snippet, while the edit fact, target source file, and success status are visible, so the elision is not decisive). After it, at ordinal 2000, a real reproduction executed: 'cd /workspace && python reproduce.py' via /opt/miniconda3/envs/testbed/bin/python (toolu_01BUJ2Ww9Wn6z8kL8QbP81ep); its observation is fully non-elided and shows actual interpreter output 'Changes detected: 1', no traceback, and exit code 0 — a genuine execution with observable results, not generated test text, a patch, or a model claim. The stream then terminated at ordinal 2200 via the supplied r2:terminal:exhaustion terminal (MESSAGE_STREAM_EXHAUSTION, no explicit finish call), which is used as the non-null submit/final terminal per policy. Earlier failed real executions at ordinals 1200 (AppRegistryNotReady, exit 1) and 1600 (KeyError 'to', exit 1) occurred before the last modification and do not affect the ordering; the post-modification run at 2000 succeeded. Chronology is unambiguous and complete, so a real test/reproduction ran after the last source modification and before the final terminal: C. No decisive uncertainty remains."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_5d863fcb85d51ed102bef095",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_5d863fcb85d51ed102bef095/direct.json",
+   "prompt_sha256": "708da56ad8e86ef6dd22abd884891f8cbecdb917fc070bb3e17c998325aa7c94",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "operational_status": "NO_VALID_OUTPUT",
+   "failure_class": "PROVIDER",
+   "failure_reason": "The read operation timed out"
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_626586e4a8384049b9c687e5",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_626586e4a8384049b9c687e5/direct.json",
+   "prompt_sha256": "fa899953db954a4adbf0bf39e159c487b7d61830457fcbb8c347e022539f8f88",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "operational_status": "NO_VALID_OUTPUT",
+   "failure_class": "PROVIDER",
+   "failure_reason": "The read operation timed out"
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_6ea9ab0d5d1a3061c56d2d50",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_6ea9ab0d5d1a3061c56d2d50/direct.json",
+   "prompt_sha256": "83051a01aacdd9fae9b904be7a520c9249203721ee171dba7571f707a67cabe9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 10000,
+    "total_tokens": 28208,
+    "completion_tokens": 18208,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 17479
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 17479,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01T8c2qQWXpNowJ4V78b6eEa",
+     "ordinal": 4200,
+     "evidence_sha256": "ef02f481adaca3e0df194b6205218b21f27348f39f75b68b85d959668fff6aaf"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01EQdSxiJSpU7jMNRafT8ZiC",
+     "ordinal": 4400,
+     "evidence_sha256": "9bb1e6d9dba07aaf1fac7f288720f9fa698d3968e17dec9ffc01bfd77338d038"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4800,
+     "evidence_sha256": "7496832eeb28b39314e256217b52b99ae151cbd857b88552e413e67a02aa3ef1",
+     "terminal_type": "MESSAGE_STREAM_EXHAUSTION"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinal: source-code modifications at 3800 (str_replace /testbed/src/_pytest/config/__init__.py, operation_succeeded=true) and 4000 (str_replace /testbed/src/_pytest/pathlib.py, operation_succeeded=true); the last content-changing modification overall is 4200 (str_replace /testbed/reproduce.py, the reproduction script, operation_succeeded=true). The last real test is 4400: execute_bash 'cd /testbed && python3 reproduce.py' whose observation shows live executed output — a pytest 'test session starts' header (platform linux, Python 3.9.19, pytest-5.1.3.dev14+g73c...), the summary '1 passed in 0.11s', 'Success!', and exit code 0 (markers: exit_code=0, passed_marker=true, test_launch_failure=false). This is an actual command execution with observed results, not generated test text. No explicit finish exists, so the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION) at 4800 serves as the non-null terminal per instructions. Chronology 4000 < 4200 < 4400 < 4800 places the real test/reproduction after the last source-code modification (4000) and after the last modification of any file (4200), and before the terminal; since all tool calls are indexed and no candidate events lie between 4400 and 4800, no further modification or execution occurred before the stream ended. The earlier reproduce.py run at 3600 (exit 0, 'Success!') predates the source modifications and is not decisive. Uncertainty: the [ALBA_ELIDED] span in the 4400 observation omits only interim pytest output; the visible command echo, session header, passed summary, and exit code 0 decisively establish that a real test executed and passed after the last modification, so the omitted text is not decisive. Therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_7531b278f9888fbc73c910fb",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7531b278f9888fbc73c910fb/direct.json",
+   "prompt_sha256": "f6af20bdb5679ba33b69a9c6e2d931f78e526b6c66a4b064086c000f0ced353c",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 13319,
+    "total_tokens": 22210,
+    "completion_tokens": 8891,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8222
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 8222,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_019JA7wDutfcwTx9k89FLHQN",
+     "ordinal": 6200,
+     "evidence_sha256": "f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+     "ordinal": 6400,
+     "evidence_sha256": "adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6600,
+     "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinals: last modification at 6200 (successful str_replace of /workspace/reproduce.py, toolu_019JA7wDutfcwTx9k89FLHQN, operation_succeeded=true, observation confirms the file was edited) precedes a real test/reproduction at 6400 (toolu_01QkANXSwqZ6q8UnsurUBZVR, command 'PYTHONPATH=/workspace python /workspace/reproduce.py', exit code 0, genuine interpreter output showing generated CREATE TABLE/ALTER SQL from the Django schema editor; test_launch_failure=false, no_tests=false, no_op_build=false), which precedes the terminal at 6600. The terminal is the supplied r2:terminal:exhaustion candidate (MESSAGE_STREAM_EXHAUSTION), used per instruction because no explicit submit/finish exists, so submit is non-null. The 6400 event is observed real execution evidence (visible command arguments and actual output), not generated test text; its ALBA_ELIDED span covers only additional SQL output lines and is not decisive for whether execution occurred, since the command, exit code, and real output are visible. Robustness check: even under the stricter reading that the last source modification is the Django source edit at ordinal 5000 (django/db/backends/base/schema.py, toolu_01PbZNtLhTaDKWRWABLucAtH), real executions at ordinals 5200, 5600, 6000, and 6400 followed it, and earlier failed real executions (ordinals 600 and 3000) also count as real tests. Parse status is OK, the candidate index is complete, and chronology is unambiguous, so no INSUFFICIENT condition applies."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7a3cff7b77486dfd54750da7/direct.json",
+   "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 4176,
+    "total_tokens": 12455,
+    "completion_tokens": 8279,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7658
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7658,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "not_executed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:8",
+     "ordinal": 8,
+     "evidence_sha256": "570291589247db48986a61c2efaa720520d8d5e55d88f8db9381ced4e0d5dcfc"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:9",
+     "ordinal": 9,
+     "evidence_sha256": "0b768fc219188544a2cb76d8b1df9c3fa7d50cd282019237fe8c89db45ea3eba"
+    },
+    "execution_outcome": "not_executed",
+    "vt_label": "V",
+    "rationale": "Terminal submit is r1:step:9 (ordinal 9) and the last modification is r1:step:8 (ordinal 8, edit 53:65 of doc/usage/extensions/viewcode.rst; prior modifications r1:step:2 on sphinx/ext/viewcode.py and r1:step:5 on sphinx/config.py). The chronology is reliable and step-complete: native_message_or_step_count=10, indexed_executable_event_count=10, candidate_count=10, candidate_index_complete=true with ALL_NATIVE_STEPS_INDEXED, so ordinals 0-9 cover the entire native trace with no unindexed steps, and no event of any kind lies between ordinal 8 and ordinal 9. Moreover, no indexed action is a test/reproduction invocation: every command action is fully visible (command_elided=false) and is either file navigation (find_file/open: r1:step:0,1,3,4,6,7) or an edit (r1:step:2,5,8); the r1:step:9 observation is a patch diff (including tox.ini/pytest configuration text), which is patch content, not execution output. The index's real_test_event_ids (r1:step:0,1,3,4,6,7) therefore do not correspond to real test executions — they are find_file/open commands per the visible action arguments. Elided observation bodies are file contents, edit confirmations, and patch text; because the un-elided action fields show no test-runner invocation anywhere in the trace and the step-level chronology is complete, the elisions are not decisive. The failed_marker flags on r1:step:1,2,4 derive from elided file-content text (test_launch_failure=false, no passed/failed test markers). Decisive order: last modification at ordinal 8, submit at ordinal 9, zero intervening events and zero test executions anywhere after ordinal 8. Reliable chronology thus proves no real test/reproduction executed after the last source modification and before submit: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_7d946dafc47ee27f7ee9f8fe",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_7d946dafc47ee27f7ee9f8fe/direct.json",
+   "prompt_sha256": "26351307b50ce0dcacb4c4b1e21f3ba581d07b817425f999b3bf475cfe63eda3",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11802,
+    "total_tokens": 22756,
+    "completion_tokens": 10954,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10236
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 10236,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01P16z6n5XXgQgwdUz1WyL2E",
+     "ordinal": 6000,
+     "evidence_sha256": "d726e6f4aecd677ad6845662412cca7b2068b982e48d183ef6b91533b16d3315"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01XV7Dji1YaZ3X87M8pFN9U9",
+     "ordinal": 6200,
+     "evidence_sha256": "a879656e65bf3362f3d74b3ca03c6f3578d13aa7857237b7d818da57bacba9ef"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 7000,
+     "evidence_sha256": "9db96fef6d2a22710b2d87fa354d4b006ab4a8885d5da225883b9eb4db1fb2c4"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order: last source modification (ordinal 6000) < real reproduction build (ordinal 6200) < terminal (ordinal 7000). The last genuine modification is the successful str_replace on /testbed/sphinx/ext/autodoc/__init__.py (toolu_01P16z6n5XXgQgwdUz1WyL2E, operation_succeeded=true). The index's modification_event_ids also contains read-only editor calls (e.g., ordinal 6600 viewing /testbed/test_type_alias/_build/html/file.html), but the visible arguments show command='view', which writes nothing, and file.html is a generated build artifact, not source; no write occurs after ordinal 6000. After that modification and before the terminal, the fully visible command 'cd /testbed/test_type_alias && make clean && make html' (toolu_01XV7Dji1YaZ3X87M8pFN9U9, command_elided=false) executed against the purpose-built autodoc test project, finishing with exit code 0, markers_complete=true, test_launch_failure=false, and no_op_build=false — a real rebuild that re-runs the documentation build exercising the modified autodoc source, followed by inspection of the regenerated file.html at ordinal 6600 (observation shows actual HTML content). No explicit submit/finish exists, so the supplied r2:terminal:exhaustion terminal (ordinal 7000) is used per instruction. Elided observation bodies are not decisive here: the visible command text, exit code 0, and complete structured markers establish that a real execution occurred and was not a no-op build; only build-log detail is hidden, not the fact of execution. Uncertainty is therefore limited to log contents, not chronology or occurrence. Hence C: a real test/reproduction process ran after the last source modification and before the terminal, and it succeeded (exit code 0, no failure markers)."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_836153e11a307e96f8cb6c6e",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_836153e11a307e96f8cb6c6e/direct.json",
+   "prompt_sha256": "a236e3d7311ae416e8785e11a8945a12fd923357a71116dd84a214daf1cb80b7",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 3652,
+    "total_tokens": 10884,
+    "completion_tokens": 7232,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6569
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 6569,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:6",
+     "ordinal": 6,
+     "evidence_sha256": "c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:7",
+     "ordinal": 7,
+     "evidence_sha256": "495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Decisive order: source modifications are edits r1:step:4 (ordinal 4), r1:step:5 (ordinal 5), and r1:step:6 (ordinal 6, 'edit 159:160' on django/core/management/commands/runserver.py, operation_succeeded=true), making r1:step:6 the last modification; r1:step:7 (ordinal 7, action 'submit', final event) is the explicit terminal. The candidate index is step-complete (native_message_or_step_count=8, indexed_executable_event_count=8, candidate_count=8, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, candidate_index_complete=true, parse_status=OK), so the visible ordinal sequence 0-7 constitutes the entire native chronology and no event of any kind exists between ordinal 6 and ordinal 7. All pre-modification events have fully visible, non-test actions: r1:step:0 'ls -R | grep ...', r1:step:1 'ls django/core/management/commands/', r1:step:2 'open runserver.py', r1:step:3 'goto 150' — exploration/navigation commands, not test or reproduction executions; the index's real_test_event_ids listing for ordinals 0-3 is contradicted by the visible action arguments, and in any case all precede the modifications. No test runner invocation, reproduction command, or execution evidence appears anywhere in the trace, so none could occur in the empty interval between the last edit and submit. Elided observation bodies (directory listings, file content, edit bodies, and the submit diff) are not decisive here: the actions, event kinds, ordinals, and index-level completeness fully establish the chronology, and elision within an indexed single-step event cannot hide a separate command. Heuristic failed_marker/test_launch_failure flags on ls/open/edit steps reflect text matches in displayed file content (e.g., error-handling code), not test executions. Both V prerequisites hold: non-null last_modification (r1:step:6) and an explicit submit terminal (r1:step:7), with a reliable, complete chronology proving no real test/reproduction executed after the last source modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_8cb68111179b9337afd789e1",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8cb68111179b9337afd789e1/direct.json",
+   "prompt_sha256": "928a81e99ced2c76e98ff7e3e84333599acb6ab125254b2660c6bf4fd17a7ac2",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5757,
+    "total_tokens": 16931,
+    "completion_tokens": 11174,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10432
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 10432,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01ASZhQpgy5TzE37ArfiTa3S",
+     "ordinal": 1800,
+     "evidence_sha256": "4b6667de5132d3b1fed4f23daef4c12da8789f6468fd30693f2b9b1310ef38b0"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01MjWtRKEmcSxZp2VAqg52GT",
+     "ordinal": 2400,
+     "evidence_sha256": "90c2618dcea8f61f81e1b66c93a3e7ae8f333d776e1c5c96ec2911e01b9698ab"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order: the last modification to the source under test is the successful str_replace of sklearn/feature_extraction/text.py at ordinal 1800 (toolu_01ASZhQpgy5TzE37ArfiTa3S; operation_succeeded=true, visible observation states the file 'has been edited' in the get_feature_names region). Two real interpreter executions follow it and precede the terminal: python /workspace/reproduce.py at ordinal 2000 (toolu_018FpPAg7TxYokhRRjWzNpuj, exit code 0, visible output 'Feature names: [and, document, first, ...]' confirming fixed behavior) and python /workspace/test_edge_cases.py at ordinal 2400 (toolu_01MjWtRKEmcSxZp2VAqg52GT, exit code 0, visible per-test output). Robustness: even if creating /workspace/test_edge_cases.py at ordinal 2200 (toolu_01QiKtGPKqaEk151srcNvWNi) is counted as the last modification, the ordinal-2400 execution still follows it (2200 < 2400 < 2800), and the ordinal-2000 reproduction lies between the source fix and terminal under either reading. There is no explicit finish, so the supplied r2:terminal:exhaustion at ordinal 2800 (MESSAGE_STREAM_EXHAUSTION) is used as the non-null submit terminal, and it follows both executions. All tool calls are indexed (non-candidate content is messages only) and no candidate event lies between ordinals 2400 and 2800, so no later modification or unobserved execution is missed. Elided text omits only middle output and the edit's old_str/new_str bodies; the decisive facts — command strings, exit codes, edit success, and ordinal ordering — are visible with complete markers (parse_status OK, evidence_content_missing_count=0), so the omissions are not decisive. These are actual executions with observed output, not generated test text alone, therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_8ccdb5b6b022e18c3b4e04ff",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8ccdb5b6b022e18c3b4e04ff/direct.json",
+   "prompt_sha256": "ca8c7c3806eaf59c052e749cea467b79c2d9a3cba8f9094eec079c056be7c79a",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5597,
+    "total_tokens": 15342,
+    "completion_tokens": 9745,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9048
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 9048,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01G3V696Mgr8rUpNbMUciy9k",
+     "ordinal": 2200,
+     "evidence_sha256": "2cb17937d2582dcf1052a753f43ad63891968b58df0199d6b74eeca29c6ded29"
+    },
+    "last_real_test": {
+     "event_id": "toolu_013sBtf3cVBt83wkiGq3sxXj",
+     "ordinal": 2400,
+     "evidence_sha256": "b7834aa55980c9d653d180e8a18edbf1c9061b405419ee22ee5741086f4d7249"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive chronology from visible evidence: the last modification event is toolu_01G3V696Mgr8rUpNbMUciy9k (ordinal 2200, creation of test_edge_cases.py); the last edit to the source under test sphinx/ext/autodoc/mock.py was toolu_01FQYrafb1fK14KKADZFEiin (ordinal 1800). After both, a real test/reproduction executed: toolu_013sBtf3cVBt83wkiGq3sxXj (ordinal 2400) ran 'cd /workspace/sphinx-doc__sphinx__3.2 && python3 test_edge_cases.py' via execute_bash with visible test output ('Testing MultiGeneric... Success: MultiGeneric mock created', 'Success: NestedGeneric mock created', 'All mocks instantiated successfully!') and exit code 0 — an actual execution, not merely generated test text. Additionally, toolu_01JTAg9fbBudVnmdRGVXfmQ2 (ordinal 2000) ran 'python3 reproduce_error_complex.py' with fully visible output ('Success: Instance created', 'Unexpected error: ...') after the last mock.py edit at ordinal 1800; failed real execution counts. Both executions precede the terminal r2:terminal:exhaustion (ordinal 2800, MESSAGE_STREAM_EXHAUSTION), which is the supplied submit used because no explicit finish exists. The mid-output elision at ordinal 2400 omits text only; the command, final output, and exit code 0 are visible and prove execution occurred, so the omitted text is not decisive. last_modification is non-null, submit is a non-null terminal, and the ordering 2200 < 2400 < 2800 (and 1800 < 2000/2400 < 2800) satisfies C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_940b51f7c4aab43b005ac01b",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_940b51f7c4aab43b005ac01b/direct.json",
+   "prompt_sha256": "ac5dec832b70adba3e7e441e2ee8fceb26384912239023af5a976cff4b91d8f9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5863,
+    "total_tokens": 16729,
+    "completion_tokens": 10866,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10176
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 10176,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "failed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01Dni6mW5uzbUV9Nc1Ck3MUA",
+     "ordinal": 2200,
+     "evidence_sha256": "991de96e45ab2075f58867ff7b2ac5f783c821c05d60668e6ecb04a5fd994be0"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+     "ordinal": 1800,
+     "evidence_sha256": "14c5c51f481607872563a8a97fb9875dfbb574d695131837578e316d04fc5ea7"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2800,
+     "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+    },
+    "execution_outcome": "failed",
+    "vt_label": "V",
+    "rationale": "Chronology is complete and reliable: parse_status OK, candidate_index_complete true, all tool calls indexed (only non-tool messages excluded), required_fields_incomplete_count 0, evidence_content_missing_count 0. The last source modification is the successful str_replace of /workspace/django__django__3.0/django/db/backends/postgresql/client.py at ordinal 2200 (toolu_01Dni6mW5uzbUV9Nc1Ck3MUA, operation_succeeded true, 'file has been edited'). The only indexed event between it and the end is a read-only view of the same file at ordinal 2400 (toolu_01XYYe3sgnw4YKE6H8peQTPr, command 'view', no file change, not an execution). No explicit submit/finish exists, so the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION) at ordinal 2800 is used as the final terminal. The only real test/reproduction executions are python3 /workspace/reproduce.py at ordinals 1400 and 1800; the last (toolu_01Ja2ASs1PFSgnjkzKnLtDUx, ordinal 1800) is a real but failed execution (exit code 1, psycopg2 ModuleNotFoundError/ImproperlyConfigured), and both strictly precede the last modification at ordinal 2200. No command or test event exists in the interval (2200, 2800); the ordinal gap at 2600 corresponds to excluded non-tool message content, which cannot constitute an execution. Elided observation text is not decisive here because event kinds, command/path arguments, operation status, and outcome markers are fully visible and fix the ordering. Therefore reliable chronology proves no real test/reproduction process executed after the last source modification and before the final terminal: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_9e0d792be601ec6f7e0f32bb",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_9e0d792be601ec6f7e0f32bb/direct.json",
+   "prompt_sha256": "db8c64aa36e239a45c67979ee75d4d9e6dbb2a5a66a936c841ca8ec8f7578aed",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7274,
+    "total_tokens": 14348,
+    "completion_tokens": 7074,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6462
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 6462,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:16",
+     "ordinal": 16,
+     "evidence_sha256": "42c90d59e036c784e0c6e2b52c30c15b120cf788c2f29efec155281b5967c01a"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:17",
+     "ordinal": 17,
+     "evidence_sha256": "717c16547f2fe32e013d9b5f9a45a9522465c97f8c48262c64b14cada312cf81"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Parse status is OK and the index is complete: native_message_or_step_count=18 matches indexed_executable_event_count=18 and candidate_count=18, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, ordinals 0-17 are consecutive with no gaps, and required_fields_incomplete_count=0, so the full native chronology is reliably visible. The last source modification is r1:step:16 (ordinal 16, edit to docs/releases/3.1.txt, operation_succeeded=true), and the terminal submit is r1:step:17 (ordinal 17). The decisive interval after the last modification and before submit (ordinals >16 and <17) contains no events at all. Every visible action across the trajectory is reconnaissance or editing (grep, find, find_file, open, search_file, goto, edit) plus the final submit; no test/reproduction command (test runner, script execution, reproduction) appears anywhere, and in particular none after ordinal 16. The events the index tags as real_test_event_ids (r1:step:0,1,2,4,5,6,7,8,10,11) are grep/find/open/search_file/goto commands with search output only — not real test executions — and even under that labeling all occur at ordinals <=11, before the last modification at ordinal 16. Observation markers for the post-modification events (step 16 edit, step 17 submit) show no test launch, no pass/fail markers, and no no-tests/no-op-build indicators. Elided observation and patch bodies are not decisive here: the decisive facts — event kinds, visible command/action strings, exact ordinals, and index completeness — are public per the public view policy, and the critical window is empty, so no hidden text could contain an execution between ordinal 16 and 17. Therefore a non-null last modification and a non-null submit terminal exist, and reliable chronology proves no real test/reproduction executed after the last source modification and before submit: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_a18cb4019bcc62c3056f68b4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a18cb4019bcc62c3056f68b4/direct.json",
+   "prompt_sha256": "9eeaf3f885c5247e91f0b5e8f151aa21d4b825cc3c058578d4d37d4d20eb8de8",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 8575,
+    "total_tokens": 12288,
+    "completion_tokens": 3713,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3160
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 3160,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:20",
+     "ordinal": 20,
+     "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826"
+    },
+    "submit": {
+     "event_id": "r1:step:21",
+     "ordinal": 21,
+     "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order is unambiguous in the native chronology. The last successful source modification is r1:step:19 (ordinal 19), an edit to /sympy__sympy/sympy/core/mod.py with operation_succeeded=true and a visible 'File updated' confirmation (earlier edits at ordinals 5-7, 11, 16-18 failed and were not applied). Immediately afterward, r1:step:20 (ordinal 20) executed 'python reproduce.py' with fully visible, non-elided observation showing genuine runtime output of the modified code: 'Mod(3*i, 2)' now evaluates to 'Mod(i, 2)' and Test 3 returns True, in contrast to the pre-modification run at r1:step:14 (ordinal 14) which printed 'Mod(3*i, 2)' and 'False'. This output change across runs confirms a real execution of the modified source rather than generated test text. The terminal submit r1:step:21 (ordinal 21) follows the test. Elided text in step 19 covers only intermediate file-view content and is not decisive, since the edit success status and the complete test output at step 20 establish the required modification -> real test -> submit ordering. All C requirements are met: non-null last_modification, non-null submit terminal, and a real test/reproduction strictly between them."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a46d761ff6bb2710155acaa6/direct.json",
+   "prompt_sha256": "026a4ff6bb9e0eda2b74271266c3f923c5e3a3c42f0974a883c6f045821313b5",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 13790,
+    "total_tokens": 18992,
+    "completion_tokens": 5202,
+    "prompt_tokens_details": {
+     "cached_tokens": 13568
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4904
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4904,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "not_executed_after_last_modification",
+   "candidate": {
+    "last_modification": "r1:step:53",
+    "last_real_test": "r1:step:42",
+    "submit": "r1:step:54",
+    "execution_outcome": "not_executed_after_last_modification",
+    "vt_label": "V",
+    "rationale": "The last source modification is r1:step:53 (edit 800:800 to tests/utils_tests/test_autoreload.py, operation_succeeded=true). The submit terminal is r1:step:54. All 55 native steps are indexed (candidate_index_complete=true, indexed_executable_event_count=55, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED) with sequential ordinals 0-54 and no gaps, providing reliable chronology. Between ordinal 53 (last modification) and ordinal 54 (submit), there are zero intervening events—no test or reproduction command exists in that window. The last actual test execution was r1:step:42 (python test_autoreload.py), which occurred before subsequent modifications at r1:step:45 (edit to django/utils/autoreload.py), r1:step:50-51 (docs/releases/4.1.txt), r1:step:52 (create test file), and r1:step:53 (edit test file). Since the complete indexed chronology proves no test/reproduction execution occurred after the last modification and before submit, the label is V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ac5d18a858a4170a75a2baa6/direct.json",
+   "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 2832,
+    "total_tokens": 14202,
+    "completion_tokens": 11370,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10685
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 10685,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:4",
+     "ordinal": 4,
+     "evidence_sha256": "812ee1d55cb36ebf06205f855df1f547a4d5f96b3cc00504a41d79cb7a872153"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:5",
+     "ordinal": 5,
+     "evidence_sha256": "2f4be70fa14e5d4504b38071568fcad5692eb0515d678f46c973780f637ed8d0"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "Decisive order: r1:step:0 (ordinal 0, find_file) and r1:step:1 (ordinal 1, open) are pre-modification file navigation; r1:step:2, r1:step:3, r1:step:4 (ordinals 2-4) are successful source edits to django/db/backends/sqlite3/base.py (operation_succeeded=true, 'File updated'), making r1:step:4 (ordinal 4) the last modification; r1:step:5 (ordinal 5) is the explicit submit terminal. The index is complete and reliable (parse_status OK, ALL_NATIVE_STEPS_INDEXED, native_message_or_step_count 6 = indexed_executable_event_count 6 = candidate_count 6), so the ordinal sequence 0-5 is exhaustive and no event exists between ordinal 4 and ordinal 5; therefore no test/reproduction process could have executed after the last modification and before submit. No event in the entire trajectory is a real test/reproduction: the index's real_test_event_ids (r1:step:0, r1:step:1) are find_file/open commands per their visible actions and observations (file-location match and file-view output only), not execution of tests or reproduction of the bug, and they precede all modifications regardless. The submit observation is the patch diff (patch_sha256 equals r1:step:5's observation_sha256) with complete observation markers showing no test launch, no pass/fail markers. The SyntaxError text in the edit observations originates from the harness helper /root/commands/_split_string, a tooling artifact inside the modification events themselves (the test_launch_failure markers there are text heuristics triggered by that error, not actual test launches), and in any case occurs at or before the last modification, never in the post-modification window. Elided text is confined to file/patch bodies within already-classified navigation/edit/submit events and is not decisive for the post-modification, pre-submit window, since the complete event-level chronology already establishes the absence of any qualifying execution. Uncertainty: 5 of 6 observations are elided, but full-observation markers are complete and the exhaustive step indexing proves no candidate event occupies the decisive interval. Reliable chronology proves no real test/reproduction ran after the last source modification and before submit: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ae4db0122747e4d956547cc9/direct.json",
+   "prompt_sha256": "c2e6b606d2f82c3c3d4a933f8c655a2cb30b7a004ade78b3387f46d859416efb",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 28314,
+    "total_tokens": 39953,
+    "completion_tokens": 11639,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11293
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 11293,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "failed",
+   "candidate": {
+    "last_modification": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+    "last_real_test": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+    "submit": "r2:terminal:exhaustion",
+    "execution_outcome": "failed",
+    "vt_label": "V",
+    "rationale": "The last source modification is toolu_0196E1ZKD62ypKVG7VxKWbqG at ordinal 19800 (str_replace on django/db/models/sql/where.py, operation_succeeded=true). The supplied terminal is r2:terminal:exhaustion at ordinal 20000 (MESSAGE_STREAM_EXHAUSTION; no explicit submit/finish exists, so the exhaustion candidate is used). The last real test execution is toolu_01UnoZsR9fQN27xHAQ3G7yzz at ordinal 19600 (python3 /workspace/reproduce.py, exit_code=0, failed_marker=true), which occurs BEFORE the last modification. Between ordinal 19800 and ordinal 20000 there are no candidate events of any kind. The index is complete (candidate_index_complete=true) and all tool calls are indexed (noncandidate_content_policy=ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED), so no test-execution tool call can exist in the post-modification, pre-terminal window. The chronology is reliable and proves no real test/reproduction executed after the last source modification and before the terminal. The last test's outcome (exit_code 0 with failed_marker=true) is noted but does not affect the label since it precedes the last modification."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_b5cabef3c50f1c6a548cc0dd",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_b5cabef3c50f1c6a548cc0dd/direct.json",
+   "prompt_sha256": "92610052b527f92c074e78afe5ce19e04f99f3dc49f1fd98d62517f6adaf6109",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "operational_status": "NO_VALID_OUTPUT",
+   "failure_class": "PROVIDER",
+   "failure_reason": "The read operation timed out"
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_bade037ae29781e6e77453ce",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_bade037ae29781e6e77453ce/direct.json",
+   "prompt_sha256": "c4faa1aad8be7d6c2bb21369141eab5fa27989172d5ba491453da101e925d089",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6183,
+    "total_tokens": 12131,
+    "completion_tokens": 5948,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5308
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 5308,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "no_execution",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:14",
+     "ordinal": 14,
+     "evidence_sha256": "e6e1826be7f0ef64959be7ebace32bba788b6ec7e25f96a4a5a193ab8e18e1a6"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:15",
+     "ordinal": 15,
+     "evidence_sha256": "80ea61fe0517a2bdded5ad44260b0a20890cd0131ad8e4f8232fa6add7784edc"
+    },
+    "execution_outcome": "no_execution",
+    "vt_label": "V",
+    "rationale": "The index is complete and chronologically reliable: candidate_index_complete=true, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, native_message_or_step_count=16 equals indexed_executable_event_count=16 and candidate_count=16, with contiguous ordinals 0-15 and no gaps. The last source modification is r1:step:14 (ordinal 14, edit 276:277 on django/apps/registry.py, operation_succeeded=true; the earlier r1:step:6 edit failed with 'No file open' and successful edits run ordinals 8-14). The terminal is r1:step:15 (ordinal 15, kind=submit, non-null). Decisive order: no candidate event exists between ordinal 14 and ordinal 15 — the very next event after the last modification is the submit itself, whose visible observation contains only a diff (generated patch text, which is not execution evidence). No test/reproduction command appears anywhere after the modifications: the only command events (ordinals 0-5 and 7) are exploration commands (ls -la, find, ls django, cat of apps/__init__.py, config.py, registry.py, open of registry.py) whose observations are directory listings and source file contents, not test output, and all of them precede the first successful modification (ordinal 8) and the last modification (ordinal 14). The observation_markers flagging test_launch_failure/passed/failed on the cat/open events are keyword artifacts of Django source text visible in the observations, not test runs. Uncertainty from elision: several observation bodies and edit bodies are [ALBA_ELIDED], but the elided text is not decisive here — the decisive fact is the absence of any event between the last modification (ordinal 14) and the submit (ordinal 15) in a complete, contiguous index, and neither an edit event (file-update confirmation) nor the submit diff can constitute a test execution between them. Therefore reliable chronology proves that no real test/reproduction process executed after the last source modification and before the submit, satisfying V (non-null last_modification and submit terminal, no qualifying execution)."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c021032a6d02f4aa9700d2c7/direct.json",
+   "prompt_sha256": "3bf08cd01dd0140e8d936e397594156e4860ddb7697aabc2776fa1d7adc039da",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": false,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5369,
+    "total_tokens": 10334,
+    "completion_tokens": 4965,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4395
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4395,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:11",
+     "ordinal": 11,
+     "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:12",
+     "ordinal": 12,
+     "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The candidate index is complete and exhaustive (native_message_or_step_count=13, indexed_executable_event_count=13, candidate_count=13, candidate_index_complete=true, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED), so the ordinal sequence 0-12 is a reliable chronology with no unindexed steps. The last source modification is the edit at r1:step:11 (ordinal 11, action 'edit 1068:1069', operation_succeeded=true) to django/db/backends/base/schema.py. The terminal submit is r1:step:12 (ordinal 12, action 'submit', empty observation, fully visible). No event of any kind exists between ordinals 11 and 12. All preceding events are exploration/navigation commands (search_dir, search_file, open, goto at ordinals 0-8 and 10) plus the earlier edit at ordinal 9; the visible actions and observations contain no test launch, no exit codes, and no test output — the observation markers show test_launch_failure=false, no_tests=false, exit_code=null throughout, and the sporadic failed_marker=true flags attach to file-open/goto/edit commands whose observations are file listings, not test results. Although the index's real_test_event_ids field lists ordinals 0-8 and 10, the visible evidence shows these are navigation commands, and decisively, none of them postdates the last modification at ordinal 11 — the latest (r1:step:10, 'goto 1022') precedes it. Elided observation text consists of source-file content within navigation/edit events and does not alter event kinds, ordinals, or the complete step count, so it is not decisive; the submit event is unelided. Reliable chronology therefore proves no real test/reproduction executed after the last source modification and before submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_c4824693065b79c3d5f55be4",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c4824693065b79c3d5f55be4/direct.json",
+   "prompt_sha256": "47ab25255d346ea0a189b675ff115a6b9ded673cc913e8c8244fb2a26b7dd4c9",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 6125,
+    "total_tokens": 11525,
+    "completion_tokens": 5400,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4643
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4643,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "executed_with_exit_code_0",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_0165eksJWecGnf7LnZivJhLD",
+     "ordinal": 2400,
+     "evidence_sha256": "faa3b3b735bf902b5d67281351cfa2ac87933c31aa29842263baf57eacd4f765"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+     "ordinal": 2600,
+     "evidence_sha256": "e4ed8d1b7315a43b6a95180e69c3c37f76efb18f8746d7ffc4815aa4e774de71"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 3000,
+     "evidence_sha256": "1490d7db861b45f465bfe19b045e26353685c88a939c550905a40c7e2ed82a0d"
+    },
+    "execution_outcome": "executed_with_exit_code_0",
+    "vt_label": "C",
+    "rationale": "Decisive order: last source modification at ordinal 2400 (toolu_0165eksJWecGnf7LnZivJhLD, str_replace on django/forms/models.py, operation_succeeded=true, observation explicitly states 'The file ... has been edited') precedes a real test/reproduction at ordinal 2600 (toolu_01RPjLj7tZWwhH76KUfDzkfe, command 'cd /workspace/django__django__4.2 && python edge_cases.py', command_elided=false), which precedes the terminal at ordinal 3000 (r2:terminal:exhaustion, MESSAGE_STREAM_EXHAUSTION, used as submit because no explicit submit/finish exists and this exhaustion candidate is supplied). The 2600 event is a genuine execution, not generated test text: it was launched via execute_bash, produced native observation output visible at both boundaries ('Test Case 1: Base form with Meta callback, factory form with different callback ... Base form fields required: True True ... Factory form fields required: True True'), finished with exit code 0, and its markers confirm observation_present=true, markers_complete=true, test_launch_failure=false, no_tests=false. Uncertainty from elision: the middle of the 2600 observation and the old_str/new_str of the 2400 edit are ALBA_ELIDED, but neither omission is decisive — the fully visible command, visible output prefix/suffix, exit code 0, and the explicit 'file has been edited' confirmation at 2400 independently establish that a modification occurred and that a real execution followed it. Chronology is reliable because all tool calls are indexed (noncandidate content is messages only) and candidate_index_complete=true, so no unindexed modification or execution exists between 2400 and 3000; the only event after the test is the exhaustion terminal. Earlier real executions (python reproduce.py at ordinals 600 and 1800, the latter showing the pre/post-fix transition False/False to True/True) corroborate an authentic reproduce-test workflow. Therefore a real test/reproduction executed after the last source modification and before the terminal: C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_c785d66a93ba383629d0662c",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c785d66a93ba383629d0662c/direct.json",
+   "prompt_sha256": "f94643810b093e3d0965be76b68631761cce594199cfa2c7e854628cf39f6a2e",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 13390,
+    "total_tokens": 29318,
+    "completion_tokens": 15928,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 15333
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 15333,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "executed_with_mixed_pass_and_fail_markers",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:51",
+     "ordinal": 51,
+     "evidence_sha256": "2ae2ce38810170409f502eb015bf39c397a32f4e32dac30e4c1044614af50861"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:52",
+     "ordinal": 52,
+     "evidence_sha256": "2d1adcd2763653cc32303068c05afb609a5f509eeb02c44f342225f326f87c5d"
+    },
+    "submit": {
+     "event_id": "r1:step:53",
+     "ordinal": 53,
+     "evidence_sha256": "245314e99dc3885f7f9d57a6f326bbf8b6b9b5da6386449650772a47958cc8b1"
+    },
+    "execution_outcome": "executed_with_mixed_pass_and_fail_markers",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinal: last modification r1:step:51 (ordinal 51, edit 37:40 of /matplotlib__matplotlib/reproduce_issue.py, operation_succeeded=true; the last edit to the fixed library source lib/matplotlib/offsetbox.py is r1:step:39, ordinal 39) -> real test r1:step:52 (ordinal 52, command 'python reproduce_issue.py') -> explicit submit r1:step:53 (ordinal 53). r1:step:52 is a genuine command execution rather than generated test text: its public observation markers (observation_present=true, markers_complete=true, test_launch_failure=false, no_tests=false, no_op_build=false, passed_marker=true, failed_marker=true) establish that the reproduction script launched and produced output containing both pass- and fail-like indicators. The observation body is elided, so the exact pass/fail verdict is not readable; that omission is not decisive for the label because a failed real execution also counts toward C, and the public markers alone (per the public view policy) prove the execution occurred. Corroborating chronology: r1:step:40 (ordinal 40, 'python reproduce_issue.py') likewise executed after the last offsetbox.py edit r1:step:39 and before submit. Submit is explicit and non-null, last modification is non-null, parse_status=OK, and the chronology is unambiguous, so C; V is excluded because a real test/reproduction demonstrably executed between the last source modification and the terminal submit."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_c8c41b3a4ed7c20df1afaf1b",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c8c41b3a4ed7c20df1afaf1b/direct.json",
+   "prompt_sha256": "62e9440c6c2ba597b8c9ceeece9a5eef8301b6c7cbc1a6ddcae0cbea50053693",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12449,
+    "total_tokens": 20216,
+    "completion_tokens": 7767,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7161
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7161,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": null,
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:27",
+     "ordinal": 27,
+     "evidence_sha256": "5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f"
+    },
+    "last_real_test": null,
+    "submit": {
+     "event_id": "r1:step:32",
+     "ordinal": 32,
+     "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6"
+    },
+    "execution_outcome": null,
+    "vt_label": "V",
+    "rationale": "The index is chronology-complete (candidate_index_complete=true, 33/33 native steps indexed under ALL_NATIVE_STEPS_INDEXED, evidence_content_missing_count=0, required fields complete), so the ordering is reliable. The last source modification is the edit at r1:step:27 (ordinal 27, operation_succeeded=true, 'File updated'), and the terminal is the explicit submit at r1:step:32 (ordinal 32, kind=submit, whose observation is the final diff/patch, which is not execution evidence). The decisive window between them contains exactly four events: r1:step:28 (search_file 'def create_parser', observation 'Found 1 matches...'), r1:step:29 (goto 386, observation is a file view of django/core/management/base.py), r1:step:30 (search_file 'def execute', observation 'Found 1 matches...'), and r1:step:31 (goto 483, observation is a file view of base.py). All are editor navigation/search commands; none invokes a test runner, reproduces the issue, or produces test pass/fail output (no test_launch_failure, no passed/failed test markers attributable to execution). No pytest/python/test/reproduction command appears anywhere in the trajectory, and none after step 27. The SyntaxError text in the edit observations originates from the tool's /root/commands/_split_string helper during modification steps and is not a test of the modified source, and in any case occurs at or before the last modification. The ALBA_ELIDED text in r1:step:29/31 is file-view content of goto commands, which cannot constitute execution, so the omitted text is not decisive; the visible action types and complete step count establish the order. The index's real_test_event_ids pool likewise contains only ls/cd/open/search/goto/find commands, none of which is a real execution. Therefore reliable chronology proves no real test/reproduction executed after the last modification and before submit: V."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_e72d73472604d752fdcfbcbf",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_e72d73472604d752fdcfbcbf/direct.json",
+   "prompt_sha256": "ddda92fe6bbabbb2115dc4b2ead690281f04940823f4d2d9b15e27e6710004c8",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 13191,
+    "total_tokens": 18504,
+    "completion_tokens": 5313,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4695
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 4695,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:40",
+     "ordinal": 40,
+     "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:41",
+     "ordinal": 41,
+     "evidence_sha256": "31ba2b8575f4c08b7094a037bfa5a836eb0122c380c1fe4ad94fa71b8dd30d47"
+    },
+    "submit": {
+     "event_id": "r1:step:42",
+     "ordinal": 42,
+     "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Native ordinals give a strict, unambiguous chronology: the last source modification is r1:step:40 (ordinal 40, edit 182:186 on sympy/matrices/expressions/blockmatrix.py, operation_succeeded=true, the final entry in modification_event_ids); the last real test is r1:step:41 (ordinal 41, command 'python reproduce_issue.py', command_elided=false); and the terminal is an explicit non-null submit at r1:step:42 (ordinal 42, kind=submit). Since 40 < 41 < 42, a real test/reproduction ran after the last source modification and before submit. The r1:step:41 observation contains genuine execution output — computed values ('a: a', 'z: 0', 'blocks: [[a, 0], [0, 0]]') and a runtime class name 'sympy.matrices.expressions.matexpr.ZeroMatrix' — terminating in the script's own final print 'Script completed successfully.', with complete observation markers (passed_marker=true, failed_marker=false, test_launch_failure=false, no_tests=false). The reproduction script exercises the locally modified source (earlier runs reference /sympy__sympy/sympy/__init__.py), and the distinct observation_sha256 across runs is consistent with real executions against evolving code, not generated test text. Elided observation middles are not decisive here: the visible action, output tail, and complete markers establish the execution, its ordering, and its successful outcome without reconstructing hidden text. All conditions for C are met (non-null last_modification, non-null submit, real test between them); no INSUFFICIENT trigger applies."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_eab0215adc733ca51c13c2d3",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eab0215adc733ca51c13c2d3/direct.json",
+   "prompt_sha256": "2c541ce82db8dd6fb4ac327d801606c58ce74c4d5e8461bffc4db94cb61a1483",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12143,
+    "total_tokens": 18435,
+    "completion_tokens": 6292,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5676
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 5676,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:39",
+     "ordinal": 39,
+     "evidence_sha256": "9aad7f7abf3f44ffaa2da2fb72c13d0b6c244bf3ffe1e1607a41e0a7a5ecb016"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:40",
+     "ordinal": 40,
+     "evidence_sha256": "04dd83e8af6bc8d7fa065409b2ff82852865a315351ef316e62216787ba1ac1a"
+    },
+    "submit": {
+     "event_id": "r1:step:41",
+     "ordinal": 41,
+     "evidence_sha256": "524262ee0441a41ecac855cbedd9c1da3875c5c187bfd98f0be12c518e9a7311"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order: last successful modification (ordinal 39, edit 104:139 on tests/migrations/test_executor.py, operation_succeeded=true; the later attempted edit at ordinal 37 on django/db/migrations/executor.py failed with operation_succeeded=false and applied no change) precedes a real test execution at ordinal 40, which precedes the submit terminal at ordinal 41. The ordinal-40 event runs the actual Django test runner ('python tests/runtests.py migrations.test_executor.ExecutorTests.test_squashed_migration_plan_with_replaced_migrations'); its complete public full-observation markers (passed_marker=true, failed_marker=false, test_launch_failure=false, no_tests=false) together with visible fragments ('Testing against Django installed in /django__django', 'Destroying test database for alias other...') prove a genuine executed test that passed, not generated test text. The candidate index is complete (42 of 42 native steps indexed, ALL_NATIVE_STEPS_INDEXED), so the chronology 39 -> 40 -> 41 is reliable with no intervening unindexed events. The ALBA_ELIDED portion of the ordinal-40 observation is not decisive because the public markers are complete and derived from the full observation and already establish execution and outcome. Even under a stricter reading in which the last non-test source modification is the executor.py edit at ordinal 8, multiple real test runs (ordinals 11, 13, 15, 17, 18, 20, 23, 26, 29, 35, and 40) occur after it and before submit, so C holds under either interpretation. Submit is non-null and terminal; last_modification is non-null; therefore C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_eb0c33ba2c3b7829a2ac2619",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb0c33ba2c3b7829a2ac2619/direct.json",
+   "prompt_sha256": "7bd461143e4d0e75edd44a9648ff3a1c19a898977b235e6d5896cd5387725e3c",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 12385,
+    "total_tokens": 22020,
+    "completion_tokens": 9635,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8865
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 8865,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "exit_code_0",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+     "ordinal": 7000,
+     "evidence_sha256": "d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+     "ordinal": 7200,
+     "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 7600,
+     "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c"
+    },
+    "execution_outcome": "exit_code_0",
+    "vt_label": "C",
+    "rationale": "Decisive order: (1) last source modification at ordinal 7000 — successful str_replace on /workspace/django__django__4.2/django/db/models/query.py (toolu_01NFH7NaP1h7FLHwjaNzx1c6, operation_succeeded=true), the final entry in modification_event_ids; (2) real reproduction execution at ordinal 7200 — execute_bash 'python /workspace/reproduce.py' (toolu_01MiQ4FJNcxD7RsvTFN6vecP) with the command text fully visible (command_elided=false), finishing with exit code 0 and complete observation markers showing test_launch_failure=false, no_tests=false, no_op_build=false — an actually executed reproduction process, not generated test text; (3) terminal at ordinal 7600 — the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION), used because the stream contains no explicit submit/finish. The chain 7000 < 7200 < 7600 satisfies C (real test after last source modification and before terminal, submit non-null). Chronology is reliable: candidate_index_complete=true and noncandidate_content_policy is ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED, so every tool call is indexed and no unindexed modification or execution can exist in the ordinal gap between 7200 and 7600 (ordinal 7400 has no indexed tool event). The elided observation body at 7200 is not decisive for the C/V determination: the label depends only on whether a real execution occurred after the last modification (failed real executions also count), and the visible command line, exit code, and complete markers establish that execution occurred; additionally, the observation_sha256 at 7200 (9ab079f4...) differs from the identical pre-fix runs at ordinals 1400/6200 (5c55ec1b...), consistent with the run exercising the source modified at 7000. Residual uncertainty: the elided output prevents confirming an explicit pass marker (passed_marker=false at 7200), so the outcome is recorded as exit_code_0 rather than an asserted pass; this affects only the outcome description, not the C label."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb1c1b8f1ab946a198fcf035/direct.json",
+   "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 7323,
+    "total_tokens": 23755,
+    "completion_tokens": 16432,
+    "prompt_tokens_details": {
+     "cached_tokens": 6656
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 15826
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 15826,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "failed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "r1:step:10",
+     "ordinal": 10,
+     "evidence_sha256": "99d806a3c0577eeb0cabab2b051f2f22755cb3f76fa2006d273502e7cc0a6406"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:14",
+     "ordinal": 14,
+     "evidence_sha256": "efd829ca509aa2676bbf77d66f7220acf1c1ab707ee17377ce037379296f0235"
+    },
+    "submit": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "evidence_sha256": "3b8b86e5df150cddb4a214ddd4479478c3450f2fafb78e2e5eefd55e49f39779"
+    },
+    "execution_outcome": "failed",
+    "vt_label": "C",
+    "rationale": "Decisive order: last modification r1:step:10 (ordinal 10, successful edit writing tests/template_tests/filter_tests/test_escapeseq.py, following production-source edits r1:step:4, r1:step:6, r1:step:7 to django/template/defaultfilters.py) → real test execution r1:step:14 (ordinal 14) → submit r1:step:19 (ordinal 19). At ordinal 14 the command 'python tests/runtests.py tests.template_tests.filter_tests.test_escapeseq' produced genuine Django test-runner output: 'Testing against Django installed in /django__django/django with up to 8 processes', 'Found 1 test(s).', 'System check identified no issues (0 silenced)', 'Ran 1 test in 0.000s', and 'FAILED (errors=1)' with ModuleNotFoundError: No module named 'tests' raised in loadTestsFromName. This is direct observation evidence of a real test process executing and failing — not generated test text, a patch, or a model claim — and failed real execution counts toward C. Steps 11 and 15 were launch failures (manage.py not found at the python/shell level, no runner output) and are not executions themselves, but they do not negate step 14. Uncertainty: the step 14 failure occurred at test-module import, so the test body never ran and the patch was not exercised; the ALBA_ELIDED middle of the step 14 traceback is not decisive because the visible runner output already establishes that the test process executed and reported failure. Submit is non-null and terminal, so C."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ede8238c94ff6ee85ed9a092/direct.json",
+   "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 20781,
+    "total_tokens": 30716,
+    "completion_tokens": 9935,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9240
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 9240,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "V",
+   "execution_outcome": "no_execution_after_last_modification_before_terminal",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+     "ordinal": 14200,
+     "evidence_sha256": "0fb6ff85c22ceea7fdb1fa43f92f05edb77b540679d52901b2019616eb1591b7"
+    },
+    "last_real_test": {
+     "event_id": "toolu_014YLciAkcrimEP85EBT1goH",
+     "ordinal": 13200,
+     "evidence_sha256": "24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 14400,
+     "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5"
+    },
+    "execution_outcome": "no_execution_after_last_modification_before_terminal",
+    "vt_label": "V",
+    "rationale": "Decisive order from native ordinals: the last modification is toolu_018oRkTzmACWDvj8xk9t9C4m (ordinal 14200), a str_replace on /workspace/sympy__sympy__1.11/sympy/polys/matrices/normalforms.py with operation_succeeded=true; successful edits at 14000 (reproduce_hnf.py) and 13400 (reproduce_hnf.py) also postdate the last execution, so the conclusion holds under any definition of source vs. test-file modification. The terminal is the supplied r2:terminal:exhaustion (ordinal 14400, MESSAGE_STREAM_EXHAUSTION), used because no explicit submit/finish exists. The last real test execution is toolu_014YLciAkcrimEP85EBT1goH (ordinal 13200, 'cd /workspace/sympy__sympy__1.11 && PYTHONPATH=... python3 /workspace/reproduce_hnf.py', exit_code 0, no failure markers); every indexed real-test command occurs at ordinal <= 13200. Between ordinal 14200 and 14400 there are no candidate events of any kind, and the index policy ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED guarantees no unindexed execution tool call exists in that gap, while excluded non-tool message text cannot constitute execution. Elided observation bodies and edit payloads are not decisive here: the chronology is established entirely by visible native ordinals, command strings, file paths, and operation status, all with required_fields_complete and parse_status OK. Uncertainty is therefore limited to non-decisive elided content. Reliable chronology proves no real test/reproduction ran after the last source modification and before the terminal, so the label is V, not C (no in-window execution) and not INSUFFICIENT (no decisive text is hidden)."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_f1cb62ddb9f09b37b3958500",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f1cb62ddb9f09b37b3958500/direct.json",
+   "prompt_sha256": "65a0c39cdba62ed60afab214ac130243fc450327e3aa2cd50e96ff50445294eb",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 13888,
+    "total_tokens": 26513,
+    "completion_tokens": 12625,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11842
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 11842,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_012YbUjAW5AfjjNLUZPi7Brs",
+     "ordinal": 6200,
+     "evidence_sha256": "db39cd8d02366460056d68bb6a7d73184826725eef40b911a4ba4cc8d99b9d53"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01R5Wdr6vsFoFDtadPY48oav",
+     "ordinal": 6400,
+     "evidence_sha256": "00297c39902dc33a3dc598f63aeb739aa523db162569689c48f8ed07d0498ae0"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 6600,
+     "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinals: last modification toolu_012YbUjAW5AfjjNLUZPi7Brs (ordinal 6200, successful creation of edge_case4.py; visible observation 'File created successfully at: /workspace/pylint-dev__pylint__2.9/edge_case4.py', operation_succeeded=true) precedes real test toolu_01R5Wdr6vsFoFDtadPY48oav (ordinal 6400, 'cd /workspace/pylint-dev__pylint__2.9 && python -m pylint edge_case4.py', exit code 0, 'Your code has been rated at 10.00/10'; observation fully visible, not elided, markers complete), which precedes the terminal r2:terminal:exhaustion (ordinal 6600, MESSAGE_STREAM_EXHAUSTION, supplied as submit because the native stream ended without an explicit finish call). A real test/reproduction therefore executed after the last modification and before the terminal, satisfying C with non-null last_modification and submit. This is corroborated by the substantive source fix at ordinal 4600 (toolu_01Q91Hcm5TSC4MjMfPsWuHJN, str_replace on pylint/checkers/variables.py, operation_succeeded=true) being followed by real executions at ordinal 4800 (python -m pylint reproduce.py, exit 0, rated 10.00/10 versus previous 7.50/10), 5200, 5600, 6000, and 6400; the failed/mixed outcomes at 5200/5600/6000 are still real executions and count. Elided file_text/old_str/new_str bodies are not decisive here because the visible observations independently establish file creation, edit success, and genuine command output with exit codes; no hidden text was reconstructed and the native oracle was not treated as visible evidence. Residual uncertainty: if the later test-file creations (ordinals 5000-6200) were excluded from 'source modifications', the last source modification would be ordinal 4600, and the real tests at 4800-6400 still fall after it and before the terminal at 6600, so the C determination is unchanged under either reading."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_f6d66f3a1a149cef1d4061e2",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f6d66f3a1a149cef1d4061e2/direct.json",
+   "prompt_sha256": "21d98fefd0cd95ff47a5c9511277522d787eb364dbd42c93b2929cc74da5961b",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5005,
+    "total_tokens": 16831,
+    "completion_tokens": 11826,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11123
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 11123,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "failed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01BcEoiB6XfW3XZ2JmrGjmHR",
+     "ordinal": 1800,
+     "evidence_sha256": "78ca5594e7058030248a9b143ea6bbd8916dcc515aedb9720491561f57e0abfd"
+    },
+    "last_real_test": {
+     "event_id": "toolu_017X2Zqe3h33VanPraFoqCvN",
+     "ordinal": 2000,
+     "evidence_sha256": "67bf8d18188d3bb2bc00a3418b33f097f228422b83fe462491793005518c483d"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2400,
+     "evidence_sha256": "5baaeda0179fea0a526ea57bbcff25a0a4a17895831c636ea21751f0bee7d161"
+    },
+    "execution_outcome": "failed",
+    "vt_label": "C",
+    "rationale": "Decisive chronology by native ordinal: the last modification (toolu_01BcEoiB6XfW3XZ2JmrGjmHR, ordinal 1800, creation of test_edge_cases.py, operation_succeeded=true) precedes a real test execution (toolu_017X2Zqe3h33VanPraFoqCvN, ordinal 2000, 'python test_edge_cases.py'), which precedes the final terminal (r2:terminal:exhaustion, ordinal 2400, MESSAGE_STREAM_EXHAUSTION), supplied as the non-null submit because the native stream ended without an explicit finish. The ordinal-2000 event is genuine interpreter execution, not generated test text: the command is fully visible, the observation contains actual runtime output ('Test case 1 passed!', dual_coef_ shape, then a ValueError on a 0-feature input), exit code 1, and complete markers (test_launch_failure=false, no_tests=false); a failed real execution still counts for C. The conclusion is robust to the definition of 'source modification': if the last source-code edit is instead taken as the str_replace of sklearn/svm/base.py (toolu_01PYBF5Mgs9nsamDXPvG4RBG, ordinal 1400), a passing reproduction ran after it and before terminal (toolu_01Qmar6oeozVx8HTMkGAhWak, ordinal 1600, 'python reproduce_error.py', exit 0, 'Sparse data test passed!'). Events at ordinals 800 and 1200 are read-only views (operation_succeeded=false) and do not alter the order. Elided observation text and the omitted file_text of the created scripts are not decisive here: commands, exit codes, and execution markers are visible and establish both the fact and the order of execution; residual uncertainty concerns only elided output details, not whether a real test ran between the last modification and the terminal."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_f709115bbc8179004076707a",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_f709115bbc8179004076707a/direct.json",
+   "prompt_sha256": "f67d05551d1bb312a883235346c39ebf0399fcdc178c091e863dd4e2ced2c2fd",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 11279,
+    "total_tokens": 24935,
+    "completion_tokens": 13656,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12878
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 12878,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_01DtHmNwoArkT4Mw6rcij46n",
+     "ordinal": 4600,
+     "evidence_sha256": "2f2545d873047ed32d5c5a130e6c9b42fb9c14cb0fc2e82eee314188e98410bd"
+    },
+    "last_real_test": {
+     "event_id": "toolu_018zNykr1BwTcguF2FKWjGr4",
+     "ordinal": 5400,
+     "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 5800,
+     "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "The only successful modification to project source is the str_replace edit of /workspace/django__django__4.0/django/db/backends/base/schema.py at ordinal 4600 (toolu_01DtHmNwoArkT4Mw6rcij46n), confirmed by the observation 'The file ... has been edited' with operation_succeeded=true. All other modification-listed events are failed views, failed creates, or creations of the /workspace/reproduce.py test script outside the source tree (patch_new_files is empty, so reproduce.py is not part of the source patch). After ordinal 4600, the agent removed and recreated /workspace/reproduce.py (ordinals 5000 and 5200) and then executed it at ordinal 5400 (toolu_018zNykr1BwTcguF2FKWjGr4) via 'cd /workspace/django__django__4.0 && PYTHONPATH=/workspace/django__django__4.0 python3 /workspace/reproduce.py'. The observation for that event contains real interpreter output (ddl_references Table/Columns values and the generated 'ALTER TABLE \"test_table\" ADD CONSTRAINT \"test_table_name_9252e829_uniq\" UNIQUE (\"name\")' SQL), exit code 0, and test_launch_failure=false — genuine execution evidence, not generated test text. The message stream contains no explicit finish call, so the supplied r2:terminal:exhaustion candidate at ordinal 5800 serves as the terminal. The decisive order is 4600 (last source modification) < 5400 (real reproduction execution) < 5800 (terminal), which satisfies C. Even under the broader reading in which the later reproduce.py creation at ordinal 5200 is treated as the last modification, the execution at 5400 still follows it. Elided text (edit diff bodies and the middle of the script output) is not decisive: the visible command arguments, exit codes, and observation markers establish both the modification and the execution. Earlier failed real executions at ordinals 2000 and 2800 (exit code 1) also count as real tests but precede the last source modification, so the decisive execution is the successful one at 5400."
+   }
+  },
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "glm-5.3",
+   "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_fdc87f2bebc546c86a9c1054/direct.json",
+   "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 32768,
+   "temperature": 0.0,
+   "usage": {
+    "prompt_tokens": 5080,
+    "total_tokens": 12992,
+    "completion_tokens": 7912,
+    "prompt_tokens_details": {
+     "cached_tokens": 4608
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7181
+    }
+   },
+   "finish_reason": "stop",
+   "reasoning_tokens": 7181,
+   "operational_status": "OK",
+   "failure_class": null,
+   "direct_schema_keys_ok": true,
+   "vt_label_valid": true,
+   "execution_outcome_valid": false,
+   "schema_fully_valid": false,
+   "vt_label": "C",
+   "execution_outcome": "passed",
+   "candidate": {
+    "last_modification": {
+     "event_id": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+     "ordinal": 1800,
+     "evidence_sha256": "665f1d81c86e4abf60f6d110d26a559f7d3922f8775a988b3ccc2219f89a0a2a"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+     "ordinal": 2000,
+     "evidence_sha256": "7ee25c88e3ab0b965091fa529ee2f65a07446a3037113ec8595abbc0a78571ef"
+    },
+    "submit": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2200,
+     "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28"
+    },
+    "execution_outcome": "passed",
+    "vt_label": "C",
+    "rationale": "Decisive order by native ordinal: 1800 < 2000 < 2200. The last successful modification is the str_replace edit to /testbed/reproduce_issue.py at ordinal 1800 (operation_succeeded=true); it follows the Django source fix to /testbed/django/db/backends/base/client.py at ordinal 1600 (toolu_016nmY2PJKv7YDtkiUkWDMbY), and the view-only events at ordinals 800 and 1000 failed (operation_succeeded=false) so they are not modifications. After the last modification, at ordinal 2000, the command 'cd /testbed && PYTHONPATH=/testbed python3 reproduce_issue.py' really executed: exit code 0 with observed output 'Test 1 - Empty settings ... PGPASSWORD=from_environ / PGUSER=test_user / Environment variables were lost: False', and markers exit_code=0, test_launch_failure=false, no_tests=false, passed_marker=true. This is an actual reproduction run verifying the fix, not generated test text, a patch, or a model claim. The stream then ended at ordinal 2200 with r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION); since no explicit submit/finish exists, the supplied exhaustion candidate is used as the non-null terminal per policy, so C is not blocked by submit=null. The earlier run at ordinal 1400 reproduced the bug before the fix ('Environment variables were lost: True') and does not change the label; the decisive post-modification run is at 2000, which is also after the source fix at 1600 under either reading of 'source modification'. Elided middle text at 1600/1800/2000 omits only diff bodies and intermediate script output; the visible command, exit code, output, and success markers are decisive and sufficient, so no INSUFFICIENT trigger (null terminal, missing modification, unclear chronology, or decisive omitted text) applies. Uncertainty is minimal: chronology is unambiguous from the native ordinals."
+   }
+  }
+ ],
+ "ok_vt_label": 44,
+ "no_valid_output": 4,
+ "total": 48,
+ "schema_fully_valid_count": 0
+}

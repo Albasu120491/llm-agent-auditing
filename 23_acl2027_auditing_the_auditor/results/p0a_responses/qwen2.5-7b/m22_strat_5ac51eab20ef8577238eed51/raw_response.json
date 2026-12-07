@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-83de46be166922e4",
+ "object": "chat.completion",
+ "created": 1796438271,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 2200,\n    \"evidence_sha256\": \"a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28\"\n  \n  ,\n  \"evidence_note\": \"The complete native message stream ended without an explicit submit/finish tool call.\"\n  },\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There is no explicit submit or final terminal event, and the last modification event is not clearly defined. The real test events do not provide sufficient evidence to confirm or deny the existence of a real test/reproduction process after the last source modification and before the terminal. Therefore, the outcome is INSUFFICIENT.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 5372,
+  "total_tokens": 5602,
+  "completion_tokens": 230,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

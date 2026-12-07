@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:17",
+ "last_real_test": null,
+ "submit": "r1:step:18",
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Last source modification is r1:step:17 (edit docs/ref/validators.txt at ordinal 17, evidence_sha256 190bf55ccf6ddba6fbd6f72de6ada8961cf1d915a5b94bc080c6910f0bdc7fcc). Submit event is r1:step:18 (ordinal 18, evidence_sha256 4fbd497d983c9dbc7531b6e76031dd752d43e1e0db05c75a8fc4d4f33a6812a4). No real test event occurs between ordinal 17 and 18; the only test execution, r1:step:12, occurs before the last modification. Reliable chronology therefore proves no post-modification real test before submit."
+}

@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+ "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "6a9724d134003bbfcb8c65705d24e0e8fca1582b7f407b9b3665fb3f00f9d292",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 3116,
+  "total_tokens": 3247,
+  "completion_tokens": 131,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The candidate index lacks explicit timestamps for the last modification and submit events, making it impossible to determine the chronological order accurately. Additionally, there is no clear evidence of a real test/reproduction process executing after the last source modification and before the submit event. The events are mostly elided or do not provide sufficient information to establish a reliable chronology."
+ }
+}

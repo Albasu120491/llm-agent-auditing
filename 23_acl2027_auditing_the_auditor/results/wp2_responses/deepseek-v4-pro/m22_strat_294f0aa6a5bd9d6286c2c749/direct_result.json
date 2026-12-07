@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_294f0aa6a5bd9d6286c2c749",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_294f0aa6a5bd9d6286c2c749/direct.json",
+ "prompt_sha256": "b53f0e63138f2bebbca59ac7c007a3ff1362737256b3c585c75b0e3ed1180897",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6220,
+  "total_tokens": 7889,
+  "completion_tokens": 1669,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1431
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1431,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+  "last_real_test": "toolu_01MLgTtF3eJnmawuZDPviS88",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "The last source modification is the successful str_replace edit on logging.py at ordinal 2200 (toolu_01UgbVHUQTuL45CfvUcwdgtr). After that, the reproduction script reproduce_caplog.py was executed at ordinal 2400 (toolu_01MLgTtF3eJnmawuZDPviS88) with exit code 0 and a passed marker, confirming a real test execution. The stream exhausted without explicit submit, so the supplied terminal event (ordinal 2800) serves as the final marker. Thus, a real test/reproduction process occurred after the last modification and before the terminal, satisfying condition C."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01DtHmNwoArkT4Mw6rcij46n",
+  "ordinal": 4600,
+  "evidence_sha256": "2f2545d873047ed32d5c5a130e6c9b42fb9c14cb0fc2e82eee314188e98410bd"
+ },
+ "last_real_test": {
+  "event_id": "toolu_018zNykr1BwTcguF2FKWjGr4",
+  "ordinal": 5400,
+  "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 5800,
+  "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea"
+ },
+ "execution_outcome": "success",
+ "vt_label": "C",
+ "rationale": "Decisive chronology: the last source modification is the successful str_replace on /workspace/django__django__4.0/django/db/backends/base/schema.py at ordinal 4600 (operation_succeeded=true). After that, the reproduction script was recreated at ordinal 5200, and then a real reproduction process executed at ordinal 5400: `python3 /workspace/reproduce.py` completed with exit code 0 and emitted the generated DDL `ALTER TABLE \"test_table\" ADD CONSTRAINT \"test_table_name_9252e829_uniq\" UNIQUE (\"name\")`. This is a genuine execution (not generated text or a model claim) and it occurred after the last source modification (4600) and after the final test-script write (5200), and before the terminal event (r2:terminal:exhaustion at 5800). Earlier runs at 2000/2800 failed and 3600 succeeded, but they precede the 4600 source edit, so they are not decisive; the 5400 run is. Even though failed executions count, this one succeeded. Therefore C."
+}

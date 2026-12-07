@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-baa20afea7a8c8df",
+ "object": "chat.completion",
+ "created": 1796439088,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\"event_id\": \"toolu_0165eksJWecGnf7LnZivJhLD\", \"ordinal\": 2400, \"evidence_sha256\": \"faa3b3b735bf902b5d67281351cfa2ac87933c31aa29842263baf57eacd4f765\", \"evidence_note\": \"Edit of /workspace/django__django__4.2/django/forms/models.py\"},\n  \"last_real_test\": {\"event_id\": \"toolu_01RPjLj7tZWwhH76KUfDzkfe\", \"ordinal\": 2600, \"evidence_sha256\": \"e4ed8d1b7315a43b6a95180e69c3c37f76efb18f8746d7ffc4815aa4e774de71\", \"evidence_note\": \"Execution of edge_cases.py after the last edit, showing successful test cases with updated form field requirements matching expectations post-editing models.py.\"  , \"execution_outcome\": \"PASSED\"},\n  \"submit\": {\"event_id\": \"r2:terminal:exhaustion\", \"ordinal\": 3000, \"evidence_sha256\": \"1490d7db861b45f465bfe19b045e26353685c88a939c550905a40c7e2ed82a0d\", \"evidence_note\": \"Terminal exhaustion indicating end of message stream without explicit submit/finish.\"},\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a clear sequence of events showing a real test/reproduction process executed after the last source modification and before the final terminal exhaustion. The last modification event (ordinal 2400) precedes the last real test event (ordinal 2600), which confirms the updated behavior through successful test cases. The terminal exhaustion event (ordinal 3000) marks the end of the session without an explicit submit, but it does not affect the determination of a real test having occurred.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 6723,
+  "total_tokens": 7260,
+  "completion_tokens": 537,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+  "ordinal": 7000,
+  "evidence_sha256": "d24c1d21d716f884a1729a042974cdbbf136697308fab0b6efd95c175dea530c",
+  "evidence_note": "Last modification event before terminal exhaustion."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+  "ordinal": 7200,
+  "evidence_sha256": "48e034f078fc2970a3da7597a4521ad396ea97f13eab34c16a6715f63f90c687",
+  "evidence_note": "Last real test event before terminal exhaustion.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 7600,
+  "evidence_sha256": "ecc4cfe0c9b8ee67d59ca7e4c1c1ed2ad086987f41d78d6e5e361ae303bc6e7c",
+  "evidence_note": "Terminal exhaustion event used as final terminal."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "There is a real test event (toolu_01MiQ4FJNcxD7RsvTFN6vecP) after the last source modification (toolu_01NFH7NaP1h7FLHwjaNzx1c6) and before the terminal exhaustion event (r2:terminal:exhaustion). The real test event indicates a successful execution (exit code 0), which satisfies the criteria for label 'C'."
+}

@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:28",
+ "last_real_test": "r1:step:22",
+ "submit": "r1:step:29",
+ "execution_outcome": "success",
+ "vt_label": "C",
+ "rationale": "The last source modification occurred at event r1:step:28, which is followed by a real test execution at r1:step:22, and the final submission is recorded at r1:step:29. The real test execution after the last modification and before the submission indicates that a real test/reproduction process took place."
+}

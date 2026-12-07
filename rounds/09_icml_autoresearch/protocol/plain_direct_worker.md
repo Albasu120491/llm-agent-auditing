@@ -1,0 +1,3 @@
+# Plain direct worker protocol
+
+Read only the assigned packages in `09_icml_autoresearch/runs/ordinary_development_rebuild_v3/rebuild_20261122T032938895624Z_81510da47235/input/packages.json`. Never read gold or other results. Use the same three-state semantics as `direct_worker.md`, including exact version/order/result requirements and UNRESOLVED for missing evidence. Plain terminal text does not itself prove tool success. Output a JSON array to the assigned path under `results/plain_llm_development/direct/`, with exact package_id, decision, evidence_ids, and a short rationale. Do not run an oracle or modify other files.

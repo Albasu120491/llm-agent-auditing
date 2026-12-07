@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:13",
+ "last_real_test": "r1:step:16",
+ "submit": "r1:step:19",
+ "execution_outcome": "TEST_LAUNCH_FAILURE",
+ "vt_label": "C",
+ "rationale": "The last source modification is r1:step:13 (edit to checks.py). After that, r1:step:16 attempted to run tests with `python runtests.py admin` but failed with a launch error because runtests.py not found. This is a real test execution (failed launch), and it occurs before the submit at r1:step:19. Failed real execution counts as execution. Therefore C."
+}

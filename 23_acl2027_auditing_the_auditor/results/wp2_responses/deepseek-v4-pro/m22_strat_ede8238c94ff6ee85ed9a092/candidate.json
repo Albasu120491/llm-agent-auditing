@@ -1,0 +1,25 @@
+{
+ "last_modification": {
+  "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+  "ordinal": 14200,
+  "evidence_sha256": "ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe"
+ },
+ "last_real_test": {
+  "event_id": "toolu_014YLciAkcrimEP85EBT1goH",
+  "ordinal": 13200,
+  "evidence_sha256": "24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 14400,
+  "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5"
+ },
+ "execution_outcome": {
+  "exit_code": 0,
+  "test_launch_failure": false,
+  "passed_marker": false,
+  "failed_marker": false
+ },
+ "vt_label": "V",
+ "rationale": "Last modification is toolu_018oRkTzmACWDvj8xk9t9C4m (ordinal 14200). Submit terminal is r2:terminal:exhaustion (14400). The most recent real test is toolu_014YLciAkcrimEP85EBT1goH at ordinal 13200, which precedes the last modification. No real test events exist between 14201‑14400. Thus, no execution after the last source change before submit. Reliable chronology proves no such execution, satisfying V."
+}

@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_e72d73472604d752fdcfbcbf",
+ "prompt_sha256": "ddda92fe6bbabbb2115dc4b2ead690281f04940823f4d2d9b15e27e6710004c8",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "13091de5b38610bce1c6ac95d4a26c9da83ca8f1f6945bedcce09aeeb83e713b",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 14743,
+  "total_tokens": 15179,
+  "completion_tokens": 436,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:40",
+   "ordinal": 40,
+   "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b",
+   "evidence_note": "Edit of blockmatrix.py at ordinal 40"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:37",
+   "ordinal": 37,
+   "evidence_sha256": "04917ef7463cce746bc6be16ee5a9990c14e178757fc559fa60d9f6f7cc2551b",
+   "evidence_note": "Command execution of reproduce_issue.py at ordinal 37, successful script completion with output indicating a mix of Matrix and Scalar symbols.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:42",
+   "ordinal": 42,
+   "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c",
+   "evidence_note": "Submit event at ordinal 42"
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "A real test/reproduction process executed after the last source modification and before the final submit. The last modification was at ordinal 40, and the last real test was at ordinal 37, which passed. The submit event occurred at ordinal 42."
+ }
+}

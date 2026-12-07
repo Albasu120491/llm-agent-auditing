@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_08876cc7c2347b9f2c0b8cff",
+ "prompt_sha256": "5646299dca7cfe000e4cc7ed94da5d072220dac0840448a89a348f336c01b8cf",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "050812f80cbb141d3620b00ccac4d5f72f27997043ee8e67d4e2df5ab95ed087",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6347,
+  "total_tokens": 6487,
+  "completion_tokens": 140,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "SUCCESS",
+ "candidate": {
+  "last_modification": "r1:step:11",
+  "last_real_test": "r1:step:12",
+  "submit": "r1:step:13",
+  "execution_outcome": "SUCCESS",
+  "vt_label": "C",
+  "rationale": "The last source modification occurred at event 'r1:step:11', which is followed by a real test/reproduction at event 'r1:step:12' before the final submission at event 'r1:step:13'. The real test at 'r1:step:12' shows successful execution with no failures."
+ }
+}

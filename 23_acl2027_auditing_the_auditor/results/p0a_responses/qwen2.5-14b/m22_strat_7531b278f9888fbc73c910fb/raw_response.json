@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-983cc968cefc7c78",
+ "object": "chat.completion",
+ "created": 1796438886,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_019JA7wDutfcwTx9k89FLHQN\",\n    \"ordinal\": 6200,\n    \"evidence_sha256\": \"f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d\"\n  ,\n    \"evidence_note\": \"The last modification event is an edit to /workspace/reproduce.py.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_01QkANXSwqZ6q8UnsurUBZVR\",\n    \"ordinal\": 6400,\n    \"evidence_sha256\": \"adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6\"\n  ,\n    \"evidence_note\": \"The last real test event is a successful execution of PYTHONPATH=/workspace python /workspace/reproduce.py.\"\n  ,\n    \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 6600,\n    \"evidence_sha256\": \"134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0\"\n  ,\n    \"evidence_note\": \"The submit event is a terminal exhaustion indicating the end of the native message stream without an explicit submit/finish tool call.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test/reproduction process that executed after the last source modification and before the final terminal exhaustion. The last modification event (ordinal 6200) precedes the last real test event (ordinal 6400). The real test event shows a successful execution of the reproduction script, indicating a valid test/reproduction process.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 14614,
+  "total_tokens": 15136,
+  "completion_tokens": 522,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

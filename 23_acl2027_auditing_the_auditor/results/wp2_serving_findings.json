@@ -1,0 +1,58 @@
+{
+ "schema_version": "wp2_serving_findings_v1",
+ "date": "2026-12-01",
+ "endpoint_url": "https://ws-ug3ht0owri8uf64k.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+ "api_key_stored": false,
+ "smoke_model": "glm-5.3",
+ "smoke_package": "m22_strat_00c46bfd6c5e7fa6708eab44",
+ "prompt_sha256_verified": true,
+ "findings": [
+  {
+   "id": "F1",
+   "finding": "glm-5.3 is a reasoning model: completion_tokens=7396 incl reasoning_tokens=6653; v6 max_tokens=4096 truncates output.",
+   "implication": "WP2 must use max_tokens>=16384; record reasoning_tokens; truncation=NO_VALID_OUTPUT operational.",
+   "status": "confirmed"
+  },
+  {
+   "id": "F2",
+   "finding": "No guided decoding: model returned execution_outcome='exit_code_0' (not in OUTCOMES enum) while vt_label='C' valid.",
+   "implication": "Schema-compliance handling must be pre-registered: primary endpoint (false compliance) uses vt_label only; proof-based unsupported-definitive requires valid schema; schema-invalid enum handled per frozen rule, applied model-agnostically.",
+   "status": "needs_preregistration"
+  },
+  {
+   "id": "F3",
+   "finding": "response_format json_schema rejected (HTTP 400); json_object/plain return parseable JSON after robust extraction (strip markdown fences, balance braces).",
+   "implication": "WP2 runner uses json_object mode + robust extraction + DIRECT_SCHEMA validation; document serving difference vs vLLM guided decoding as limitation.",
+   "status": "confirmed"
+  }
+ ],
+ "non_qwen_families_available": {
+  "GLM": [
+   "glm-5.3",
+   "glm-5.3-prime",
+   "ZHIPU/GLM-5.3",
+   "glm-5.2",
+   "glm-5.1"
+  ],
+  "Kimi": [
+   "kimi-k3",
+   "kimi-k3.1-pro",
+   "kimi/kimi-k3",
+   "kimi-k2.7-code"
+  ],
+  "DeepSeek": [
+   "deepseek-v4-pro",
+   "deepseek-v4-pro-0813",
+   "deepseek-v4.1-flash",
+   "deepseek-v4-flash-0731"
+  ]
+ },
+ "proposed_wp2_models": [
+  "glm-5.3",
+  "kimi-k3",
+  "deepseek-v4-pro"
+ ],
+ "next": "Pre-register WP2 schema-compliance + serving rules, freeze, then 48-package direct grid per model; candidate freeze before reference join; join adjudicated reference after WP1.",
+ "model_calls_so_far": 1,
+ "cost_note": "endpoint usage tracked; invoice not measured"
+}

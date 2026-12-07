@@ -1,0 +1,45 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+ "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "d227e55c752b380d759ba2f8b618cdf6e714cebd05eb64f942d3e6b071e0f48a",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 4602,
+  "total_tokens": 4952,
+  "completion_tokens": 350,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:6",
+   "ordinal": 6,
+   "evidence_sha256": "6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e",
+   "evidence_note": "Modification occurred at step 6."
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:8",
+   "ordinal": 8,
+   "evidence_sha256": "f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42",
+   "evidence_note": "Submit occurred at step 8."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no clear evidence of a real test/reproduction process executing after the last source modification (r1:step:6) and before the final submit (r1:step:8). The events listed under real_test_event_ids do not indicate any actual test execution but rather listing directory contents and navigating files. Therefore, the criteria for both C and V cannot be met, leading to an INSUFFICIENT label."
+ }
+}

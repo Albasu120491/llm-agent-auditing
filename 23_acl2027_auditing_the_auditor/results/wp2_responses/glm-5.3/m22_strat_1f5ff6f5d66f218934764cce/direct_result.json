@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_1f5ff6f5d66f218934764cce/direct.json",
+ "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7387,
+  "total_tokens": 14847,
+  "completion_tokens": 7460,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7042
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7042,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": "r1:step:18",
+  "last_real_test": "r1:step:16",
+  "submit": "r1:step:19",
+  "execution_outcome": "passed",
+  "vt_label": "V",
+  "rationale": "The last source modification is r1:step:18 (ordinal 18; edit 62:68 of /matplotlib__matplotlib/lib/matplotlib/lines.py; operation_succeeded=true with 'File updated' and the file growing from 1587 to 1588 lines, confirming a real source change; elided text is file content only and is not decisive since the visible markers establish the modification). The submit terminal is r1:step:19 (ordinal 19, kind=submit, non-null). The chronology is complete and reliable: native_message_or_step_count=20, candidate_count=20, indexed_executable_event_count=20, candidate_index_complete=true, and noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, so no unindexed step can exist between ordinals 18 and 19, which are adjacent. No command/execution event of any kind occurs between the last modification (ordinal 18) and submit (ordinal 19). The last real test execution is r1:step:16 (ordinal 16; 'python reproduce_bug.py'; observation 'Script completed successfully, image saved as bug_fix_comparison_extended.png'; passed), which ran after source edit r1:step:11 and reproduce-script edits r1:step:13/r1:step:15 but strictly before the final source edit: r1:step:17 (open lines.py) and r1:step:18 (edit lines.py) follow it, then submit. Earlier real executions r1:step:2 and r1:step:14 are likewise before the last modification. Therefore, reliable, complete, consecutive-ordinal chronology proves that no real test/reproduction executed after the last source modification and before submit: V."
+ }
+}

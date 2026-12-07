@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_7a3cff7b77486dfd54750da7",
+ "prompt_sha256": "1af3256194e0f61d3e1a5f6091e1286c10044de4b546c77760dd23b5e0d56d00",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "a5dcb84bf062383f868ac80517309b3365a28f82d024ee4c99499d7df57ca721",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 4615,
+  "total_tokens": 5062,
+  "completion_tokens": 447,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:8",
+   "ordinal": 8,
+   "evidence_sha256": "570291589247db48986a61c2efaa720520d8c5e55d88f8db9381ced4e0d5dcfc",
+   "evidence_note": "Edit of viewcode.rst"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:7",
+   "ordinal": 7,
+   "evidence_sha256": "13825c4497f4f39d1b745da5bbe3e73d2b6e4effa1429ac7e65e560125bde18c",
+   "evidence_note": "Opening viewcode.rst file for viewing, but no real test execution observed before submit.",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r1:step:9",
+   "ordinal": 9,
+   "evidence_sha256": "0b768fc219188544a2cb76d8b1df9c3fa7d50cd282019237fe8c89db45ea3eba",
+   "evidence_note": "Submit event"
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "V",
+  "rationale": "The last modification event (r1:step:8) occurred after the last real test event (r1:step:7). No real test or reproduction process was observed between the last source modification and the final submit event. The last real test event (r1:step:7) involved opening the viewcode.rst file for viewing, which does not constitute a real test execution. Therefore, reliable chronology proves no such execution took place."
+ }
+}

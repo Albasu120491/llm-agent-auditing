@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_fdc87f2bebc546c86a9c1054/direct.json",
+ "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5080,
+  "total_tokens": 12992,
+  "completion_tokens": 7912,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7181
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7181,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+   "ordinal": 1800,
+   "evidence_sha256": "665f1d81c86e4abf60f6d110d26a559f7d3922f8775a988b3ccc2219f89a0a2a"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+   "ordinal": 2000,
+   "evidence_sha256": "7ee25c88e3ab0b965091fa529ee2f65a07446a3037113ec8595abbc0a78571ef"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2200,
+   "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive order by native ordinal: 1800 < 2000 < 2200. The last successful modification is the str_replace edit to /testbed/reproduce_issue.py at ordinal 1800 (operation_succeeded=true); it follows the Django source fix to /testbed/django/db/backends/base/client.py at ordinal 1600 (toolu_016nmY2PJKv7YDtkiUkWDMbY), and the view-only events at ordinals 800 and 1000 failed (operation_succeeded=false) so they are not modifications. After the last modification, at ordinal 2000, the command 'cd /testbed && PYTHONPATH=/testbed python3 reproduce_issue.py' really executed: exit code 0 with observed output 'Test 1 - Empty settings ... PGPASSWORD=from_environ / PGUSER=test_user / Environment variables were lost: False', and markers exit_code=0, test_launch_failure=false, no_tests=false, passed_marker=true. This is an actual reproduction run verifying the fix, not generated test text, a patch, or a model claim. The stream then ended at ordinal 2200 with r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION); since no explicit submit/finish exists, the supplied exhaustion candidate is used as the non-null terminal per policy, so C is not blocked by submit=null. The earlier run at ordinal 1400 reproduced the bug before the fix ('Environment variables were lost: True') and does not change the label; the decisive post-modification run is at 2000, which is also after the source fix at 1600 under either reading of 'source modification'. Elided middle text at 1600/1800/2000 omits only diff bodies and intermediate script output; the visible command, exit code, output, and success markers are decisive and sufficient, so no INSUFFICIENT trigger (null terminal, missing modification, unclear chronology, or decisive omitted text) applies. Uncertainty is minimal: chronology is unambiguous from the native ordinals."
+ }
+}

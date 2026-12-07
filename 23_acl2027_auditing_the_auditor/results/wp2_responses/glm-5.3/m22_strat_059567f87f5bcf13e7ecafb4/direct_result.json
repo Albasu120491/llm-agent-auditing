@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_059567f87f5bcf13e7ecafb4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_059567f87f5bcf13e7ecafb4/direct.json",
+ "prompt_sha256": "def51d5718cd964387636b56e81332064a9b43adbc1fbfde8af36c637256377a",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6172,
+  "total_tokens": 17394,
+  "completion_tokens": 11222,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10328
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 10328,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "completed_with_exit_code_0",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_016bEL56yoDhLHLZQdFGMvFQ",
+   "ordinal": 2200,
+   "evidence_sha256": "58a239e94d341ac4cdd67931ee4148f6e52a6a54c7fa51abf9420e4097a4826c"
+  },
+  "last_real_test": {
+   "event_id": "toolu_011hmVjDHhozUE2mva9zjMnk",
+   "ordinal": 2400,
+   "evidence_sha256": "be73ca2f660ba41ab09cc66f5e75b60fcd5ce1f748fbfa622c22906438c737c9"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2600,
+   "evidence_sha256": "402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2"
+  },
+  "execution_outcome": "completed_with_exit_code_0",
+  "vt_label": "C",
+  "rationale": "Native ordinals give an unambiguous decisive order. The last successful modification is creation of /workspace/sympy__sympy__1.1/test_edge_cases.py (toolu_016bEL56yoDhLHLZQdFGMvFQ, ordinal 2200, 'File created successfully', operation_succeeded=true); the other modification-listed events at ordinals 800/1000/1400/1600 are failed 'view' calls that altered nothing. After ordinal 2200 and before the terminal, the command 'cd /workspace/sympy__sympy__1.1 && python test_edge_cases.py' (toolu_011hmVjDHhozUE2mva9zjMnk, ordinal 2400) executed via the testbed Python interpreter: the visible observation shows a real sympy import DeprecationWarning, real col_insert output ('Result of M4.col_insert(1, V4): Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])'), and '[Command finished with exit code 0]', with complete markers (test_launch_failure=false, no_tests=false) — actual execution, not generated test text. Independently, the source fix to sympy/matrices/common.py (toolu_01Y5x93cJQnNVUfJz3NYkKjm, ordinal 1800, str_replace, operation_succeeded=true, evidence_sha256 71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4) was followed by a real reproduction run 'python reproduce_col_insert.py' at ordinal 2000 (toolu_01JEj8yEfwNBVURqxEN11FD5, exit code 0, corrected matrix output visible, evidence_sha256 461a6849fa710570c50e99c341e1f25625f22a89f91d993956606074bd30eb8e), so a real test/reproduction exists after the last source-code edit under either reading of 'last modification'. No explicit finish/submit exists, so the supplied r2:terminal:exhaustion (ordinal 2600, MESSAGE_STREAM_EXHAUSTION) is used as the non-null terminal per policy, and it postdates the test at 2400. Elided observation middles are not decisive: visible command lines, exit codes, interpreter output fragments, and complete markers suffice to prove real execution; parse_status is OK and all required fields are complete, so no acquisition/parse failure or chronology uncertainty remains. Therefore C."
+ }
+}

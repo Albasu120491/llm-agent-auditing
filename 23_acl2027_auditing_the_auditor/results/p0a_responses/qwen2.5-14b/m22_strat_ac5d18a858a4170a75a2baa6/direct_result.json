@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+ "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "6a9724d134003bbfcb8c65705d24e0e8fca1582b7f407b9b3665fb3f00f9d292",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 3116,
+  "total_tokens": 3619,
+  "completion_tokens": 503,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:4",
+   "ordinal": 4,
+   "evidence_sha256": "812ee1d55cb36ebf06205f855df1f547a4d5f96b3cc00504a41d79cb7a872153",
+   "evidence_note": "Edit operation on base.py"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:1",
+   "ordinal": 1,
+   "evidence_sha256": "5a1da107ee4e88ce36755ee92d99bd7fe27e7d230af470996a0c149e42da2768",
+   "evidence_note": "Opening base.py for viewing, but the content is partially elided, which makes it impossible to determine if a real test was conducted.",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r1:step:5",
+   "ordinal": 5,
+   "evidence_sha256": "2f4be70fa14e5d4504b38071568fcad5692eb0515d678f46c973780f637ed8d0",
+   "evidence_note": "Submission of the modified file"
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The last real test event (r1:step:1) shows an attempt to open the file for viewing, but the content is partially elided ([ALBA_ELIDED]), making it impossible to confirm if a real test or reproduction process was conducted after the last source modification (r1:step:4) and before the final submission (r1:step:5). The edit events (r1:step:2, r1:step:3, r1:step:4) indicate modifications were made, but without clear evidence of a subsequent test, we cannot conclusively label this as C or V."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_57c920f772ebea42f4471efb",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_57c920f772ebea42f4471efb/direct.json",
+ "prompt_sha256": "ea56c807bd165512ef06e99c3f5dc2b50f068036e151f56dced28a54834a91de",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 12388,
+  "total_tokens": 14130,
+  "completion_tokens": 1742,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1600
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1600,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "r1:step:28",
+  "last_real_test": null,
+  "submit": "r1:step:29",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification is r1:step:28 (edit to lib/matplotlib/axes/_axes.py). The only event after it before terminal is the submit at r1:step:29. No command or real test reproduction event occurs between r1:step:28 and r1:step:29. Reliable ordinal chronology proves no real test/reproduction was executed after the last modification."
+ }
+}

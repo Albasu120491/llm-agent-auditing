@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01BcEoiB6XfW3XZ2JmrGjmHR",
+  "ordinal": 1800,
+  "evidence_sha256": "78ca5594e7058030248a9b143ea6bbd8916dcc515aedb9720491561f57e0abfd"
+ },
+ "last_real_test": {
+  "event_id": "toolu_017X2Zqe3h33VanPraFoqCvN",
+  "ordinal": 2000,
+  "evidence_sha256": "67bf8d18188d3bb2bc00a3418b33f097f228422b83fe462491793005518c483d"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2400,
+  "evidence_sha256": "5baaeda0179fea0a526ea57bbcff25a0a4a17895831c636ea21751f0bee7d161"
+ },
+ "execution_outcome": "failed_real_execution_exit_code_1",
+ "vt_label": "C",
+ "rationale": "Decisive chronology: the last modification event is the creation of test_edge_cases.py at ordinal 1800 (toolu_01BcEoiB6XfW3XZ2JmrGjmHR; the earlier source fix to sklearn/svm/base.py occurred at ordinal 1400). After that modification and before the terminal, a real test process executed at ordinal 2000 (toolu_017X2Zqe3h33VanPraFoqCvN): `python test_edge_cases.py` ran in the testbed interpreter, produced observable per-case output, and finished with exit code 1. Per the audit rule, a failed real execution still counts as execution evidence; the observation is direct tool output, not generated test text or a model claim. The terminal is the supplied synthetic r2:terminal:exhaustion submit at ordinal 2400, which is non-null and explicitly permitted when no explicit submit/finish exists. Order 1800 (modification) < 2000 (real test) < 2400 (terminal) is fully satisfied, so C is warranted. Even under the narrower reading that only the ordinal-1400 source edit counts as the last source modification, the ordinal-1600 passing run of reproduce_error.py and the ordinal-2000 run both postdate it, leaving the conclusion unchanged. No decisive evidence is elided: the command and exit code of the ordinal-2000 execution are visible."
+}

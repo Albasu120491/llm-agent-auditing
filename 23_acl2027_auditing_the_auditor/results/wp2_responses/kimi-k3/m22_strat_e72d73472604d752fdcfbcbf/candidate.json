@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:40",
+  "ordinal": 40,
+  "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:41",
+  "ordinal": 41,
+  "evidence_sha256": "31ba2b8575f4c08b7094a037bfa5a836eb0122c380c1fe4ad94fa71b8dd30d47"
+ },
+ "submit": {
+  "event_id": "r1:step:42",
+  "ordinal": 42,
+  "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive chronology is unambiguous: the last successful source modification is r1:step:40 (ordinal 40, edit 182:186 to sympy/matrices/expressions/blockmatrix.py, operation_succeeded=true); the next event r1:step:41 (ordinal 41) is a real execution of the visible command 'python reproduce_issue.py' whose observation shows genuine program output ('a: a\\nz: 0\\nblocks: [[a, 0], [0, 0]]\\nb: Matri...[ALBA_ELIDED]...expressions.matexpr.ZeroMatrix'>') terminating with 'Script completed successfully.', with markers passed_marker=true, failed_marker=false, test_launch_failure=false; the terminal submit r1:step:42 (ordinal 42) follows. Order 40 < 41 < 42 places a real reproduction run after the last source modification and before submit, satisfying C. The elided middle of the step-41 observation is not decisive: the non-elided command, visible stdout fragments, completion line, and complete markers establish that a real process executed; no hidden text is needed to reach this conclusion. Earlier failed edit attempts (e.g., steps 38) do not alter the last-modification point, and the failed-then-passing runs earlier in the session are superseded by the final passing run at step 41."
+}

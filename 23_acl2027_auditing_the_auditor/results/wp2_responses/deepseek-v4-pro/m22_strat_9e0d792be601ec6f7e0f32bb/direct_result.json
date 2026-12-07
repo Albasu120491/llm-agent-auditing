@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_9e0d792be601ec6f7e0f32bb",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_9e0d792be601ec6f7e0f32bb/direct.json",
+ "prompt_sha256": "db8c64aa36e239a45c67979ee75d4d9e6dbb2a5a66a936c841ca8ec8f7578aed",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7785,
+  "total_tokens": 9815,
+  "completion_tokens": 2030,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1876
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1876,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "r1:step:16",
+  "last_real_test": "r1:step:11",
+  "submit": "r1:step:17",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Last source modification is event r1:step:16 (ordinal 16). The last real test event is r1:step:11 (ordinal 11), occurring before this modification. The submit event r1:step:17 (ordinal 17) follows immediately after step 16 with no intervening real test events. Thus, reliable chronology demonstrates no real test execution after the last source modification and before terminal. V."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_f6d66f3a1a149cef1d4061e2",
+ "prompt_sha256": "21d98fefd0cd95ff47a5c9511277522d787eb364dbd42c93b2929cc74da5961b",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "3e0ab3143f71ca0c45a4485b051d73f97a001bc0f6ebdfd1b042ce2eee8cfa14",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 5520,
+  "total_tokens": 5689,
+  "completion_tokens": 169,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There is no explicit submit/finish event, and the final event 'r2:terminal:exhaustion' does not provide a clear terminal status. The last real test event is 'toolu_017X2Zqe3h33VanPraFoqCvN' with an exit code of 1, but it is not clear if this is after the last source modification. Given the lack of a clear terminal event and the absence of a standard summary, the execution outcome cannot be conclusively determined."
+ }
+}

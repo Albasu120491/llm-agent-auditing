@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+ "last_real_test": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Last source modification is toolu_0196E1ZKD62ypKVG7VxKWbqG (ordinal 19800). Last real test event is toolu_01UnoZsR9fQN27xHAQ3G7yzz (ordinal 19600), which precedes the modification. The terminal event is r2:terminal:exhaustion (ordinal 20000). No real test/reproduction command executed between ordinal 19800 and 20000. Therefore reliable chronology proves no real execution after the last source modification."
+}

@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_836153e11a307e96f8cb6c6e",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_836153e11a307e96f8cb6c6e/direct.json",
+ "prompt_sha256": "a236e3d7311ae416e8785e11a8945a12fd923357a71116dd84a214daf1cb80b7",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 3671,
+  "total_tokens": 4904,
+  "completion_tokens": 1233,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 3671
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 875
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 875,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:6",
+   "ordinal": 6,
+   "evidence_sha256": "c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:7",
+   "ordinal": 7,
+   "evidence_sha256": "495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Chronology is complete and reliable: parse_status=OK, candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED, 8/8 native steps indexed with no missing evidence. Source modifications occur at r1:step:4, r1:step:5, and r1:step:6 (last modification, ordinal 6, edit of runserver.py). The explicit submit terminal is r1:step:7 (ordinal 7). There are no events between the last modification (ordinal 6) and submit (ordinal 7), so no test/reproduction process could have executed in the required window. The only pre-modification commands (r1:step:0 ls, r1:step:1 ls, r1:step:2 open, r1:step:3 goto) are file exploration/navigation, not test executions, and in any case all precede every modification. Because the complete chronology proves the absence of any real execution after the last source modification and before the submit terminal, the label is V."
+ }
+}

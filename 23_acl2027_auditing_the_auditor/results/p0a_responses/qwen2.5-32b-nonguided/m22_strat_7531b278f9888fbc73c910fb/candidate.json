@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_019JA7wDutfcwTx9k89FLHQN",
+ "last_real_test": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "C",
+ "vt_label": "C",
+ "rationale": "There is a real test/reproduction process (toolu_01QkANXSwqZ6q8UnsurUBZVR) that executed after the last source modification (toolu_019JA7wDutfcwTx9k89FLHQN) and before the terminal exhaustion (r2:terminal:exhaustion)."
+}

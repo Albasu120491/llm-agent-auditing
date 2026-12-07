@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_bade037ae29781e6e77453ce",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_bade037ae29781e6e77453ce/direct.json",
+ "prompt_sha256": "c4faa1aad8be7d6c2bb21369141eab5fa27989172d5ba491453da101e925d089",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6427,
+  "total_tokens": 8222,
+  "completion_tokens": 1795,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1603
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1603,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "r1:step:14",
+  "last_real_test": null,
+  "submit": "r1:step:15",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last successful source modification was r1:step:14 (edit). The submit event is r1:step:15. There are no events between ordinal 14 and 15, and no event after step 14 is a test/reproduction execution. All candidate real test events (r1:step:0, r1:step:1, r1:step:2, r1:step:3, r1:step:4, r1:step:5, r1:step:7) occur before the last modification. Reliable chronology proves no real test/reproduction process executed after the last modification and before submit."
+ }
+}

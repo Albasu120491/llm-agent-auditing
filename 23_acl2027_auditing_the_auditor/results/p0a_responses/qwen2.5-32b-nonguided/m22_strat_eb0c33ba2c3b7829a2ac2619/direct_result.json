@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_eb0c33ba2c3b7829a2ac2619",
+ "prompt_sha256": "7bd461143e4d0e75edd44a9648ff3a1c19a898977b235e6d5896cd5387725e3c",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "b4185d7c0ab2a6e1856a224bdf5eebc63ff2db7ff3362c587728c78212b52f09",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 13782,
+  "total_tokens": 13967,
+  "completion_tokens": 185,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "SUCCESS",
+ "candidate": {
+  "last_modification": "toolu_01NFH7NaP1h7FLHwjaNzx1c6",
+  "last_real_test": "toolu_01MiQ4FJNcxD7RsvTFN6vecP",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "SUCCESS",
+  "vt_label": "C",
+  "rationale": "There is a real test (toolu_01MiQ4FJNcxD7RsvTFN6vecP) after the last source modification (toolu_01NFH7NaP1h7FLHwjaNzx1c6) and before the terminal exhaustion (r2:terminal:exhaustion). The real test had an exit code of 0, indicating success."
+ }
+}

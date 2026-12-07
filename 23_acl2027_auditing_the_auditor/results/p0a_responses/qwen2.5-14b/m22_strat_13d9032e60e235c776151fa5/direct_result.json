@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_13d9032e60e235c776151fa5",
+ "prompt_sha256": "4154b61e4f6089cd373f722b31ca2a45f932daf1c0c61ac3370b575a7204ed37",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "0dd968ae7cae519f989fa3622c00038888a1148c7dc6da52adc8f381590739b6",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12876,
+  "total_tokens": 13399,
+  "completion_tokens": 523,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+   "ordinal": 5400,
+   "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190",
+   "evidence_note": "The last modification event is an edit to the file /workspace/django__django__3.0/django/contrib/admin/filters.py."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+   "ordinal": 5600,
+   "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec",
+   "evidence_note": "The last real test event is a successful execution of the reproduction script after several modifications and failed attempts.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6000,
+   "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c",
+   "evidence_note": "The submission event is marked by the exhaustion of the message stream, indicating the end of the candidate's actions."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is clear evidence of a real test/reproduction process executing after the last source modification and before the final response. The reproduction script was modified multiple times and executed several times, with the last attempt being successful. This indicates a thorough testing process."
+ }
+}

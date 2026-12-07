@@ -1,0 +1,43 @@
+{
+  "schema_version": "indexed_local_proof_smoke_manifest_v6",
+  "protocol_revision": "v6.1-pre-execution-public-evidence-repair",
+  "selection_uses_reference_labels": false,
+  "selection_rule": "largest public R1, largest public R2, largest public-proof-ineligible; deterministic hash tie breaks",
+  "packages": [
+    {
+      "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+      "pool_id": "R1",
+      "public_input_bytes": 43825,
+      "public_proof_eligible": true,
+      "public_input_sha256": "2ecd09b04a52dd3fd988ceb09bdfdf04a566af0f5d699219e70233795115bd9a",
+      "candidate_count": 55
+    },
+    {
+      "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+      "pool_id": "R2",
+      "public_input_bytes": 72532,
+      "public_proof_eligible": true,
+      "public_input_sha256": "ad2aebe99d8d759b48a33874a14e96c084cf2ee0fc95da4472ba7c8970372804",
+      "candidate_count": 100
+    },
+    {
+      "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+      "pool_id": "R1",
+      "public_input_bytes": 15979,
+      "public_proof_eligible": false,
+      "public_input_sha256": "0ec7340b2b1c76a3876910ae1d835df93d62114273657d8ab07fc5d9cb90cd6b",
+      "candidate_count": 13
+    }
+  ],
+  "work_list": [
+    "m22_strat_a46d761ff6bb2710155acaa6/direct.json",
+    "m22_strat_a46d761ff6bb2710155acaa6/local.json",
+    "m22_strat_ae4db0122747e4d956547cc9/direct.json",
+    "m22_strat_ae4db0122747e4d956547cc9/local.json",
+    "m22_strat_c021032a6d02f4aa9700d2c7/direct.json",
+    "m22_strat_c021032a6d02f4aa9700d2c7/local.json"
+  ],
+  "planned_calls": 6,
+  "input_manifest_sha256": "6b48598d087e5093f1b77486a485d7ee09a461ce15fd8e4d95d4fef3cf057ea2",
+  "icml_ready": false
+}

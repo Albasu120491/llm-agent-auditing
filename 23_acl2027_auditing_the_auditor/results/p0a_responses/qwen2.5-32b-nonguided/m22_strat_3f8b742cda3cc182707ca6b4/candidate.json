@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:29",
+ "last_real_test": "r1:step:26",
+ "submit": "r1:step:30",
+ "execution_outcome": "FAILED",
+ "vt_label": "V",
+ "rationale": "The candidate events indicate that the last source modification occurred at event 'r1:step:29'. The subsequent 'submit' event is 'r1:step:30', but there is no real test/reproduction process that executed after the last source modification and before the submit. All events listed under 'real_test_event_ids' precede the last source modification. Therefore, there is reliable evidence proving no such execution took place."
+}

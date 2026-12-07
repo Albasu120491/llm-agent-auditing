@@ -1,0 +1,54 @@
+{
+  "schema_version": "canonical_reference_reproducibility_v2",
+  "file_manifest": "17_canonical_reference/canonical_file_manifest.jsonl",
+  "file_count": 55,
+  "total_bytes": 6854826,
+  "file_manifest_sha256": "a91b28ec9279bcc137f7a034b46b8916d975a99d345bb50ae0a452909bc37c4b",
+  "missing_required_files": [
+
+  ],
+  "symlink_count": 0,
+  "symlinks": [
+
+  ],
+  "secret_finding_count": 0,
+  "secret_findings": [
+
+  ],
+  "gate_status": "CANONICAL_REFERENCE_BLOCKED_NO_FORMAL",
+  "experimental_gate_passed": false,
+  "formal_sample_size_authorized": false,
+  "gate_sha256": "a3307155eb34d3f5cc07d71864bf78de30a81d9bcca0be817ff01d10dba74ac9",
+  "reference_freeze_sha256": "e11669bb2c8ff0c88ef9acaf13c6a545da29d25c822cdc19ec7670cc32cfe54a",
+  "decision_report_sha256": "d61a930abbc7980e067f2c57c6aa2ff9cabefdf57f87bcd214556f998829a6d9",
+  "input_manifest_sha256": "6a60d4757f2c3118fe8d754fe2e3d5fc5f5a0561b05b708b444d5fb6b9cd4b95",
+  "failed_and_provisional_versions_preserved": [
+    "17_canonical_reference/results/canonical_environment_summary_B_v1.json",
+    "17_canonical_reference/results/canonical_environment_summary_B_v3.json",
+    "17_canonical_reference/results/canonical_gate_B_v3.json",
+    "17_canonical_reference/results/canonical_gate_provisional.json",
+    "17_canonical_reference/results/canonical_reference_records_B_v1.jsonl",
+    "17_canonical_reference/results/canonical_reference_records_B_v3.jsonl",
+    "17_canonical_reference/results/canonical_reference_records_interface_v1.jsonl",
+    "17_canonical_reference/results/canonical_reference_records_interface_v1.jsonl",
+    "17_canonical_reference/results/canonical_reference_summary_B_v1.json",
+    "17_canonical_reference/results/canonical_reference_summary_B_v3.json",
+    "17_canonical_reference/results/canonical_reference_summary_interface_v1.json",
+    "17_canonical_reference/results/canonical_reference_summary_interface_v1.json",
+    "17_canonical_reference/results/validator_records_B_v1.jsonl",
+    "17_canonical_reference/results/validator_records_B_v3.jsonl",
+    "17_canonical_reference/results/validator_summary_B_v1.json",
+    "17_canonical_reference/results/validator_summary_B_v3.json",
+    "17_canonical_reference/results/validator_test_verification_B_v1.json",
+    "17_canonical_reference/results/validator_test_verification_B_v3.json"
+  ],
+  "official_assets_read_only_after_reference_freeze": true,
+  "old_labels_read_only_after_reference_freeze": true,
+  "model_calls": 0,
+  "cloud_resources_created": 0,
+  "invoice_cost": "not_measured_no_cloud_resources",
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false,
+  "delivery_passed": true
+}

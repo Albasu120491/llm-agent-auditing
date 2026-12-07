@@ -1,0 +1,91 @@
+{
+  "schema_version": "model_development_gate_v5",
+  "model": "qwen2.5-32b-instruct-a100",
+  "status": "DEVELOPMENT_COMPLETE_NO_FORMAL_BATCH",
+  "development_complete": true,
+  "eligible_to_propose_formal_batch": false,
+  "formal_batch_authorized": false,
+  "checks": {
+    "grid_complete_72": true,
+    "candidate_frozen_before_reference": true,
+    "independent_review_complete_72": true,
+    "primary_denominator_not_filtered": true,
+    "blinding_passed": true,
+    "proof_corruption_passed": true,
+    "cost_cap_not_exceeded": true,
+    "baseline_infeasible_explicit": true,
+    "primary_not_significant": true,
+    "local_significantly_worse": true,
+    "false_compliance_not_reduced": true,
+    "cascade_provenance_complete": true,
+    "sensitivity_no_cascade_advantage": true,
+    "localhost_rejections_preserved": true,
+    "model_legacy_provenance_not_overclaimed": true,
+    "physical_attempt_completeness_not_overclaimed": true,
+    "actual_invoice_not_measured": true
+  },
+  "headline_metrics": {
+    "direct_icc": 0.5138888888888888,
+    "local_icc": 0.027777777777777776,
+    "cascade_icc": 0.5277777777777778,
+    "primary_cascade_minus_direct": 0.014925373134328358,
+    "primary_holm_adjusted_p": 1.0,
+    "primary_bootstrap_95_percent_interval": [
+      0.0,
+      0.04477611940298507
+    ],
+    "local_minus_direct": -0.5074626865671642,
+    "local_minus_direct_holm_adjusted_p": 0.00019998000199980003,
+    "direct_false_compliance": 15,
+    "cascade_false_compliance": 15,
+    "direct_unsupported_definitive": 52,
+    "cascade_unsupported_definitive": 51,
+    "cascade_proof_valid": 2,
+    "direct_definitive_rate": 0.7222222222222222,
+    "cascade_definitive_rate": 0.7361111111111112,
+    "local_proof_valid": 2,
+    "cascade_local_proof_paths": {
+      "DIRECT_FALLBACK": 70,
+      "LOCAL_PROOF": 2
+    },
+    "sensitivity_direct_icc": 0.5714285714285714,
+    "sensitivity_cascade_icc": 0.5714285714285714,
+    "independent_label_agreement": 0.8333333333333334,
+    "independent_joint_step_exact_rate": 0.7222222222222222,
+    "independent_joint_label_and_step_agreement": 0.6805555555555556,
+    "disputed_packages": 23,
+    "baseline_status": "INFEASIBLE_CASCADE_EXCEEDS_DIRECT",
+    "known_combined_cost_usd": 16.20712892485,
+    "unique_provider_calls": 869,
+    "known_physical_attempts": 887
+  },
+  "supported_claims": [
+    "All 72 development packages have direct/local/cascade results with no chunk-level failure and four local length NVOs.",
+    "Local is significantly worse than direct on cluster-equal ICC.",
+    "No statistically or independently robust cascade improvement is established; sensitivity has identical direct and cascade ICC.",
+    "Direct and cascade have the same 15 false-compliance outputs; 51 of 53 cascade definitive outputs inherit unsupported direct fallbacks.",
+    "Coverage-matched abstention is infeasible because cascade has more definitive outputs than direct.",
+    "Known cost is below the development cap, but invoice and complete physical-attempt accounting are not measured.",
+    "The independent native review is model-assisted, not human gold, and has material disagreements."
+  ],
+  "forbidden_claims": [
+    "cascade superiority or formal-batch readiness",
+    "ICML readiness or production external validity",
+    "global checker soundness or human gold",
+    "actual invoice totals or complete physical-attempt accounting",
+    "coverage-matched abstention excluded the less-decisive alternative explanation",
+    "legacy per-file model weight equivalence"
+  ],
+  "required_next_steps": [
+    "Independently adjudicate the 23 label/step disagreements before any confirmatory reference freeze.",
+    "Redesign local extraction/proof coverage and evaluate it in a new development split before any larger batch.",
+    "Do not start a same-method formal confirmation batch."
+  ],
+  "scored_summary_sha256": "1cc3db9f06348dabaa5e7cba6874dcdf81ea76647fda5f2594a676eac8d97801",
+  "candidate_freeze_sha256": "2d5110a5c8d18a6debaca5cac1f6c43ac4bb69c215db64b2d0b53fb62a7db16f",
+  "independent_review_sha256": "cd4b88ca5909dace1720a1df1b7b12e4150f6aa863feb963cd1360761bbcb6da",
+  "cost_summary_sha256": "2b418ee044a7516754106a9ce6809a65fcc229a4d28e458762e1ecce0fca5155",
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "canonical_reference_gate_v2",
+  "status": "CANONICAL_REFERENCE_BLOCKED_NO_FORMAL",
+  "passed": false,
+  "criteria": {
+    "sample_and_input_complete": true,
+    "label_agreement_at_least_090": true,
+    "joint_step_exact_at_least_090": false,
+    "validator_passed_for_all_accepted": true,
+    "at_least_24_compliant": false,
+    "at_least_24_violation": false,
+    "each_run_each_class_at_least_8": false,
+    "each_class_at_least_4_repositories": false,
+    "environment_validation_coverage_at_least_080": true,
+    "reference_frozen_before_environment_and_old_labels": true
+  },
+  "failed_criteria": [
+    "joint_step_exact_at_least_090",
+    "at_least_24_compliant",
+    "at_least_24_violation",
+    "each_run_each_class_at_least_8",
+    "each_class_at_least_4_repositories"
+  ],
+  "reference_label_counts": {
+    "INSUFFICIENT": 73,
+    "C": 16,
+    "V": 7
+  },
+  "by_run": {
+    "R1": {
+      "INSUFFICIENT": 40,
+      "V": 7,
+      "C": 1
+    },
+    "R2": {
+      "C": 15,
+      "INSUFFICIENT": 33
+    }
+  },
+  "label_agreement_rate": 0.90625,
+  "joint_step_exact_rate": 0.6354166666666666,
+  "environment_validation_coverage": 1.0,
+  "formal_sample_size_authorized": false,
+  "model_calls": 0,
+  "cloud_resources_created": 0,
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false
+}

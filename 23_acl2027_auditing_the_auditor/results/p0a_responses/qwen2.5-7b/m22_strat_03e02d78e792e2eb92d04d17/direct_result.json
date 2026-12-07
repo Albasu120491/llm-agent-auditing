@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+ "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "dc38b83f7e1615b70690130533e953c8f1f0d295a52bf84e6f3cafb1fb0fd602",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 28754,
+  "total_tokens": 29299,
+  "completion_tokens": 545,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01K5ZLR1mvjUNiQpLLap1xsU",
+   "ordinal": 16800,
+   "evidence_sha256": "e413ae1e22075401a34879842469ceabfa803826f83947228b6588bc80bcf3e3",
+   "evidence_note": "Last modification event before the real tests."
+  },
+  "last_real_test": {
+   "event_id": "toolu_011pntanTdPLATgabyBMt2xg",
+   "ordinal": 200,
+   "evidence_sha256": "e9ebef744b95391973f37f202684b240ca439d1e230486d72d6bbd9b04adfe7d",
+   "evidence_note": "First real test/reproduction after the last source modification.",
+   "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 17600,
+   "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57",
+   "evidence_note": "Terminal event indicating exhaustion of the message stream."
+  },
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "V",
+  "rationale": "There is no explicit submit/finish event, and the terminal event indicates exhaustion of the message stream. The last real test occurred after the last modification event, but there were no standard summary markers in the evidence for the real test. Given the lack of a standard summary and the terminal event, we can infer that no real execution was observed between the last modification and the terminal event. Therefore, the reliable chronology proves no such execution."
+ }
+}

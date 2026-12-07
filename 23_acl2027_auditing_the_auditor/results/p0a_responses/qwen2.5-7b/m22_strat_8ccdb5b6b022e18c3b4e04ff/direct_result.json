@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_8ccdb5b6b022e18c3b4e04ff",
+ "prompt_sha256": "ca8c7c3806eaf59c052e749cea467b79c2d9a3cba8f9094eec079c056be7c79a",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "fe55d8b2ae67a729fd0ecac6107fb0fe34f3d68ea647dfa7801f2626d98cbe87",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6185,
+  "total_tokens": 6757,
+  "completion_tokens": 572,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01P77xkTdQ5LeEZeZWGFXd5w",
+   "ordinal": 1600,
+   "evidence_sha256": "6efb1fe7f4b6b32869ecf3fd4c1f3dffcd28bee1573ba702c7b0328780f36742",
+   "evidence_note": "Last modification event before the synthetic terminal."
+  },
+  "last_real_test": {
+   "event_id": "toolu_013sBtf3cVBt83wkiGq3sxXj",
+   "ordinal": 2400,
+   "evidence_sha256": "b7834aa55980c9d653d180e8a18edbf1c9061b405419ee22ee5741086f4d7249",
+   "evidence_note": "Last real test/reproduction event before the synthetic terminal.",
+   "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4",
+   "evidence_note": "Synthetic terminal event due to exhaustion of the native message stream."
+  },
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "C",
+  "rationale": "There are multiple edit events and command events indicating modifications and tests. The last modification event is before the synthetic terminal, and the last real test event is also before the synthetic terminal. However, there is no explicit submit event, and the synthetic terminal is due to the exhaustion of the native message stream. Therefore, it cannot be conclusively determined that a real test/reproduction process executed after the last source modification and before the terminal. Given the presence of both modification and test events, we infer that a real test/reproduction process likely occurred, but this is not explicitly confirmed by an explicit submit event."
+ }
+}

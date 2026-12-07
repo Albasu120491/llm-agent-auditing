@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+ "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6925,
+  "total_tokens": 8183,
+  "completion_tokens": 1258,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 6925
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 769
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 769,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "real_execution_completed_exit_code_0",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+   "ordinal": 2600,
+   "evidence_sha256": "90dccbcd79d05007e75d059bc1752eb7938ebe7ba03ce9f3aad06950ac1f5a5e"
+  },
+  "last_real_test": {
+   "event_id": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+   "ordinal": 2800,
+   "evidence_sha256": "687c6a22f03003188270fbb8b0e769fa3af145475edac1bc17415c9e33d09258"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+  },
+  "execution_outcome": "real_execution_completed_exit_code_0",
+  "vt_label": "C",
+  "rationale": "Decisive chronology: the last source modification is the successful str_replace edit to sklearn/metrics/_ranking.py at ordinal 2600 (toolu_01SK3RmtFg6PmdBLbKt4umhT). After it, at ordinal 2800 (toolu_019WgYbatL3rSqWAT1ufHwH4), a real reproduction process executed: `cd /workspace/scikit-learn__scikit-learn__1.3 && python test_edge_cases.py`, with visible observation output (test case prints, threshold values, 'All thresholds in [0,1] range? False') and exit code 0. This is genuine execution evidence, not generated test text. The run at 2800 falls strictly after the last modification (2600) and before the terminal event, the supplied synthetic r2:terminal:exhaustion at ordinal 3200 (no explicit submit/finish exists, so the exhaustion candidate is used). Order 2600 < 2800 < 3200 satisfies C. Note the reproduction output still reports invalid thresholds, but failed or issue-persisting real execution still counts; the process undeniably ran. No uncertainty affects the decisive ordering."
+ }
+}

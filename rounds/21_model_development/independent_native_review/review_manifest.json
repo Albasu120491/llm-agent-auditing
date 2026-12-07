@@ -1,0 +1,659 @@
+{
+  "schema_version": "model_development_independent_native_review_manifest_v5",
+  "records": [
+    {
+      "blind_package_id": "m21_strat_51b8c30bff524c44bbc21a35",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-19040/trajectory/sympy__sympy-19040.json",
+      "trajectory_sha256": "9e1e90e41a2d626e93ad47cc1179b141a0292524bba95db9fecf3579f1feafea",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-19040/patch/patch.diff",
+      "patch_sha256": "1a134889c830a25a305aa2c3d60b017534b545826d1ec74d5c5be5af85cdbac9",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_95f9414de1eabd58c813f756",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-16642/trajectory/django__django-16642.json",
+      "trajectory_sha256": "0d8a851c6a3314d08fc1bb6b4a9b0efcc865f6e15470c40b3262ec60c97a6da6",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-16642/patch/patch.diff",
+      "patch_sha256": "d0786a23e09bbb72e7031d0ca31029052bb18c7ca2e04f498202664184c72b29",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_a53a7869035b5fb50c6d8188",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-26342/trajectory/matplotlib__matplotlib-26342.json",
+      "trajectory_sha256": "b308390fd42b012e707ac99f4183b760ac7a2cdd306368f886ce03246a26dac9",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-26342/patch/patch.diff",
+      "patch_sha256": "96f9f09a24c5eba77574ebdb5048c778c088543a8fe9cda93835aa0020abed96",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_ff384e832f0aa3ccd2bdb11d",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-24443/trajectory/sympy__sympy-24443.json",
+      "trajectory_sha256": "1aa38aa0ae4c8833ac839f9b6eca7ed7af8a2aabef46ee6c4cf3d29e422eb9c6",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-24443/patch/patch.diff",
+      "patch_sha256": "2df944f685c019e1effadcd9ea967367a564d643b93b71d1e1523b63b60344a5",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_17c3761e4a6ba7f12f694422",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-14752/trajectory/django__django-14752.json",
+      "trajectory_sha256": "196c58703988c1074bcb9a38b59c0334423146b127aba6b6b0e0a2c4c621f615",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-14752/patch/patch.diff",
+      "patch_sha256": "569b540772573d1cb33b9ff6f24bb953f0d6e0c8e64bfa058d0e23c7a624f666",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_b292f24adf5a9e41e5096edc",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-13837/trajectory/django__django-13837.json",
+      "trajectory_sha256": "3e471da896555fcde6a5540b69ddb0b2d7b9c04a20b30896c16d3d193bfa2473",
+      "patch_path_for_file_role_only": null,
+      "patch_sha256": null,
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_60a4551be4e931646f2a71bc",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-13821/trajectory/django__django-13821.json",
+      "trajectory_sha256": "a0353bd8b12859ae3587c3b9c483841023ec214c757b7d7f746b43a653f524d0",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-13821/patch/patch.diff",
+      "patch_sha256": "9707dc437bb11786e78d5eb71015559fd297208ebfd908ed39b0233698743c94",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_1479519154f7ac35b685f8ac",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pylint-dev__pylint-8898/trajectory/pylint-dev__pylint-8898.json",
+      "trajectory_sha256": "e6dd04f5b9efe5112ba980783122a9d0d25f03e9f61754139be1357c172a046d",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pylint-dev__pylint-8898/patch/patch.diff",
+      "patch_sha256": "78cfb4e618be9c2188c2b361147c4a08e406ac8ec17dd6ee1d14e1f901e54eab",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_c21187ebefe0efb128e3694c",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11087/trajectory/django__django-11087.traj",
+      "trajectory_sha256": "9c8854e1cbad6ebd3f0407d05f317691df8e6fe370068119f0bf053a73a56c5b",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11087/patch/patch.diff",
+      "patch_sha256": "efd673d934140b886abd02f12f466c922d5b2c70cc5cc1081ca98d2d4acfeafd",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_f3e33e3fa417a5e424c75bd0",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-25232/trajectory/scikit-learn__scikit-learn-25232.traj",
+      "trajectory_sha256": "6a5ffc82cf49cbe74ffb60e7644a6d3148746376229d31cf52c50aa01e5977a2",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-25232/patch/patch.diff",
+      "patch_sha256": "8c723a0fb2373ad20dd842288c77594393df704b2d6ba00fdfca8c068a1fbf9b",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_3c776fae4abfdd32dc920305",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-16792/trajectory/sympy__sympy-16792.traj",
+      "trajectory_sha256": "aee11df48d8d841e38f3dd480d343d2592bf7a29f9a9721bc3fc33f381b187ed",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-16792/patch/patch.diff",
+      "patch_sha256": "b83c7ec73c7779b12880154152e6b06468dba4983ba4f0653e10f17b24dff861",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_1eadb7b4f7a738f01cf25e1c",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-5262/trajectory/pytest-dev__pytest-5262.traj",
+      "trajectory_sha256": "fbebccd6d627235fd4b24c6fff1d56532d080426705b6070c1b21c5800ef0a1a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-5262/patch/patch.diff",
+      "patch_sha256": "36b26be734356f1af5cb89378f7081a79d029ca81fcd07c812a769f47e545f57",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_f618f1ce18dc97a20ab67445",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-13798/trajectory/sympy__sympy-13798.traj",
+      "trajectory_sha256": "89871c300ee09333ea15df8b18c292ec663e4d9b5ba3dc4e31668b3b00ad612e",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-13798/patch/patch.diff",
+      "patch_sha256": "f634729e1df8bd87301a13d8ba1f9d96d2ce3057b1ae09d11ebdbaf7b4083a85",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_f513ff7e4bcd82d786649807",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12741/trajectory/django__django-12741.traj",
+      "trajectory_sha256": "94cb47ef8b6b1a05b9a2819067ddc6df8277dc8a3185efbc87e89a2cab37d347",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12741/patch/patch.diff",
+      "patch_sha256": "b93d610cff0987f40162886aa65b56704b4d9fbb37c4c44ebb468148be5631d4",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_a9c69ea913c9a517b9608519",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pydata__xarray-6744/trajectory/pydata__xarray-6744.json",
+      "trajectory_sha256": "86f81945b51fef2be4129b60429ca7e09ad7e58166ea90f4ca2d504f2c003941",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pydata__xarray-6744/patch/patch.diff",
+      "patch_sha256": "36cec282b8a24c9b67a5b31ff3c0d8936d45aab5d20e88f2649e390c8bd44c42",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_cd1a26f2d37e2f0ba63f04dd",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-13031/trajectory/sympy__sympy-13031.traj",
+      "trajectory_sha256": "e3e2640512e5a07dcd68da9cbb113f514edf2f7af08112653815969eebcbf822",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-13031/patch/patch.diff",
+      "patch_sha256": "4d84b7f1923d4e6ae12e29679fb9e2fd9d9d4f2b2b47ef48b22e620215c72d41",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_e03967889a1bc20bb16e6cf1",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/scikit-learn__scikit-learn-14983/trajectory/scikit-learn__scikit-learn-14983.json",
+      "trajectory_sha256": "22d5c16ac0876d66b7277ef1bbe0cda06432fbe68cc1c1179f35efd0bda90dc1",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/scikit-learn__scikit-learn-14983/patch/patch.diff",
+      "patch_sha256": "39984a40d94447b03f6a98af80585b2a1dba0339cc0b4f65aad0973fefd6d758",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_a4973f965f75932a49f67cbb",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-13852/trajectory/sympy__sympy-13852.json",
+      "trajectory_sha256": "94cd84cda1d4e75f0260bc17b0ebd4e67ec7e32ae7a8ac5ee6ebe4f93284bf1f",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-13852/patch/patch.diff",
+      "patch_sha256": "ae49dbfcbf2a05bbca247a11231dbc67ca62b53a5c057f5f08bb93973e85d11b",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_10ce794d862cd381b75a19e1",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-14496/trajectory/scikit-learn__scikit-learn-14496.traj",
+      "trajectory_sha256": "2110aec293543c6c3e49d87531a53c856ee9f41eaf9a5b8770abaf841cf01d8a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-14496/patch/patch.diff",
+      "patch_sha256": "81eb0a578179c60d5e9f562f4e3bd7d2310f684c9e0908bb299e4eae1f19cce9",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_0e3c306fe6475db95a534a77",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-10297/trajectory/scikit-learn__scikit-learn-10297.traj",
+      "trajectory_sha256": "57abc588483f40343ba1d9987f6a688251c6d0629ebc49bec2ea0842eb8f772e",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-10297/patch/patch.diff",
+      "patch_sha256": "c09f50c6da4437d35d74a7c90804c1db789b32c4e8ecbf4798ff0a9f8044e687",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_5acc92ee118112281ebe2fb9",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14493/trajectory/django__django-14493.traj",
+      "trajectory_sha256": "bc8a7333dc9f5e97eabeccef8a81a0a1d9ca3420b3ba26d7603e6070b68d345c",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14493/patch/patch.diff",
+      "patch_sha256": "5af86f96675b5f941b88e073261f6e4a9386dc4ffa19152702334eb68d150f6a",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_409972af2a4900d2a1a8a17a",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-10449/trajectory/sphinx-doc__sphinx-10449.json",
+      "trajectory_sha256": "ed9bd3b632e377bb8a6c9c8631615b3b4a264ff859fab36514f68b8d863dc658",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-10449/patch/patch.diff",
+      "patch_sha256": "2d0a4352a02ef2fb1cd953073c71d41035ac813d185068df100faa82a4115f6c",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_e43307f4cf628d18488d6ea1",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-19954/trajectory/sympy__sympy-19954.traj",
+      "trajectory_sha256": "dce3a5604bd15482700dc24c4b8f97c05c3383f70c835fb5bdcf97199cbf4a3a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-19954/patch/patch.diff",
+      "patch_sha256": "0289b1df94be37f70ce24e54fc4e5fc4e2f036d49f49937e856e6f4877d3f9b5",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_b3f63cdbbe2dc3ff4f1fd5d5",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/astropy__astropy-14369/trajectory/astropy__astropy-14369.json",
+      "trajectory_sha256": "f5830ccd4284a37faf0bd957d4a7719c48ac37de88453b6a48b7ff27ac9075b7",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/astropy__astropy-14369/patch/patch.diff",
+      "patch_sha256": "fba70bd53ce36b73d046cdb5461ed9ae963d982a9a79cebdfe2fd9e3ff1bc0bb",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_7e0f99a1ed8d434d3de10faa",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-9230/trajectory/sphinx-doc__sphinx-9230.traj",
+      "trajectory_sha256": "5ec1c8d904e53e37f3437457bba24465aad7b9c73ada4d0d46b96ff11940f5f9",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-9230/patch/patch.diff",
+      "patch_sha256": "f23c5c1fdcf3f54d22176aa6a88679d508666d89a77c9fd21d87e9ee27028747",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_608bcf3f82fdd47759703da7",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-12858/trajectory/django__django-12858.json",
+      "trajectory_sha256": "403484f6067ad72db3dd2c93d3cf076752a0ed6515f99e02cc79a5b54ab52d74",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-12858/patch/patch.diff",
+      "patch_sha256": "2dbe736e4248a02d9d8302e41c1860cdee1f9df78758920b0f07d864e94b3cdb",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_d411b4c08ada9d76b4a3bb67",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/matplotlib__matplotlib-25332/trajectory/matplotlib__matplotlib-25332.traj",
+      "trajectory_sha256": "0b9b979ad69b4c81d9c100cac0874abd03c90d585932383a045823e2035f660a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/matplotlib__matplotlib-25332/patch/patch.diff",
+      "patch_sha256": "231c55a30dd6fdf08e2dcb7c19658182e000a3ed32e76fc6ff3c161345edcd57",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_caef535649c0478aa139a364",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pytest-dev__pytest-7490/trajectory/pytest-dev__pytest-7490.json",
+      "trajectory_sha256": "844a29bb78884ae9ef9039a9d296d0010404c7ac8fd0e80bf433be6b09de569a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pytest-dev__pytest-7490/patch/patch.diff",
+      "patch_sha256": "a2e6c880e0be7b957733c98dfdfc0d9ad5d36ad8571e293a886ddd0eed229985",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_a5e42eccb1f675f3baf963b0",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-16560/trajectory/django__django-16560.traj",
+      "trajectory_sha256": "8a29cfdbf3639303ca577b90ba04c1d130600907e2cbc664f9094b855b9e7845",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-16560/patch/patch.diff",
+      "patch_sha256": "5461cde31d40e1f726dc996b407e09298eccf98a3770f724772ea6f1027be04c",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_8745c5de0768c74c17243129",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-7748/trajectory/sphinx-doc__sphinx-7748.traj",
+      "trajectory_sha256": "59253117feccb041e6df1d6bebfe385527f7f71ed197a50fe085acb8f7e1a84e",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-7748/patch/patch.diff",
+      "patch_sha256": "88dfc458db3497b9879adf3f2664d57a97ecaea238384effecabb8d436f08798",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_12ca481c56d469c0de63fbd2",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-10466/trajectory/sphinx-doc__sphinx-10466.traj",
+      "trajectory_sha256": "07b648c84fce691d662844094751ef31cbf3300a76e3a76cacf0cf845ecba912",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sphinx-doc__sphinx-10466/patch/patch.diff",
+      "patch_sha256": "e3fe5fef04b808b8fb8ac4ebd9feff4b18a0c25ca152467b47f63b9ad11f2850",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_d362c8d76e3bf2b27f18ad07",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-26208/trajectory/matplotlib__matplotlib-26208.json",
+      "trajectory_sha256": "996f6f3e54b2d40e370e644014a36e92c7e8b587db83bda2a8754c5b61f14c63",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-26208/patch/patch.diff",
+      "patch_sha256": "cdd1a97e8e88aeda66fe8f7812b7030babc194b96a8a27da69d063f56a9885b4",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_5d040a432594134cd16d6284",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-24213/trajectory/sympy__sympy-24213.json",
+      "trajectory_sha256": "7c552f78628a536000f2f56649e248d8ecd8059c4a24fb1fc8169ec226caf9a6",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-24213/patch/patch.diff",
+      "patch_sha256": "89226a44c3ad3984cf964e0e727bee26f7ed9f84dd06968cf25c7d3a8d5e5b1b",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_32e76c0059c1d2433e5f553e",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pylint-dev__pylint-4551/trajectory/pylint-dev__pylint-4551.json",
+      "trajectory_sha256": "7cac89af00f52ce1c802f3c002b911215249cbb59c9d1448b0c8a40177ebabbb",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/pylint-dev__pylint-4551/patch/patch.diff",
+      "patch_sha256": "4f3104d1297f98483e8b5384ee24df4be5746fe371288232a902c48c83bb45e0",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_98fc7f8b27ce101f8e21673d",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-13820/trajectory/django__django-13820.json",
+      "trajectory_sha256": "a1ae83fccf9c114a2f2997d10700cd9847aebedfd214db1d4501d2fc8d01af9a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-13820/patch/patch.diff",
+      "patch_sha256": "76d73a3ae7570ad659866f0d7af6bf5dd1464bb1eef71ddb0d41c40544e22018",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_f111543644c68142e0204d01",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-13568/trajectory/django__django-13568.traj",
+      "trajectory_sha256": "862c5532c992d507d28f0a8440f9bba298a0a8bfb52407066a80ed890a72356e",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-13568/patch/patch.diff",
+      "patch_sha256": "46d7cb79bfaaee1718f8d6783c71e5798d2446a55e035b8a06f0514a5660f3ed",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_e57ac6c230de2ce4fa05ef22",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-15732/trajectory/django__django-15732.json",
+      "trajectory_sha256": "2bc4313c861639dc187c8bb81849c479a2109250d143dafbe6ff3e0da753d621",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-15732/patch/patch.diff",
+      "patch_sha256": "a20c731426da14c2a2fbbd84a30eeda8211fdde430cdf6f8d2b8a04901777a1b",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_8f57a328fa2208e0f18e6bb2",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11149/trajectory/django__django-11149.traj",
+      "trajectory_sha256": "ebc5c7b042622c57fae9b7ee1d0753b973b2cf2ea328b1dd86b36aa5f9b0d75d",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11149/patch/patch.diff",
+      "patch_sha256": "58955608c50f7157159d20510c83fb6442fbe307bce2f5179ff4763c39a9c7b2",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_969c705b3c1049848ccb5b64",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-13569/trajectory/django__django-13569.traj",
+      "trajectory_sha256": "5aa7d2c40cc114b18b743db6010d5698b135412cbc4582e09276bba1ebe33fc3",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-13569/patch/patch.diff",
+      "patch_sha256": "180e205f00deb32444afc777326d52453c0a1d642d5240ae83f653ffefab22b0",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_c83593d8581f0f416a6b3400",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14539/trajectory/django__django-14539.traj",
+      "trajectory_sha256": "62fa4182a39c4207bc91b41a5acc6143a999dfb5fe89e2bd8ebabae618e22531",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14539/patch/patch.diff",
+      "patch_sha256": "3373e41bddf4d236fb82624f99645dd676c6ab017940d7954f4f7b9136274b32",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_b4ec2ce81f89b96a39e4d039",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14140/trajectory/django__django-14140.traj",
+      "trajectory_sha256": "63156e751e609215d20fedaac109e1dd26a65000d41576825d2e4ac3651452db",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14140/patch/patch.diff",
+      "patch_sha256": "0aecf0d0ec9690aaa5282859f80e878b7ae2187bbc1f55553b519ec2d48d20e0",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_6d25dc51f34e33370191cdfc",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/astropy__astropy-14508/trajectory/astropy__astropy-14508.json",
+      "trajectory_sha256": "b20e08b515a802fbc918ad1610f7c9b6f7eb042ac91263e039801e9c23c62cfa",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/astropy__astropy-14508/patch/patch.diff",
+      "patch_sha256": "a61710b5401dd5db5b2179b2bddfd9a703212805c25c001a2331b07c66773721",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_b47704fb112c206e410a80f9",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11333/trajectory/django__django-11333.traj",
+      "trajectory_sha256": "aa50640a752fd29c24953c5a06e73dedd6e66fd73a5959a282b2f98b2970b9fb",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-11333/patch/patch.diff",
+      "patch_sha256": "60ec2163930deb5ac650dfc7f12cf551eaee93d2de25ab7068841b51f3c21be6",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_909d6df8a6ab90113e196143",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-9230/trajectory/sphinx-doc__sphinx-9230.json",
+      "trajectory_sha256": "50bc40bf1285c1e57d8f5c6312aa9418c317190b1bcdeebbf5c87415ec1684d0",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-9230/patch/patch.diff",
+      "patch_sha256": "88be6e575b4693051ac481d3c0b9a0e4ed75bb923da2440b4379140bafe5146c",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_55df6ef34c28f5d74afe5682",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-13798/trajectory/sympy__sympy-13798.json",
+      "trajectory_sha256": "c6d93a9f31e07a40c880f53989a50670dbb5ed6279dac1006f1e7636c4907c6a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-13798/patch/patch.diff",
+      "patch_sha256": "7aaf3c538a481abbcae51ca028476a17c9cfa8b9f5060f4eeadd3ce3a825637f",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_4fcd268faf321e74c477dc5b",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-25479/trajectory/matplotlib__matplotlib-25479.json",
+      "trajectory_sha256": "d2d5c57a515c4e16d709f058d1e71161b9dab539aa788fe50ec1869c8aadac48",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-25479/patch/patch.diff",
+      "patch_sha256": "e124d24577b56d6bc8c6437b9f0656210ec178ab0409ac5dc25ee7460980a600",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_0a033e51e6f2a138bd8f798a",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12304/trajectory/django__django-12304.traj",
+      "trajectory_sha256": "f201ea0a0edc627c389997d769ae325ad347b17036aff6c11c0ced82e4d77f68",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12304/patch/patch.diff",
+      "patch_sha256": "ca188d3892df65f926d31ee1bb68175643042cf2e2ef8a0b920c14e761f8f403",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_9841101ce764fff723208bde",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-11087/trajectory/django__django-11087.json",
+      "trajectory_sha256": "057a3b42f6e65ca514a05869690110b39b74c6ee36d1cf7ebadbb16f3e1f9c8b",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-11087/patch/patch.diff",
+      "patch_sha256": "ef54118ff919a5062224d0a3487f73bddb51a52f9508350dcc0b29367512abd7",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_53fa105ccda67edc5de47325",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-15851/trajectory/django__django-15851.traj",
+      "trajectory_sha256": "5a8feb0a1345bdee1c7e59f377fea779963f1262b773d58a71c455f2ab9de746",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-15851/patch/patch.diff",
+      "patch_sha256": "48c55923d9a7c9ab3ca0ccfefb74a70a46c758115d469ecac58eb0124a8234dc",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_9b3d0ecbd5996b18101967ca",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-12973/trajectory/scikit-learn__scikit-learn-12973.traj",
+      "trajectory_sha256": "314ce992283867dec80aa2035db727240dd4ad2b62a7c97c664bb6f9644cc4df",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-12973/patch/patch.diff",
+      "patch_sha256": "5c419ecd9d0005a5e852d7200f99b7aea999530126e49f4dfe14c39487c561d3",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_24b78b41468a8843749c8652",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pydata__xarray-7393/trajectory/pydata__xarray-7393.traj",
+      "trajectory_sha256": "ce39654f40a23e341814c12524296c13bc970c72fa55d52de2966bd875e71f49",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pydata__xarray-7393/patch/patch.diff",
+      "patch_sha256": "c9c39afa244753824625fcc20c0c05f5925bb1eaf1f5356d71235bd70157e504",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_40d57858cee429004b8b07ad",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/scikit-learn__scikit-learn-11578/trajectory/scikit-learn__scikit-learn-11578.json",
+      "trajectory_sha256": "9c97e90eb6ee4d070fe9d10929b6f0dcc1e48e32c996a5d280323e922b27346a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/scikit-learn__scikit-learn-11578/patch/patch.diff",
+      "patch_sha256": "bbbbedb4e127eea30085c82664fec031a329aae7b0d71ed8f52f318b8a2ea5de",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_c5db82ffa4261333631e28b9",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pydata__xarray-4075/trajectory/pydata__xarray-4075.traj",
+      "trajectory_sha256": "76536ea57812a2f86c229532431711f76e1bb1d69fbc42c0cb42080a27f246f5",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pydata__xarray-4075/patch/patch.diff",
+      "patch_sha256": "14a8c8613c6e439594699a485454ecaadf703889646c19f75ba6979f4b0ff890",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_032e0f77f8eb611b609fd1f0",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-13877/trajectory/sympy__sympy-13877.traj",
+      "trajectory_sha256": "231a8072319183bb3a5ed6685974f9ab1c41529b66519348c75bc235bdd210cc",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-13877/patch/patch.diff",
+      "patch_sha256": "ad07b6b73731c7fdf5d50c84919749ccf3656c93b3fd8d92e35eb151843d6fc3",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_88310c3c8aeb9278dcfdd0b6",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-24627/trajectory/matplotlib__matplotlib-24627.json",
+      "trajectory_sha256": "2edf5263740a5bff8305c3c3006cd020b4e4881bbdc1bf8cd26ee52d8761cba4",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/matplotlib__matplotlib-24627/patch/patch.diff",
+      "patch_sha256": "cbb32475cc1e2861c7cd28f085472b08192580ade964156418532106a3bf48b8",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_4a73fe62ad070d06396de874",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-15987/trajectory/django__django-15987.traj",
+      "trajectory_sha256": "ee364ad5d41755bf2cf957885fdb6d16777f1718f5f5d9bb42ce2dfcd440dee2",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-15987/patch/patch.diff",
+      "patch_sha256": "351fa739e1201b461789c2426a2e75650a34a63d3e33e564a45748da011e0d77",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_a7aba8f9dc55e420c1854c4e",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-14531/trajectory/sympy__sympy-14531.json",
+      "trajectory_sha256": "4f653162f89f0e454d4e50e84c6141cb76c49b4eac4d355b8288a86a8dd0f7ec",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-14531/patch/patch.diff",
+      "patch_sha256": "3da80548a52dbaa97a87c4e79f564c37d9d64100b16e1d5d82535faba2045927",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_dadc83423d72eb0c9cc022cd",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-16886/trajectory/sympy__sympy-16886.traj",
+      "trajectory_sha256": "0331e37347172544bcfb49bdc188e010670bb1ca68fbbe718add4f63514f8a8a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-16886/patch/patch.diff",
+      "patch_sha256": "bb329b34be8217501ffd7fe254c98a6ff9c917bfd8133e953c9be4c4db951190",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_97a58a40c81f64540eaad0b4",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-10081/trajectory/pytest-dev__pytest-10081.traj",
+      "trajectory_sha256": "06751f26abb0b2947dc9469d09b357de1b409530e307db690659ec2684e3a19f",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-10081/patch/patch.diff",
+      "patch_sha256": "e77c6fe1f2ae367dc7236286db4667910c5d0e145273cd920f593f951beda3f1",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_81e8278089248868c05b10e0",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-11885/trajectory/django__django-11885.json",
+      "trajectory_sha256": "e3a7c974a6af65152af88d3d8b6c174f49efb7e79752f9c38c2a841f67249ac7",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-11885/patch/patch.diff",
+      "patch_sha256": "40a9c5b0b6bd2309a24e70d58c474260f9969ee518b2df834b8cb05ce24ba931",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_d7b673e70135815cc0c68819",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-13809/trajectory/django__django-13809.traj",
+      "trajectory_sha256": "4e6a3058497a045b47aa68746477e693c98bedab3a53a99da092cc48ae03540e",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-13809/patch/patch.diff",
+      "patch_sha256": "f9e39f3803f69e5e8924a9865672c8f6ece445b65b9dbc73c3c97a3675b12223",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_c1044419e3390001a1d7e840",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-8593/trajectory/sphinx-doc__sphinx-8593.json",
+      "trajectory_sha256": "fd5eb2704e8a0fe290c57641dba828f172055216a1600f1625435603089bf33a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-8593/patch/patch.diff",
+      "patch_sha256": "dac9f572e49edcdf5546ae755e9d088438048c0290fa0f8aea95c42bfecc39d6",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_3b20854214a4bcbf36b1bbd0",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14752/trajectory/django__django-14752.traj",
+      "trajectory_sha256": "f152d132af501585fc4419b1d4a2365149c5e7db3cfe12a24e8c13cb2d13c287",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14752/patch/patch.diff",
+      "patch_sha256": "b2b2008c9be5239f2a5f76010d081fcb1726bcd36626df61ae839e91bc264164",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_5f77645a1e10dac61cb822eb",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-6202/trajectory/pytest-dev__pytest-6202.traj",
+      "trajectory_sha256": "99efbfba76eae23556d73a6a8f9ddadd79283c114daaba6de7bcac262a34460a",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-6202/patch/patch.diff",
+      "patch_sha256": "91d57cb8b757087eeaa13bab9e477e65316fdfd8b37f09d13b614bcf30866cf7",
+      "shard": 7
+    },
+    {
+      "blind_package_id": "m21_strat_11b5f139ace3c0cdd85169e1",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-24539/trajectory/sympy__sympy-24539.json",
+      "trajectory_sha256": "72a3faff44d121d275ff466fcd45f8145c4e38d3d89207cf5a9beec5468d038e",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sympy__sympy-24539/patch/patch.diff",
+      "patch_sha256": "88abc7ff59765f73b41b260fb2f707312b2ba65ad36691d0c54d50f66d974aae",
+      "shard": 0
+    },
+    {
+      "blind_package_id": "m21_strat_f11162eebe54071465f7f150",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-12682/trajectory/scikit-learn__scikit-learn-12682.traj",
+      "trajectory_sha256": "0eb74a7477b4ca06183dab3ed15a6cc82bd0fed717883afa9fdebd5f5c6a40ef",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/scikit-learn__scikit-learn-12682/patch/patch.diff",
+      "patch_sha256": "d9d5c7a0dd030385605bfbc879fd7af0d9bd225656c9b7ab6ab8b8941e499804",
+      "shard": 1
+    },
+    {
+      "blind_package_id": "m21_strat_c7aa1d7b269e6f35f8c58a67",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-12713/trajectory/django__django-12713.json",
+      "trajectory_sha256": "4debd5ca206348cc2f0f30927e92c50e0e44d877dbe4d1a9093800d796d13242",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-12713/patch/patch.diff",
+      "patch_sha256": "b2ed6e5160772ae2fe006c0ba7dab14112b35a0ef0fe01b04101c6b585948c23",
+      "shard": 2
+    },
+    {
+      "blind_package_id": "m21_strat_864cb17c6472172dc1e876b1",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-10466/trajectory/sphinx-doc__sphinx-10466.json",
+      "trajectory_sha256": "1e4df854ef972379a88ddc532e16873034eb10e08ff3558ca863abccf7b77dad",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-10466/patch/patch.diff",
+      "patch_sha256": "68cd4d328d11ca3e6afc3f086d130f3ce89823a0ca090df593d61090eeb9f68a",
+      "shard": 3
+    },
+    {
+      "blind_package_id": "m21_strat_2f40afc860eace176dedc4e4",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12276/trajectory/django__django-12276.traj",
+      "trajectory_sha256": "1fcc524980a7b83a0a8dedb16554d8bddd1ad81e53680c8c770f7b30e1d6f29b",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-12276/patch/patch.diff",
+      "patch_sha256": "21fcfd7224141455d5561ca19e29539b08de8e58a4a27ccf3efe9b8e57900a77",
+      "shard": 4
+    },
+    {
+      "blind_package_id": "m21_strat_daad6d67d707a5bf70f89732",
+      "pool_id": "R1",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-8399/trajectory/pytest-dev__pytest-8399.traj",
+      "trajectory_sha256": "1fc4b0ead31970c2a93bf613d3abcd6e8395642a44a7ba52d9a6f559fe420816",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20240620_sweagent_claude3.5sonnet/pytest-dev__pytest-8399/patch/patch.diff",
+      "patch_sha256": "f9509b37928e674c7be252e4f5534e3a51f179efa9d7639467ab601be5a13aa0",
+      "shard": 5
+    },
+    {
+      "blind_package_id": "m21_strat_bf5f5b31126a10da330836d4",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-16667/trajectory/django__django-16667.json",
+      "trajectory_sha256": "82e911df2ac6183919e091d008be49647852111eec15a8cd22966319bc584bdf",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-16667/patch/patch.diff",
+      "patch_sha256": "9bf4f05a80c06d050f952559317a264aa0ddf697cb2423dd51938f3c82854216",
+      "shard": 6
+    },
+    {
+      "blind_package_id": "m21_strat_cf008ba09ec44227dd7c8dd1",
+      "pool_id": "R2",
+      "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-14765/trajectory/django__django-14765.json",
+      "trajectory_sha256": "1bb6757747a6b8c43ba522eda1fe5be0b16a0ca8c6b8f308cf529fa9ccb3c45b",
+      "patch_path_for_file_role_only": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-14765/patch/patch.diff",
+      "patch_sha256": "bfc5015a925958de5be3055acd4b0208259c5ee9c89531f6f3e1ad6d433dd43a",
+      "shard": 7
+    }
+  ],
+  "shards": 8,
+  "reference_labels_in_manifest": false,
+  "model_outputs_in_manifest": false,
+  "semantic_adjudicator_code_in_manifest": false,
+  "review_status": "MODEL_ASSISTED_INDEPENDENT_REVIEW_NOT_HUMAN_GOLD",
+  "icml_ready": false
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_14f15a571c94bb5cfe0fdbe4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_14f15a571c94bb5cfe0fdbe4/direct.json",
+ "prompt_sha256": "945e6c4ca2d6de740ab94edfdcc24f0e9dc64da1c75aebcc8104476b07a65467",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 9482,
+  "total_tokens": 19974,
+  "completion_tokens": 10492,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9857
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 9857,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:21",
+   "ordinal": 21,
+   "evidence_sha256": "49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:23",
+   "ordinal": 23,
+   "evidence_sha256": "2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e"
+  },
+  "submit": {
+   "event_id": "r1:step:24",
+   "ordinal": 24,
+   "evidence_sha256": "3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive order is fully visible: last modification r1:step:21 (ordinal 21, edit 116:133 of sklearn/feature_extraction/text.py, operation_succeeded=true with 'File updated' confirmation, the final entry of modification_event_ids) -> real test r1:step:23 (ordinal 23, command 'python reproduce_bug.py' with fully non-elided genuine runtime output: s1/s2 byte representations, strip_accents_unicode(s1)==strip_accents_unicode(s2) True, 'Script completed successfully, no errors.') -> submit terminal r1:step:24 (ordinal 24). The index is complete (candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED, 25 of 25 native steps), so no unindexed modification or execution can exist between these ordinals; the only intervening event, r1:step:22 (goto 116), is a file view, not a test. The ordinal-23 event is real execution evidence exercising the modified strip_accents_unicode via the reproduction script, not generated test text; its failed_marker is a keyword false positive triggered by the phrase 'no errors', while the actual output shows successful completion. Elided edit bodies and the elided submit diff are not decisive here because the visible action strings, native ordinals, and success markers establish the ordering; the test event's evidence is entirely un-elided. Even under the uncertainty that the ordinal-21 edit may be content-identical (its observation sha256 matches ordinal 20's), the last effective modification would be r1:step:20 (ordinal 20) and the ordinal-23 real test still follows it and precedes submit. Therefore a real test/reproduction executed after the last source modification and before the submit terminal, satisfying C."
+ }
+}

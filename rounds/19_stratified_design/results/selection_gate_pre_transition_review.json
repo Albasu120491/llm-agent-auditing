@@ -1,0 +1,21 @@
+{
+  "schema_version": "stratified_design_gate_v1",
+  "status": "STRATIFIED_DESIGN_BLOCKED_INSUFFICIENT_CLASS",
+  "passed": false,
+  "candidate_class_counts": {
+    "V": 34,
+    "INSUFFICIENT": 192,
+    "C": 158
+  },
+  "selected_class_counts": {
+  },
+  "class_quota_ok": false,
+  "semantic_role_coverage": 1.0,
+  "remaining_semantic_errors": 0,
+  "sample_sha256": "b57b32d93e58faa2eed3fb7d5d130633696369171ec63c0d60d1aa2a40d4caf7",
+  "semantic_records_sha256": "09daac80f0ae47a2d9380dfd49c0bef53036747a3f54295655d3f1bb316136f9",
+  "formal_model_execution_authorized": false,
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false
+}

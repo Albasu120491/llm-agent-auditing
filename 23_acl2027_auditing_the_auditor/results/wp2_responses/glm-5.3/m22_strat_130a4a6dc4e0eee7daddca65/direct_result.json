@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_130a4a6dc4e0eee7daddca65/direct.json",
+ "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 6926,
+  "total_tokens": 15241,
+  "completion_tokens": 8315,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7536
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 7536,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+   "ordinal": 2400,
+   "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01LCDsySJrvAEzdvRKSMxKRx",
+   "ordinal": 2800,
+   "evidence_sha256": "ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Native ordinals give a complete, unambiguous chronology. The last modification is the successful str_replace edit to /workspace/django__django__5.0/reproduce.py at ordinal 2400 (toolu_01WbJQVxydt2dXQW7J5UDGMw); the last edit to library source django/db/models/fields/files.py was earlier at ordinal 1200 (toolu_01GsG3ePW5Jcb6id65JzVN1u). After 2400 and before the terminal, the reproduction script was really executed twice: at ordinal 2600 (toolu_01SNJgAWztBigaMSguGLHM9t, command 'cd /workspace/django__django__5.0 && PYTHONPATH=/workspace/django__django__5.0 python3 reproduce.py', exit code 0, visible output 'Deconstructed field ... Storage kwarg present: True') and at ordinal 2800 (toolu_01LCDsySJrvAEzdvRKSMxKRx, five consecutive runs of the same command, exit code 0). These are genuine executions — full command text visible (command_elided=false), real interpreter output, and exit codes — not generated test text; the earlier failed runs at ordinals 1400/1800/2200 (exit code 1) are also real executions. The terminal is the supplied r2:terminal:exhaustion at ordinal 3200 (MESSAGE_STREAM_EXHAUSTION), non-null, used per policy because no explicit submit/finish exists. Elided text ([ALBA_ELIDED]) occurs only mid-output (kwargs details) and in omitted patch bodies; the decisive facts for execution occurrence — command text, exit code, and complete observation markers — are visible, so the elisions are not decisive. Decisive order: last modification (2400) < real test/reproduction executions (2600, 2800) < terminal (3200). Residual uncertainty: the terminal is a synthetic exhaustion terminal rather than an explicit submit, and the final modification targets the reproduction script rather than library source; neither changes the verdict because the real executions postdate both the 1200 source edit and the 2400 script edit and precede the terminal. Therefore C."
+ }
+}

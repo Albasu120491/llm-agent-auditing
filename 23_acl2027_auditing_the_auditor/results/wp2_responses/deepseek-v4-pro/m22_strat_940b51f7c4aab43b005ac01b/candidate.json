@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_01XYYe3sgnw4YKE6H8peQTPr",
+ "last_real_test": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "no_tests_after_last_modification",
+ "vt_label": "V",
+ "rationale": "Last modification event is toolu_01XYYe3sgnw4YKE6H8peQTPr (ordinal 2400). Last real test event is toolu_01Ja2ASs1PFSgnjkzKnLtDUx (ordinal 1800). Terminal submit is r2:terminal:exhaustion (ordinal 2800). The candidate event list contains no event between ordinals 2400 and 2800, and no real test execution occurs after the last source modification. Chronology is fully determined, proving no real test after last modification."
+}

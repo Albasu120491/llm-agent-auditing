@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+ "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "bceb77fd28ad5ec5cebfa288b7e115a28f26bb4120c6b157f5310468ef453a30",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 5372,
+  "total_tokens": 5595,
+  "completion_tokens": 223,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "PASS",
+ "candidate": {
+  "last_modification": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+  "last_real_test": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "PASS",
+  "vt_label": "C",
+  "rationale": "The last source modification event is 'toolu_01Ea54pzZAbG9QsiCu5ivHJ3' which occurred at ordinal 1800. The last real test event is 'toolu_01BUJ2Ww9Wn6z8kL8QbP81ep' which occurred at ordinal 2000, after the last source modification and before the terminal exhaustion event 'r2:terminal:exhaustion'. The real test event indicates a successful execution with an exit code of 0."
+ }
+}

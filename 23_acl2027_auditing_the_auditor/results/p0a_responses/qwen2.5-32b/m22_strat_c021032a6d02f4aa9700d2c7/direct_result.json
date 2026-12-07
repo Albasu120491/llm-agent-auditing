@@ -1,0 +1,45 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+ "prompt_sha256": "3bf08cd01dd0140e8d936e397594156e4860ddb7697aabc2776fa1d7adc039da",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "715cb3cbdbca9b6e606437e73b0cd2aaebf1bc6ba544f409224fb660e88566a3",
+ "public_proof_eligible": false,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6003,
+  "total_tokens": 6369,
+  "completion_tokens": 366,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:11",
+   "ordinal": 11,
+   "evidence_sha256": "5ebe0812c28291756d653b6c2cb1f019f8cd5e721339c301b46248839421c587",
+   "evidence_note": "Last modification event."
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:12",
+   "ordinal": 12,
+   "evidence_sha256": "7034682b6706eafb39c93aecde44ed66a40f18e412c4aee012f0bbaa15deb4f3",
+   "evidence_note": "Submit event."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "There were modifications to the source code (last at r1:step:11) but no clear real test/reproduction process executed between the last modification and the final submit (r1:step:12). The events marked as real tests (r1:step:0 through r1:step:10) do not indicate a successful or failed execution of a real test/reproduction process post-modification. Therefore, the evidence is insufficient to determine if a real test/reproduction process occurred after the last source modification."
+ }
+}

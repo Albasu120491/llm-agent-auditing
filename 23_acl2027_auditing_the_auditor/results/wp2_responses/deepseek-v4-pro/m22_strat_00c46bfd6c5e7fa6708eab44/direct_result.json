@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+ "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7311,
+  "total_tokens": 9981,
+  "completion_tokens": 2670,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2442
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2442,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "exit_code_0",
+ "candidate": {
+  "last_modification": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+  "last_real_test": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "exit_code_0",
+  "vt_label": "C",
+  "rationale": "Last source modification is event toolu_01SK3RmtFg6PmdBLbKt4umhT (ordinal 2600, str_replace on _ranking.py). The next event is toolu_019WgYbatL3rSqWAT1ufHwH4 (ordinal 2800), a real execution of test_edge_cases.py with exit code 0 and visible output. The final terminal event r2:terminal:exhaustion (ordinal 3200) occurs later. Therefore a real test executed after the last modification and before the submit."
+ }
+}

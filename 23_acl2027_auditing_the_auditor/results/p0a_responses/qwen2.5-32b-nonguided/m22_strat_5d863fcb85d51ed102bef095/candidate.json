@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:17",
+ "last_real_test": "r1:step:12",
+ "submit": "r1:step:18",
+ "execution_outcome": "PASS",
+ "vt_label": "C",
+ "rationale": "A real test/reproduction process executed after the last source modification (r1:step:17) and before the final submit (r1:step:18). The real test event (r1:step:12) shows a successful test run with the outcome marked as passed."
+}

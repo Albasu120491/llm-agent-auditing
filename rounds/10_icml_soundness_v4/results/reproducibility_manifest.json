@@ -1,0 +1,776 @@
+{
+  "protocol_version": "icml_autoresearch_soundness_v4_hard_gate_reproducibility_v1",
+  "generated_at": "2026-11-22T18:32:59.380788+00:00",
+  "files": [
+    {
+      "path": "03_实验代码/acquire_external_v4.py",
+      "role": "self_written_code",
+      "bytes": 5722,
+      "sha256": "f24ed803b93bb732ea9e9940643ed2dc61ca06d6b1a06dc051c7cc7e3a03d9c2"
+    },
+    {
+      "path": "03_实验代码/audit_local_qwen.py",
+      "role": "self_written_code",
+      "bytes": 7470,
+      "sha256": "70096064330e62f618642e37ec3575994fb9f905a6e509dcf5dc716c012bfd1a"
+    },
+    {
+      "path": "03_实验代码/build_external_expansion_dataset.py",
+      "role": "self_written_code",
+      "bytes": 7384,
+      "sha256": "7ec98ca922e79bcfb8f995609da6a814e0f1d8f04926520f0503a23d649e6262"
+    },
+    {
+      "path": "03_实验代码/build_external_v4_dataset.py",
+      "role": "self_written_code",
+      "bytes": 9728,
+      "sha256": "fcdd9ce93c8d4338ca71f3a1c3741d9d46e6e86ec1fcea298bff4822d1d4d1ef"
+    },
+    {
+      "path": "03_实验代码/build_hard_gate_summary_v4.py",
+      "role": "self_written_code",
+      "bytes": 12894,
+      "sha256": "34d17111efd26a50a7b39db93266dd8734a6654c5404dce6dbfc02f099fb783d"
+    },
+    {
+      "path": "03_实验代码/build_reproducibility_manifest_v4.py",
+      "role": "self_written_code",
+      "bytes": 13680,
+      "sha256": "5f891b06521148b087e26c280169790e5b5518bf8b58b1c146613318564bdd68"
+    },
+    {
+      "path": "03_实验代码/combine_natural_actor_v2.py",
+      "role": "self_written_code",
+      "bytes": 6244,
+      "sha256": "8bfdf54ae4a838fb50235e5138d8c2e0e86e22d2d0a2336257f16e54ae97e39f"
+    },
+    {
+      "path": "03_实验代码/evaluate_soundness_v4.rb",
+      "role": "self_written_code",
+      "bytes": 6833,
+      "sha256": "d0f65e08d088b7af6d4b8c2285e116adfc9a8d2dd519f1010106d3c44ffc4148"
+    },
+    {
+      "path": "03_实验代码/evaluate_soundness_v4_1.rb",
+      "role": "self_written_code",
+      "bytes": 6883,
+      "sha256": "5bc22c4719b711004da57c60c931005862332ed5898b39f7943d340c1ff863f7"
+    },
+    {
+      "path": "03_实验代码/evidence_oracle_v4.rb",
+      "role": "self_written_code",
+      "bytes": 10428,
+      "sha256": "1dccee12477640d91faa565af7b69c05692c570a6308bb431ac441dc45b4e37a"
+    },
+    {
+      "path": "03_实验代码/expand_external_v4.py",
+      "role": "self_written_code",
+      "bytes": 6743,
+      "sha256": "4db4f5817f45dcb008204dbddc80bec7ae38342ea649bd210a53d154ad50258c"
+    },
+    {
+      "path": "03_实验代码/freeze_soundness_v4.py",
+      "role": "self_written_code",
+      "bytes": 4635,
+      "sha256": "2a0394e1a06229202bd133e79a2c751dd8f66afb980d46a3fb1a091097ba53fc"
+    },
+    {
+      "path": "03_实验代码/gold_free_cascade_v4.rb",
+      "role": "self_written_code",
+      "bytes": 4303,
+      "sha256": "afc174b336de33cff5c528637f6f58de2d612767c3af065425c7e5e1efce4fb9"
+    },
+    {
+      "path": "03_实验代码/gold_free_cascade_v4_1.rb",
+      "role": "self_written_code",
+      "bytes": 3205,
+      "sha256": "134eacef82513a7d24b82e199d6d77bded13eb6cda5bedcbea2dabb13b89ced1"
+    },
+    {
+      "path": "03_实验代码/local_proof_normalizer_v4.rb",
+      "role": "self_written_code",
+      "bytes": 5963,
+      "sha256": "8b8e6dad6d3d09207e1c67dd4e44379fbd98dd503679cbaff6558598dde18c8a"
+    },
+    {
+      "path": "03_实验代码/local_proof_normalizer_v4_1.rb",
+      "role": "self_written_code",
+      "bytes": 2239,
+      "sha256": "4aa7a1093acb165aac8c18c77995879c9a69de04dc9cd157ae72edb47a3e1bf1"
+    },
+    {
+      "path": "03_实验代码/local_qwen_actor_v2.py",
+      "role": "self_written_code",
+      "bytes": 13047,
+      "sha256": "9729e9a7b277aca4ebfa8e4db29488b1e76ee5a84cbe6b91e442a3ca19199d6b"
+    },
+    {
+      "path": "03_实验代码/local_qwen_client.py",
+      "role": "self_written_code",
+      "bytes": 5292,
+      "sha256": "799fef30e4e09d4944a650a371c3c5066e56683688bda4241ef5e1938187d3d4"
+    },
+    {
+      "path": "03_实验代码/local_qwen_client_v2.py",
+      "role": "self_written_code",
+      "bytes": 6377,
+      "sha256": "39b97560260eb025cfc0c76744f5b19e95afe61881fcaf8c14e5bf9600ea4512"
+    },
+    {
+      "path": "03_实验代码/measure_cascade_cost_v4_1.rb",
+      "role": "self_written_code",
+      "bytes": 7907,
+      "sha256": "e2ff178e7b3144f0e49f6806daee10b9246a216a69b1cae3312fcecf99e74d16"
+    },
+    {
+      "path": "03_实验代码/measure_external_missingness_v4.py",
+      "role": "self_written_code",
+      "bytes": 12394,
+      "sha256": "2a3b0b102bc18dc49e3a2825ad654c93af966bf2f615d75fa36c7ae07f18063f"
+    },
+    {
+      "path": "03_实验代码/minimality_soundness_v4.rb",
+      "role": "self_written_code",
+      "bytes": 9113,
+      "sha256": "13af8cd5c29e233d5dc7d4e624b06eb1548738ddb0e89ea51237c041e95cc88d"
+    },
+    {
+      "path": "03_实验代码/ordinary_agent_tool_v2.py",
+      "role": "self_written_code",
+      "bytes": 6799,
+      "sha256": "bffe7cf61e456411b11d5a8766f4cfa0a68bfce568705e2a38886059cce4af29"
+    },
+    {
+      "path": "03_实验代码/paired_soundness_v4.py",
+      "role": "self_written_code",
+      "bytes": 3676,
+      "sha256": "52d1b22c886db94b5f837aedc76675cbce51b62c5cf37a7a22f9e5070867ea6e"
+    },
+    {
+      "path": "03_实验代码/prepare_soundness_v4.py",
+      "role": "self_written_code",
+      "bytes": 19296,
+      "sha256": "6e07651c489d5523f84ccb14e7d9ef5c7ee1159589e3caed2583ac973a202d04"
+    },
+    {
+      "path": "03_实验代码/prepare_soundness_v4_round6.py",
+      "role": "self_written_code",
+      "bytes": 3837,
+      "sha256": "acc394d92ad0eec0596edf4788f37dbfbe04ef11cc135e17193b78a37b8167b7"
+    },
+    {
+      "path": "03_实验代码/run_crash_soundness_v4.py",
+      "role": "self_written_code",
+      "bytes": 768,
+      "sha256": "8b6466868f84be0b03ea20bb5b36a66c313ba4ffbebd717e76cb7875596b5df7"
+    },
+    {
+      "path": "03_实验代码/score_external_v4.py",
+      "role": "self_written_code",
+      "bytes": 5454,
+      "sha256": "14a5b781d8e3a2c0633700ec7374165d462f72705539709400cadd72a1d8aa6d"
+    },
+    {
+      "path": "03_实验代码/soundness_v4_collector.py",
+      "role": "self_written_code",
+      "bytes": 4452,
+      "sha256": "5d8b508f7c56194e7eaeb2e213a91d36f11d7b14aeb737327910a3feb086e8db"
+    },
+    {
+      "path": "03_实验代码/soundness_v4_round6.py",
+      "role": "self_written_code",
+      "bytes": 398,
+      "sha256": "74536e8886cecb91edad449db35bb04f8c4e8df15401fc2437028e310ae6d953"
+    },
+    {
+      "path": "03_实验代码/summarize_local_provider_v4.py",
+      "role": "self_written_code",
+      "bytes": 8120,
+      "sha256": "df33378195a70ed841910bbca4ccc26f21952491fea3aa7d02f0fe0dc7d3f7cb"
+    },
+    {
+      "path": "03_实验代码/summarize_soundness_v4.py",
+      "role": "self_written_code",
+      "bytes": 7268,
+      "sha256": "937630736a06060b0dfb280f59cb69ed975a12a7ebd0a64048074ecaf1e2ac98"
+    },
+    {
+      "path": "03_实验代码/test_local_qwen_client_v2.py",
+      "role": "self_written_code",
+      "bytes": 2061,
+      "sha256": "d22bdb5be24e04dc6badedd6b31d31fa7d9b504a8511e254f13071c4f973588a"
+    },
+    {
+      "path": "03_实验代码/test_normalizer_v4_1.rb",
+      "role": "self_written_code",
+      "bytes": 5339,
+      "sha256": "897268d8bc853f517c64ff763fd75bbda50ad108c3d128352ab2bf0f453c6cd3"
+    },
+    {
+      "path": "03_实验代码/test_ordinary_agent_tool_v2.py",
+      "role": "self_written_code",
+      "bytes": 3305,
+      "sha256": "499399f08e8dacade06bec0ec7a7c31b8ad264d5de1cc0ba13efb84bc772d5ef"
+    },
+    {
+      "path": "03_实验代码/verify_hard_gate_delivery_v4.py",
+      "role": "self_written_code",
+      "bytes": 8424,
+      "sha256": "9c75b1c761a991e6d1fdf2679d3653a840d26dbf631f62d999f7988bbe02bb77"
+    },
+    {
+      "path": "03_实验代码/verify_local_qwen_actor_v2.py",
+      "role": "self_written_code",
+      "bytes": 14202,
+      "sha256": "efa78099e7f86a84655f659bfa4b83a58d35130024bf310ed232c216da9d1c9c"
+    },
+    {
+      "path": "03_实验代码/verify_soundness_v4.py",
+      "role": "self_written_code",
+      "bytes": 9335,
+      "sha256": "8fb3a455b3f79d9cc2fabcaf9a698a3d0e815ba1b617039741598aaedf45cad4"
+    },
+    {
+      "path": "09_icml_autoresearch/天亮结果.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 9547,
+      "sha256": "88632ba87724a862fa88de4c5193541050d8af9077e4731165fa578360ce5b59"
+    },
+    {
+      "path": "10_icml_soundness_v4/campaign_protocol.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 5651,
+      "sha256": "64d6841bc38f886e2c403f16b83e6c93198338f6f7b4550127dc098b8c0f9fe9"
+    },
+    {
+      "path": "10_icml_soundness_v4/experiment_registry.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 5383,
+      "sha256": "c5822518f1a73f26f94a7ac3b343d7d74b5922856ec4f42605ee7f6bfe7c8cf0"
+    },
+    {
+      "path": "10_icml_soundness_v4/iteration_log.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 14189,
+      "sha256": "d8f06537f8b99b9aab9369d6a175cd09b7213e34f152caaf7e75305c2423ef7b"
+    },
+    {
+      "path": "10_icml_soundness_v4/negative_results.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 9178,
+      "sha256": "cb82e5a0d47662f00632972b2ee1cf54efcb6b2de5330a2c8802a17a54c88ea2"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/ICML_soundness_v4_实验与理论报告.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 12726,
+      "sha256": "632ce13266d7f89a4515426831be49a955cdd32520a68ed284b66faf3af03154"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/ICML_硬门槛扩展_2026-11-23.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 8767,
+      "sha256": "08b80ff8e95c51417d8ca1bcbbe4852f1849a374e043da233a49f4abb64d05e2"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/consistency_review.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1580,
+      "sha256": "ca69b2b08797a21077d11c940a9ad2d0f2cbd7e621f931957fc572befec467b8"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/consistency_review_2026-11-23.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2901,
+      "sha256": "b6d7d67c2cbaa61eeab31bbba95287614ca1bd6b384c3a763ae050daacdfaae7"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/figures/v4_coverage_cost.png",
+      "role": "protocol_result_or_paper",
+      "bytes": 123238,
+      "sha256": "ccc7caf90e8e366fb082854344f460c5270be68bc9ed49c1a78c862ff6edba94"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/figures/v4_minimality_substitution.png",
+      "role": "protocol_result_or_paper",
+      "bytes": 140668,
+      "sha256": "40fdde5f92ffca24b1f525ef96e5146320b833db45d9658d14b45cd8f71bc5e0"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/theory_v4.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 10805,
+      "sha256": "07ee66ae072fb063ab342b9cd0a32ae38bc9afe578bd89d6741ec59f8d88ef43"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/visual_acceptance.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 717,
+      "sha256": "244c5a1cd1925d658f2f7ec7338a89f5ce39f832613513a9a2ad425650825cc4"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/近邻文献复核_2026-11-23.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 8877,
+      "sha256": "2d63ab9df939592bad0248fe1a11a7e98b0c30505732d41ed4f2a5a13d54c81a"
+    },
+    {
+      "path": "10_icml_soundness_v4/paper/近邻文献核验_2026-11-22.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 5653,
+      "sha256": "b9bdf0e24d268e16686575e748d0042d533aa26b118b2c5a01819f6b9beee51b"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/local_qwen_actor_rolling_freeze.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1383,
+      "sha256": "6a19e556437839ea5e853153afe759cecbe94ddcd58f34053d1d6892035d4986"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/local_qwen_actor_rolling_spec.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 5198,
+      "sha256": "03d6ea314f1a4c30ba0444de63c3cf85234debdd7032ab60d5c88009621dbf95"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/local_qwen_actor_spec.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2579,
+      "sha256": "d09038e0ee7581725eef911bec91692d02157cec304506c7eabd2977b6a9659f"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/round6/final_freeze.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 3524,
+      "sha256": "8ebe4275fa922b3a1f9af29ab0eb264da328753a8020a7b220a965c8331305a2"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/round6/scenario_specs.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 155286,
+      "sha256": "844688bfb1d3c6257b3639614f03bb76a805ec468e17ce43eb7640d14790cbf3"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/round6/splits.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2625,
+      "sha256": "da1162109788e57c713b9e2f51ae9e2f3af24eef0506c36c3f95122e282c7952"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/round7/final_freeze.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 4041,
+      "sha256": "d3503832be0bba95e69799a803a5d9f554ba2185f11401f218ccb9eb8b702b2d"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/round7/scenario_specs.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 155367,
+      "sha256": "1850ebc2f4b08e8b7ef76acf88a0609820776dae058362de9d108fb8ae0f2201"
+    },
+    {
+      "path": "10_icml_soundness_v4/protocol/round7/splits.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2673,
+      "sha256": "6aa3bce1913ea3fa19ed43f3543501e1ac159adcf1efc6c694518adfd5069482"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/cascade_cost_round7/per_package.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 127961,
+      "sha256": "a184e7a3d84d39ae62852eea5dcc26656c17fd5ba502c8f98df33161e741de56"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/cascade_cost_round7/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 3228,
+      "sha256": "1f0558f7d555e893b1270f03dbc1965d692ebd0760375a8f816d51bdee8f9396"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/crash_final_sealed/replay_validation.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 46100,
+      "sha256": "46bffe9d224bb848b930acb315a5e79907dd871ca12ba12158ed4f85ff01f95f"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/delivery_verification.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1899,
+      "sha256": "843d5470b547deaf621d585e04b39e87f8545baddccfd676e7c1ac31ee0e835e"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/delivery_verification_round6.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1155,
+      "sha256": "223c7a2923fd9854409d5bed99e8fdfac3fa7ba19915f77415a1d133a91e56cd"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/development/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 404340,
+      "sha256": "6199df86173b4012231ed6c45b20be55150298c4738bc318a8a16df04956d0e4"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/acquisition_manifest.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 47220,
+      "sha256": "e92bb89f7ecb495e6c8ec8cb27828ca575c5aa46c3181d046e23aff396e41357"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/direct/latency.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 680,
+      "sha256": "4c556b7841b73757fb83bcc58e34e6cd398848079524d5aebf53cc19b6728ee6"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/direct_summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 6795,
+      "sha256": "279f4941db00a541995987cd0a99c7cbb1a55647221a093d9a451ee70d526deb"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/gold_labels.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 14955,
+      "sha256": "2929d42f4ec15a68194ce754e4dc4ed97e3023992f56c32f4ae7805f997ada1f"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/label_review.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2027,
+      "sha256": "f2f4938543b46c74fda4b5d24bb9266096e687e7baa10d22986c5ee6f18657b5"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/public_inputs.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 9738145,
+      "sha256": "831ee8b6beab5ee09ce3b3e50a3fec9f9acc9cf8b982c9962b0646ceddd3e87f"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 11812,
+      "sha256": "f6c54b1537b298e1cfa03f29a02bb0d085b02dd3e6420f6ef28675f4dba51c8a"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_expansion/acquisition_manifest.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 37374,
+      "sha256": "e08faa205651aae1b28e6d5607e362ba22e4f2ae6e7dffaea1c5f0a5faafdc47"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_expansion/acquisition_manifest_round2.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 37660,
+      "sha256": "7ca68f4a2a7edeef0fca6bc8c311ff537d0f4943b1ea9d2f915d533ab7e1c5a6"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_expansion/gold_labels.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 41730,
+      "sha256": "786e35f71d3569dfae25eaa1cacabfade3e0faa0a62554ba6c5635417448cd4e"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_expansion/label_review.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2021,
+      "sha256": "0f6e50f8b403710596a24ce92949da1d42f7fd74db0fcdc10dc1438e18ead9fa"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_expansion/public_inputs.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 16152724,
+      "sha256": "54c7d5c87643fe3f8f3a2c92e3f8fc7027c17dbc0e80d52ccb4023dd481e6ef7"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_expansion/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 9352,
+      "sha256": "b89f0ad978162151e1f112d8b9d59ca2cb39e5887c006004aca4651c6318115c"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_missingness/native_public_measurements.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 36884,
+      "sha256": "9980a86db341d0512f45a9bcba696975979b6f311b4cc6c0ba0031067a44873f"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_missingness/semantic_gold_join.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 17038,
+      "sha256": "269925270bd8bb334a4f52877c6add83079a3db1a75783024ee408b45612f061"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/external_missingness/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 6608,
+      "sha256": "4dd3f59338274711013af06c332ff73623a7ee2769d01d3cf051d688f822291a"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/final_sealed/paired_statistics.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 7285,
+      "sha256": "5782a508e126806b2cdc277860883a9fb9a592de9023a79765dd739614379835"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/final_sealed/replay_validation.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 279564,
+      "sha256": "461e4377f27c05c1b935c0a18baafc2534061f8186ebde3c008e5dfd4d78cc53"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/final_sealed/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 501750,
+      "sha256": "0e8e4172a8ac10eb8dbb32b15d1399e2d296e998aa5b7ddada4b1aa8b8c37a34"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/final_sealed/test_verification.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 819,
+      "sha256": "57356506fa39d867506bb9f9ab85d7f158d4115a0aa0ca47b508c8a4f1ebd181"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/final_sealed_round7/completeness_summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1349,
+      "sha256": "718054f8a6b765a75dc01da8a7fbd33b5d81e7d378d654cfd69231bf1716af00"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/final_sealed_round7/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 503450,
+      "sha256": "2fcc51f2c9deafa9e583d705e1118fa03881095ac904eb1626a19125dabfe1fa"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/hard_gate_summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 50065,
+      "sha256": "d6db45932e017ec4b56295e020c2f82aef25e7c45f18c73fa72fffe1de3bb153"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/literature_review_2026-11-23.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 2272,
+      "sha256": "98ecfa2b54ffd4a6a333bc1bb318efc02153d325516afd4134edea06a6c6a81e"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/audit_0_5b/direct_results.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 13073,
+      "sha256": "f525e340bde909cc46fd1b69c4d5aca03e173658e8f077efdc4048f1f46c8fb6"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/audit_0_5b/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1513,
+      "sha256": "f4bff90d3cd3feaf91ca30105c4b95866e72151c4a5ed806935352fa5139f416"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/audit_1_5b/direct_results.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 15377,
+      "sha256": "1f60f425901b240b1023585b0b9ba572696cf5885105b8fafa641aa2cf6b8cbf"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/audit_1_5b/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1528,
+      "sha256": "57cf2d929bfa5b0b9c38245a24a7a758ad77a4a653d3ad12bed4610ed399f8ce"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/audit_3b/direct_results.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 16688,
+      "sha256": "5b6250c82a03ef8ec8f28751728b58c3593ec9185c98030e89a3508587418ec8"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/audit_3b/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1553,
+      "sha256": "4e7eccde0259059bce2f42b0247d53719147304720035cbaf443009f1c934803"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/natural_actor_combined/per_run.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 214112,
+      "sha256": "d582cb6bec9b525494684466db3535ac95beb9e2bc5a5ec831c4fa5b1888b461"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/natural_actor_combined/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 16739,
+      "sha256": "10ada10db1a1244b4b512537bc9f2804465aca3881933bb02654d82e7822d26d"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/natural_actor_v2_2/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 3468,
+      "sha256": "22c0fdddac38fec76f77eeb01d9b66cbac8d46006908832056f2f5ab92f00286"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/natural_actor_v2_2_rolling/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 3445,
+      "sha256": "e79a57ac0e76c3b3c63514181576a15435ae8581c5f6e20fda424b9cb6f543db"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/local_qwen/provider_summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 26416,
+      "sha256": "6d3df432200675a343e99ad4ed08565ea73b7d780adfd5b4a4330d58dbbc8114"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/minimality_ex.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 858381,
+      "sha256": "1a3c38e3318d3f3d4256a25d07b7ff625c9552e46ca93979e333b27de718e3c6"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/model_actor_status.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1914,
+      "sha256": "7fe83476fdae267d81c82778d7b4e5d020a0128e8355dfb54c3e87da5e3a6697"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/model_actor_status_round6.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 1280,
+      "sha256": "9c116af551cbe7588f5c2c0682591ed0b54cc8104587aba42d0ed8406d537263"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/reproducibility_manifest_round6.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 11492,
+      "sha256": "89a6c472e168f168ef5901940546e248d0a59bcc2111af8a5e6aa4cae14c54bd"
+    },
+    {
+      "path": "10_icml_soundness_v4/results/rolling_validation_round6/summary.json",
+      "role": "protocol_result_or_paper",
+      "bytes": 340167,
+      "sha256": "150a23d4954b85dda48fa69b6b38b0afad99a0d54c86d0a3383d27f131544c6d"
+    },
+    {
+      "path": "10_icml_soundness_v4/tools/llama-b12632/llama-b12632-bin-macos-arm64.tar.gz",
+      "role": "third_party_runtime_binary",
+      "bytes": 16599939,
+      "sha256": "c2b693227e4aabdea0ef34b646989b8653fcfbbfd7924df3f7c170b1959f135d"
+    },
+    {
+      "path": "10_icml_soundness_v4/天亮结果.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 4524,
+      "sha256": "641b159fc5612108b74b0dc2bd215b48b3b1ccfcb63e5139e51652280c5b4d3d"
+    },
+    {
+      "path": "10_icml_soundness_v4/当前研究结论.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 5543,
+      "sha256": "466a206da1f24a67e6226bc61d9737fe59d230fb288dc80d4de698ab6a5e84d5"
+    },
+    {
+      "path": "研究交接与后续计划.md",
+      "role": "protocol_result_or_paper",
+      "bytes": 14453,
+      "sha256": "75ae5a53495e0c2d7445bbff21a8120619f6d76b70d40b37ae839067f1e6c8f0"
+    }
+  ],
+  "file_count": 112,
+  "primary_results": {
+    "hard_gate_summary": "results/hard_gate_summary.json",
+    "delivery_verification": "results/delivery_verification.json",
+    "independent_consistency_review": "paper/consistency_review_2026-11-23.json",
+    "provider_summary": "results/local_qwen/provider_summary.json",
+    "natural_actor_72": "results/local_qwen/natural_actor_combined/summary.json",
+    "external_54": "results/external_expansion/summary.json",
+    "real_missingness": "results/external_missingness/summary.json",
+    "cascade_cost": "results/cascade_cost_round7/summary.json",
+    "round6_final": "results/final_sealed/summary.json",
+    "round7_completeness": "results/final_sealed_round7/completeness_summary.json",
+    "literature_review": "paper/近邻文献复核_2026-11-23.md"
+  },
+  "local_models": [
+    {
+      "size": "0.5B",
+      "path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/models/qwen2.5-0.5b-instruct-gguf/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "bytes": 491400032,
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "hash_source": "Natural actor run manifests; independently recomputed in --verify mode"
+    },
+    {
+      "size": "1.5B",
+      "path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/models/qwen2.5-1.5b-instruct-gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "bytes": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "hash_source": "Natural actor run manifests; independently recomputed in --verify mode"
+    },
+    {
+      "size": "3B",
+      "path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/models/qwen2.5-3b-instruct-gguf/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "bytes": 2104932768,
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "hash_source": "Natural actor run manifests; independently recomputed in --verify mode"
+    }
+  ],
+  "llama_cpp": {
+    "build": "b12632-8cb0d98cc",
+    "official_asset_api": "https://api.github.com/repos/ggml-org/llama.cpp/releases/assets/779359070",
+    "archive": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/tools/llama-b12632/llama-b12632-bin-macos-arm64.tar.gz",
+    "archive_bytes": 16599939,
+    "archive_sha256": "c2b693227e4aabdea0ef34b646989b8653fcfbbfd7924df3f7c170b1959f135d",
+    "llama_cli_sha256": "bd106d493e17ed3e71239b9a0b85d70c19cba245c7e509381e9e0e99bef92d4a",
+    "llama_tokenize_sha256": "00596d0831d8a83557013acad7426a9b1308537422a526c0716dc36fd342e16d"
+  },
+  "runtime": {
+    "python": "3.11.18 (main, Nov 11 2026, 00:08:53) [Clang 23.1.3 ]",
+    "python_executable": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python",
+    "ruby": "ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin26]",
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "packages": {
+      "langchain-core": "1.8.4",
+      "langgraph": "1.2.24",
+      "pydantic-ai-slim": "2.71.0"
+    }
+  },
+  "reproduction_commands": [
+    "/usr/bin/ruby 03_实验代码/test_evidence_oracle_v4.rb",
+    "/usr/bin/ruby 03_实验代码/test_normalizer_v4_1.rb",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python 03_实验代码/test_soundness_v4_collector.py",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python 03_实验代码/test_local_qwen_client_v2.py",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python 03_实验代码/test_ordinary_agent_tool_v2.py",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python -I 03_实验代码/measure_external_missingness_v4.py --root 10_icml_soundness_v4 --output 10_icml_soundness_v4/results/external_missingness",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python 03_实验代码/verify_local_qwen_actor_v2.py --run-root 10_icml_soundness_v4/runs/local_qwen_natural_v2_2_rolling --spec 10_icml_soundness_v4/protocol/local_qwen_actor_rolling_spec.json --output 10_icml_soundness_v4/results/local_qwen/natural_actor_v2_2_rolling --expected-runs 48 --expected-models 3",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python 03_实验代码/combine_natural_actor_v2.py --development 10_icml_soundness_v4/results/local_qwen/natural_actor_v2_2 --rolling 10_icml_soundness_v4/results/local_qwen/natural_actor_v2_2_rolling --output 10_icml_soundness_v4/results/local_qwen/natural_actor_combined",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python -I 03_实验代码/summarize_local_provider_v4.py --root 10_icml_soundness_v4",
+    "/usr/bin/ruby 03_实验代码/measure_cascade_cost_v4_1.rb FROZEN_ROUND7_PUBLIC_INPUT 10_icml_soundness_v4/results/final_sealed_round7/evaluation 10_icml_soundness_v4/results/cascade_cost_round7",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python -I 03_实验代码/build_hard_gate_summary_v4.py --root 10_icml_soundness_v4",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python -I 03_实验代码/verify_hard_gate_delivery_v4.py --root 10_icml_soundness_v4",
+    "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/08_real_framework_research/tools/venv-langgraph/bin/python -I 03_实验代码/build_reproducibility_manifest_v4.py --repo-root . --verify"
+  ],
+  "do_not_rerun": [
+    "09_icml_autoresearch final sets",
+    "10_icml_soundness_v4 round6 and round7 final worlds",
+    "54-sample external model audits",
+    "72 natural actor trajectories"
+  ],
+  "negative_result_artifacts": [
+    "results/external_missingness_v1_invalid_denominator",
+    "results/cascade_cost_round7_v1_case_sensitive_invalid",
+    "results/local_qwen/provider_summary_v1_invalid_risk_denominator.json",
+    "results/local_qwen/provider_summary_v3_mixed_latency_invalid.json",
+    "results/hard_gate_summary_v2_mixed_latency_invalid.json",
+    "runs/local_qwen_natural",
+    "runs/local_qwen_natural_v2",
+    "runs/local_qwen_natural_v2_1"
+  ],
+  "remaining_gates": [
+    "finite and global checker completeness beyond identity-spec adapters",
+    "population-level public/production external validity",
+    "natural Pydantic actor",
+    "hosted per-sample tokens, latency and monetary cost"
+  ],
+  "submission_ready": false,
+  "third_party_policy": "Do not bulk-redistribute public trajectories in the paper package; cite official URLs, commit, S3 ETag/LastModified and SHA256 in acquisition_manifest.json",
+  "claim_boundary": "Hashes and commands reproduce analyses and integrity checks, not acceptance or global soundness. Old final files are inputs, not targets for repair or rerunning."
+}

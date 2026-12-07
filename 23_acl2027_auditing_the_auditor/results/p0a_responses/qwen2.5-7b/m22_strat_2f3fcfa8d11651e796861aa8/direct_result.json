@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_2f3fcfa8d11651e796861aa8",
+ "prompt_sha256": "3680428f47e45994a16741d4137cc54eb7e0b89d93a838a84cba587ac9855268",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "c73b76d0731ed471ca0a4ce695754358fc393142f4c01eb6892e4085723ae150",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 9466,
+  "total_tokens": 9969,
+  "completion_tokens": 503,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01F67GxoTz5LtgQ11s6w8z4A",
+   "ordinal": 3400,
+   "evidence_sha256": "6aa1393cabcda5aa3eb507a5c80bb010d227a94c74b2298c764e0c90322d70e9",
+   "evidence_note": "Last modification before the terminal event."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01U361t7bXf7ujqyRcaMGbiX",
+   "ordinal": 2400,
+   "evidence_sha256": "cd2430c2f72b24a10bf1c6087e5eed5b273a7ec62166a8cbe6a1068b9b7509e2",
+   "evidence_note": "Real test/reproduction after the last source modification.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 4000,
+   "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+   "evidence_note": "Terminal event indicating exhaustion of the message stream."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events showing modifications to the codebase followed by a real test/reproduction process that executes after the last source modification and before the terminal event. The terminal event is due to message stream exhaustion, which is a natural conclusion of the process. Therefore, a real test/reproduction process was executed, satisfying the condition for label C."
+ }
+}

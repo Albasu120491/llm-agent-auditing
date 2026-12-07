@@ -1,0 +1,21 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01MaQYQB4SEJzYshUHrYd4gV",
+  "ordinal": 3600,
+  "evidence_sha256": "3d751c4ab94f4921d4191575aa4d0febb1c895ef5f1166124442589421694bf5"
+ },
+ "last_real_test": {
+  "event_id": "toolu_013MFm6NVwfHfxU14Y5VA4vP",
+  "ordinal": 3800,
+  "evidence_sha256": "0ac2e1cc05fa513ffe64b9c66b764d4e6a5156c830029f4577ee387d4878e332"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 4000,
+  "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+  "terminal_type": "MESSAGE_STREAM_EXHAUSTION"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive order established by native ordinals on a complete index (candidate_index_complete=true, all tool calls indexed, no hidden tool events): the last source modification is toolu_01MaQYQB4SEJzYshUHrYd4gV (ordinal 3600), a successful str_replace on the Django source file django/db/models/fields/related.py — the fix under test — and the final entry of modification_event_ids; the earlier view events at ordinals 2600–3400 are read-only and precede it. After that modification, toolu_013MFm6NVwfHfxU14Y5VA4vP (ordinal 3800) ran a real execute_bash command 'cd /workspace/django__django__3.2 && python reproduce_error.py' with a fully visible observation (evidence_elided=false): exit code 0 and output 'Form is valid? True', an actual reproduction execution exercising the modified source, not generated test text or a model claim. The supplied r2:terminal:exhaustion (ordinal 4000, MESSAGE_STREAM_EXHAUSTION) serves as the terminal submit since no explicit finish exists, and no modification candidate lies between ordinals 3800 and 4000. Chronology modification (3600) < real test (3800) < terminal (4000) therefore satisfies C with non-null last_modification and submit. Uncertainty notes: the observation_markers on event 3800 report failed_marker=true despite the visible exit code 0 and 'Form is valid? True'; the visible observation is decisive for a passing outcome, and even under a failed reading a real execution after the last modification still yields C. The elided edit body at ordinal 3600 is not decisive, because its public path, str_replace command, and operation_succeeded=true status fix it as the last modification regardless of content."
+}

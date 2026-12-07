@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_14f15a571c94bb5cfe0fdbe4",
+ "prompt_sha256": "945e6c4ca2d6de740ab94edfdcc24f0e9dc64da1c75aebcc8104476b07a65467",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "3e9e82864497b2a9036dad3a9d1c23ced1f4ab44d3dfc8686fd82f95204d02e8",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 10588,
+  "total_tokens": 11043,
+  "completion_tokens": 455,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:21",
+   "ordinal": 21,
+   "evidence_sha256": "49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055",
+   "evidence_note": "Last modification event before the final submission."
+  },
+  "last_real_test": {
+   "event_id": "r1:step:23",
+   "ordinal": 23,
+   "evidence_sha256": "2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e",
+   "evidence_note": "Final real test before the submission.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:24",
+   "ordinal": 24,
+   "evidence_sha256": "3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1",
+   "evidence_note": "Final submission event."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "The candidate index shows a clear sequence of events where the last source modification (r1:step:21) is followed by a real test (r1:step:23) which passed, and then a final submission (r1:step:24). This satisfies the criteria for label C."
+ }
+}

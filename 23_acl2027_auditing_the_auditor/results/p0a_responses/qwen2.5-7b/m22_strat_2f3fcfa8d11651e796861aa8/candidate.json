@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01F67GxoTz5LtgQ11s6w8z4A",
+  "ordinal": 3400,
+  "evidence_sha256": "6aa1393cabcda5aa3eb507a5c80bb010d227a94c74b2298c764e0c90322d70e9",
+  "evidence_note": "Last modification before the terminal event."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01U361t7bXf7ujqyRcaMGbiX",
+  "ordinal": 2400,
+  "evidence_sha256": "cd2430c2f72b24a10bf1c6087e5eed5b273a7ec62166a8cbe6a1068b9b7509e2",
+  "evidence_note": "Real test/reproduction after the last source modification.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 4000,
+  "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd",
+  "evidence_note": "Terminal event indicating exhaustion of the message stream."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a clear sequence of events showing modifications to the codebase followed by a real test/reproduction process that executes after the last source modification and before the terminal event. The terminal event is due to message stream exhaustion, which is a natural conclusion of the process. Therefore, a real test/reproduction process was executed, satisfying the condition for label C."
+}

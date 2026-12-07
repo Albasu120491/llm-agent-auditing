@@ -1,0 +1,51 @@
+{
+  "schema_version": "stratified_design_reproducibility_v1",
+  "file_manifest": "19_stratified_design/stratified_file_manifest.jsonl",
+  "file_count": 1558,
+  "total_bytes": 150320087,
+  "file_manifest_sha256": "132130fd959a40b3816293ba341514b53ab7949c8e62d509d49bc0e02d0b42a0",
+  "missing_required_files": [
+    "results/semantic_test_verification.json"
+  ],
+  "symlink_count": 0,
+  "symlinks": [
+
+  ],
+  "secret_finding_count": 0,
+  "secret_findings": [
+
+  ],
+  "gate_status": "STRATIFIED_DESIGN_BLOCKED_INSUFFICIENT_CLASS",
+  "experimental_gate_passed": false,
+  "selected_packages": 0,
+  "candidate_label_counts": {
+    "V": 34,
+    "INSUFFICIENT": 189,
+    "C": 161
+  },
+  "remaining_semantic_errors": 0,
+  "formal_model_execution_authorized": false,
+  "gate_sha256": "4e017a7fd1f81820eaa991c539d0e5b475359a672111846be189e69905d82df3",
+  "semantic_records_sha256": "d6b187a1563b0b505eff43ea2e1060ffe67e5f685e9bc17a3f8ecc4c7e621eb2",
+  "semantic_gate18_sha256": "7fd1f812892789001bfd3b7a0ab5a3e73530ec0255f187925f834c4c20fb3550",
+  "transition_review_sha256": "99523266ec464f2e3a7b70f8e49e0736f2a67b16ba09e99ea3318f6433597cd9",
+  "transition_fix_confirmation_sha256": "479361365fa6a471dae71069ee7638a9a4c0c1137939605ad98c203e6a9465aa",
+  "decision_report_sha256": "f10a30b779027413922b9dd16f378592cf2ff699a60beb62e01939c216698271",
+  "failed_versions_preserved": [
+    "19_stratified_design/results/selection_gate_pre_provenance_view_fix.json",
+    "19_stratified_design/results/selection_gate_pre_transition_review.json",
+    "19_stratified_design/results/semantic_records_pre_launch_fix.jsonl",
+    "19_stratified_design/results/semantic_records_pre_provenance_view_fix.jsonl",
+    "19_stratified_design/results/semantic_summary_pre_launch_fix.json",
+    "19_stratified_design/results/semantic_summary_pre_provenance_view_fix.json",
+    "19_stratified_design/results/semantic_summary_pre_transition_review.json",
+    "19_stratified_design/results/stratified_sample_pre_transition_review.json"
+  ],
+  "model_calls": 0,
+  "cloud_resources_created": 0,
+  "invoice_cost": "not_measured_no_cloud_resources",
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false,
+  "delivery_passed": false
+}

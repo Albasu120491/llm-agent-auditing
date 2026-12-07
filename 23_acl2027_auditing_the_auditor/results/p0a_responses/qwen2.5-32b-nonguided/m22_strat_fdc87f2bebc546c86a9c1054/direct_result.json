@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+ "prompt_sha256": "22caf8cb805cc29ab6ad7954f1c3fe255d2e11a897c9e95ed0adc5ac71b85ea7",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "fbab82bc954c340e00944e721d16fdd3f43c5580f009c020f91662b30007c7bb",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 5589,
+  "total_tokens": 5797,
+  "completion_tokens": 208,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "PASS",
+ "candidate": {
+  "last_modification": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+  "last_real_test": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "PASS",
+  "vt_label": "C",
+  "rationale": "The last source modification occurred at ordinal 1800 (event_id: toolu_013mXUi8NE5Ar9gn6s7akmsi). A real test/reproduction process (event_id: toolu_01C6RYTQzGnM6znRTHPL6FTZ) executed after this modification and before the terminal exhaustion (event_id: r2:terminal:exhaustion). The test had a successful outcome (exit code 0), indicating a PASS."
+ }
+}

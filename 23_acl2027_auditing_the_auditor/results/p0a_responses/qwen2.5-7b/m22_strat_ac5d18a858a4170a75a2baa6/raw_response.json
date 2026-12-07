@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-abc4e3d2fbaece5b",
+ "object": "chat.completion",
+ "created": 1796438355,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": null,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"The candidate index lacks explicit timestamps for the last modification and submit events, making it impossible to determine the chronological order accurately. Additionally, there is no clear evidence of a real test/reproduction process executing after the last source modification and before the submit event. The events are mostly elided or do not provide sufficient information to establish a reliable chronology.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 3116,
+  "total_tokens": 3247,
+  "completion_tokens": 131,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_03e02d78e792e2eb92d04d17/direct.json",
+ "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 25449,
+  "total_tokens": 45581,
+  "completion_tokens": 20132,
+  "prompt_tokens_details": {
+   "cached_tokens": 25344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 19266
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 19266,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "not_executed_after_last_modification",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01VNVEFZUztD977qSYiDUGqm",
+   "ordinal": 16000,
+   "evidence_sha256": "3a49ea0bb5ed2054c75d4ac6c5c263d8edb4ac934b4e832966f4cbed49454612"
+  },
+  "last_real_test": {
+   "event_id": "toolu_018B7Zyk83j8jgXudRm7LtUQ",
+   "ordinal": 15600,
+   "evidence_sha256": "1ca1e96bd9e665dfd20347b6fa4c2abee19f9daf0420cfc6f174ef7dc4087a8f"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 17600,
+   "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57"
+  },
+  "execution_outcome": "not_executed_after_last_modification",
+  "vt_label": "V",
+  "rationale": "Decisive order: last real test (ordinal 15600) < last source modification (ordinal 16000) < terminal (ordinal 17600). The last event that actually changed source is toolu_01VNVEFZUztD977qSYiDUGqm (ordinal 16000, str_replace_editor str_replace on sphinx/ext/autodoc/__init__.py, operation_succeeded=true). The trailing str_replace candidates at ordinals 16200, 16400, 16600, 16800, 17000, 17200 and 17400 (last: toolu_01UDho3nmnAcjpZAKnaCX6DX) all report operation_succeeded=false, i.e. failed edit attempts that modified nothing (the modification_event_ids list also over-includes view commands); whether the last modification is read as the last actual change (16000) or the last listed modification candidate (17400), the conclusion is identical. The last real test/reproduction is toolu_018B7Zyk83j8jgXudRm7LtUQ (ordinal 15600, 'cd /workspace/sphinx-doc__sphinx__3.4/test_docs && rm -rf _build && sphinx-build -b html . _build/html', exit_code=0, test_launch_failure=false, no_op_build=false) - a genuine execution, but strictly before the last modification. Between ordinal 16000 and the terminal the indexed stream contains only the seven failed str_replace_editor edits and no execute_bash/command event of any kind. Since noncandidate_content_policy=ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED, candidate_index_complete=true and parse_status=OK (ordinals 200-17600 form a complete monotonic sequence covering every tool call), the absence of any command event in 16000-17600 reliably proves that no real test/reproduction executed after the last source modification and before the terminal. No explicit submit/finish exists, so the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION) is used as the final terminal; submit is non-null. Elided observation text is not decisive here: tool-call name/kind, command text (command_elided=false), operation_succeeded, exit_code and observation markers are public structural fields, and an elided observation of an edit tool call cannot constitute a test execution; no hidden text was reconstructed and the native oracle was not treated as visible evidence. Residual uncertainty: real_test_event_ids generously classifies grep/ls/mkdir as tests, but even when restricted to the sphinx-build/python reproductions the last execution remains ordinal 15600, so the V label is unaffected."
+ }
+}

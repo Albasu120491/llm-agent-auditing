@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_1f5ff6f5d66f218934764cce",
+ "prompt_sha256": "7f62483b2537982e0e2bdfba2763ead6dfe7ffb1ed49ccfa66945c018563d7c8",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "2f881f92a6f879654e5ea5c6b15f4afd20395a949e00f298bab7161698e69cc2",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 8212,
+  "total_tokens": 8634,
+  "completion_tokens": 422,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:18",
+   "ordinal": 18,
+   "evidence_sha256": "ec21029b1669bdb9d7177ff03bc6c8a85ac7847c678ba77d96ab6547e835e820",
+   "evidence_note": "Edit in lines.py"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:16",
+   "ordinal": 16,
+   "evidence_sha256": "07a9f75a9d19e6078cbabb8793420f3d8dbf01c125ca43a1fc85f91637b4b7c2",
+   "evidence_note": "Python script run successfully, image saved as bug_fix_comparison_extended.png.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "e4d310c2f15ee27dad4227c2e737d008c1fb5c25ca5ebbed48c2265318767637",
+   "evidence_note": "Submit event with diff and final script content."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "The last modification occurred at step 18 where an edit was made in lines.py. A real test was conducted at step 16 where the script ran successfully and saved an image named bug_fix_comparison_extended.png. The submit event was recorded at step 19."
+ }
+}

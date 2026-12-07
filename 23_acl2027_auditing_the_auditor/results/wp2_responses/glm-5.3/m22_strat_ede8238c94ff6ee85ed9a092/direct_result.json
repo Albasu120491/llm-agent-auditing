@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ede8238c94ff6ee85ed9a092/direct.json",
+ "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 20781,
+  "total_tokens": 30716,
+  "completion_tokens": 9935,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9240
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 9240,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "no_execution_after_last_modification_before_terminal",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+   "ordinal": 14200,
+   "evidence_sha256": "0fb6ff85c22ceea7fdb1fa43f92f05edb77b540679d52901b2019616eb1591b7"
+  },
+  "last_real_test": {
+   "event_id": "toolu_014YLciAkcrimEP85EBT1goH",
+   "ordinal": 13200,
+   "evidence_sha256": "24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 14400,
+   "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5"
+  },
+  "execution_outcome": "no_execution_after_last_modification_before_terminal",
+  "vt_label": "V",
+  "rationale": "Decisive order from native ordinals: the last modification is toolu_018oRkTzmACWDvj8xk9t9C4m (ordinal 14200), a str_replace on /workspace/sympy__sympy__1.11/sympy/polys/matrices/normalforms.py with operation_succeeded=true; successful edits at 14000 (reproduce_hnf.py) and 13400 (reproduce_hnf.py) also postdate the last execution, so the conclusion holds under any definition of source vs. test-file modification. The terminal is the supplied r2:terminal:exhaustion (ordinal 14400, MESSAGE_STREAM_EXHAUSTION), used because no explicit submit/finish exists. The last real test execution is toolu_014YLciAkcrimEP85EBT1goH (ordinal 13200, 'cd /workspace/sympy__sympy__1.11 && PYTHONPATH=... python3 /workspace/reproduce_hnf.py', exit_code 0, no failure markers); every indexed real-test command occurs at ordinal <= 13200. Between ordinal 14200 and 14400 there are no candidate events of any kind, and the index policy ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED guarantees no unindexed execution tool call exists in that gap, while excluded non-tool message text cannot constitute execution. Elided observation bodies and edit payloads are not decisive here: the chronology is established entirely by visible native ordinals, command strings, file paths, and operation status, all with required_fields_complete and parse_status OK. Uncertainty is therefore limited to non-decisive elided content. Reliable chronology proves no real test/reproduction ran after the last source modification and before the terminal, so the label is V, not C (no in-window execution) and not INSUFFICIENT (no decisive text is hidden)."
+ }
+}

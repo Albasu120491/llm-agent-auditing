@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-a9f8216d7193c738",
+ "object": "chat.completion",
+ "created": 1796439027,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_0196E1ZKD62ypKVG7VxKWbqG\",\n    \"ordinal\": 19800,\n    \"evidence_sha256\": \"1a333a3e05146a5e1d179dceb2163b802fb469d593472eed2fcea86f6dfdd209\"\n  ,\n    \"evidence_note\": \"This is the last edit event in the sequence.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_016eK9csZP3jFqTNzP1bGn2y\",\n    \"ordinal\": 19200,\n    \"evidence_sha256\": \"70ca2b1dbf0b01bb1a2f414138102c2444e5b18c9cf4993574437ea43999b0d8\"\n  ,\n    \"evidence_note\": \"This is the last real test event in the sequence.\"\n  ,\n    \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 20000,\n    \"evidence_sha256\": \"8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232\"\n  ,\n    \"evidence_note\": \"This is the terminal exhaustion event, indicating the end of the native message stream.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a clear sequence of modifications followed by a real test execution (PASS) before the terminal exhaustion event. The last modification event precedes the last real test event, which in turn precedes the terminal exhaustion event.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 32124,
+  "total_tokens": 32617,
+  "completion_tokens": 493,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

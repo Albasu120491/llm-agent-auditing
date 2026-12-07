@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ae4db0122747e4d956547cc9/direct.json",
+ "prompt_sha256": "c2e6b606d2f82c3c3d4a933f8c655a2cb30b7a004ade78b3387f46d859416efb",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 29607,
+  "total_tokens": 31816,
+  "completion_tokens": 2209,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1994
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1994,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+  "last_real_test": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Last source modification is toolu_0196E1ZKD62ypKVG7VxKWbqG (ordinal 19800). Last real test event is toolu_01UnoZsR9fQN27xHAQ3G7yzz (ordinal 19600), which precedes the modification. The terminal event is r2:terminal:exhaustion (ordinal 20000). No real test/reproduction command executed between ordinal 19800 and 20000. Therefore reliable chronology proves no real execution after the last source modification."
+ }
+}

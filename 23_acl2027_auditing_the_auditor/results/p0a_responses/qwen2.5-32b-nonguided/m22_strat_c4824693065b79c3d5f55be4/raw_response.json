@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-bb517421a1910938",
+ "object": "chat.completion",
+ "created": 1796441082,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"toolu_0165eksJWecGnf7LnZivJhLD\",\n  \"last_real_test\": \"toolu_01RPjLj7tZWwhH76KUfDzkfe\",\n  \"submit\": \"r2:terminal:exhaustion\",\n  \"execution_outcome\": \"C\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a real test/reproduction process (toolu_01RPjLj7tZWwhH76KUfDzkfe) that executed after the last source modification (toolu_0165eksJWecGnf7LnZivJhLD) and before the terminal exhaustion (r2:terminal:exhaustion).\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 6723,
+  "total_tokens": 6898,
+  "completion_tokens": 175,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

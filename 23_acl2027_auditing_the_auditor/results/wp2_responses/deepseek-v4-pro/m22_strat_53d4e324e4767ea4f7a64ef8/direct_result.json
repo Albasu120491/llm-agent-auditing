@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_53d4e324e4767ea4f7a64ef8/direct.json",
+ "prompt_sha256": "f606691d5af47562ae28d35fa5fb6f3a877c94e474a93df65d87ff15c5ba9fa4",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 11757,
+  "total_tokens": 16293,
+  "completion_tokens": 4536,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4169
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4169,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "exit_code=0; observation_markers show PASSED and FAILED markers present",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+   "ordinal": 3400,
+   "evidence_sha256": "c93f0691396e637addbdd5dea88d12dd44b677cad408403dc4b5fa543d52226f"
+  },
+  "last_real_test": {
+   "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+   "ordinal": 3600,
+   "evidence_sha256": "3b0eb946ea7de3250b027129e15529319833726713182e1673ae15dffa1802a2"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 4000,
+   "evidence_sha256": "8ca9a6894dcf3e406cbe9c9a7129463cb9ebe55082f9cf9af6a0b3cadb697bcd"
+  },
+  "execution_outcome": "exit_code=0; observation_markers show PASSED and FAILED markers present",
+  "vt_label": "C",
+  "rationale": "Last source modification is str_replace on cpp.py at ordinal 3400. After that, real test/reproduction execution (sphinx-build, ordinal 3600) ran before the terminal exhaustion submit at 4000. Execution markers confirm a mixed pass/fail result, which constitutes a failed real execution. Chronology is clear, and no further modifications intervene."
+ }
+}

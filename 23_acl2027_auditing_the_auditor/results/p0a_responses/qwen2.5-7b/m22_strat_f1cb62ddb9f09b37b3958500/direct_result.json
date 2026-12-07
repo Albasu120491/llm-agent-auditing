@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_f1cb62ddb9f09b37b3958500",
+ "prompt_sha256": "65a0c39cdba62ed60afab214ac130243fc450327e3aa2cd50e96ff50445294eb",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "ebf4e558a1ab9701bcbef81847711cb125cdefffa7310277399c4512d38084fc",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 15306,
+  "total_tokens": 15853,
+  "completion_tokens": 547,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01DFrw3ciTzy7zdQNQ6mmBQn",
+   "ordinal": 5800,
+   "evidence_sha256": "752ec61f737ed6282d2ab181835d63848e66675ed09291e4cb77dd37e29c1d28",
+   "evidence_note": "Last modification event before the synthetic terminal."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01VDdBMK8HPJBA6FyLba6KCR",
+   "ordinal": 4800,
+   "evidence_sha256": "6eedba33cbab540043dc9d2cd91f7e5cde5e6d7649579720e5fb0848e811fb28",
+   "evidence_note": "Last real test/reproduction process after the last source modification.",
+   "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6600,
+   "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0",
+   "evidence_note": "Synthetic terminal event indicating exhaustion of the message stream."
+  },
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "V",
+  "rationale": "There is no explicit submit/finish tool call, and the synthetic terminal event indicates exhaustion of the message stream. The last real test/reproduction process was completed after the last source modification, but there is no standard summary provided in the evidence. Given the lack of explicit submit and the presence of a real test, the evidence suggests no such execution occurred between the last modification and the final terminal state, hence the VT label."
+ }
+}

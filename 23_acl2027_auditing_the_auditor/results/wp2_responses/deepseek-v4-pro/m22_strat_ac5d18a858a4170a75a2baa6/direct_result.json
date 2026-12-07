@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ac5d18a858a4170a75a2baa6/direct.json",
+ "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 2977,
+  "total_tokens": 4694,
+  "completion_tokens": 1717,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1604
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1604,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "NO_EXECUTION",
+ "candidate": {
+  "last_modification": "r1:step:4",
+  "last_real_test": null,
+  "submit": "r1:step:5",
+  "execution_outcome": "NO_EXECUTION",
+  "vt_label": "V",
+  "rationale": "Source modifications occur at steps 2-4. The only subsequent event is the submit at step 5. No real test/reproduction command executes after the last modification. The complete native step chronology reliably proves no such execution, satisfying V criteria."
+ }
+}

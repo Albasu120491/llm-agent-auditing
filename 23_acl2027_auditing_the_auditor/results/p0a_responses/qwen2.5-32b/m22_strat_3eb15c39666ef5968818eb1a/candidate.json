@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:15",
+  "ordinal": 15,
+  "evidence_sha256": "81ec62ae9256c951df3c982623002d42350457967e7570d0d5654028ff793845",
+  "evidence_note": "Last modification event."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "d17f4860b974b8e154eaa2a1f3d67a067d0b62e4e2e671bad3f12643aab762b3",
+  "evidence_note": "Last real test event before submission.",
+  "execution_outcome": "FAILED"
+ },
+ "submit": {
+  "event_id": "r1:step:16",
+  "ordinal": 16,
+  "evidence_sha256": "c505f8889288674ec1de2f9890c89deb8273b00237d3e6b54037809f4f500c7c",
+  "evidence_note": "Final submission event."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "The candidate index shows a series of modifications followed by a real test event (search_file) and then a final submission. The real test event occurred after the last source modification and before the terminal submission, indicating a real test/reproduction process. Therefore, the label is 'C'."
+}

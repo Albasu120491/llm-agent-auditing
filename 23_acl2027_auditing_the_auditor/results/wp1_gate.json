@@ -1,0 +1,41 @@
+{
+ "schema_version": "wp1_gate_v1",
+ "date": "2026-12-01",
+ "status": "WP1_EXECUTABLE_COMPLETE_EXPERT_RESIDUAL_PENDING",
+ "checks": {
+  "case_manifest_frozen": true,
+  "blind_to_model_outputs": true,
+  "model_calls": 0,
+  "bv4_semantic_validator_run": true,
+  "provenance_aware_adjudication": true,
+  "original_metrics_preserved": true,
+  "denominator_48_unchanged": true,
+  "executable_confirmed_roles": 22,
+  "expert_residual_roles": 3,
+  "reference_labels_auto_overwritten": false,
+  "human_gold": false
+ },
+ "verdict_counts": {
+  "SUPPORT_A_PROVENANCE": 7,
+  "SUPPORT_A": 15,
+  "EXPERT_RESIDUAL": 3,
+  "SUPPORT_B": 1,
+  "SUPPORT_NEW_REFERENCE": 3
+ },
+ "status_counts": {
+  "EXPERT_RESIDUAL_PENDING": 3,
+  "UNDISPUTED_OR_VOCAB_RECONCILED": 34,
+  "EXECUTABLE_CONFIRMED": 11
+ },
+ "label_changes_provisional": [],
+ "expert_residual_packages": [
+  "m22_strat_53d4e324e4767ea4f7a64ef8",
+  "m22_strat_5d863fcb85d51ed102bef095",
+  "m22_strat_a18cb4019bcc62c3056f68b4",
+  "m22_strat_fdc87f2bebc546c86a9c1054"
+ ],
+ "headline_impact": "Reference labels largely CONFIRMED (22/29 roles support A; provenance upgrades validated). 2 label residuals (sphinx-7590 V?, django-14315 C?) pending expert; V denominator ~24 stable (23-24). 79% false-compliance headline robust to small shifts.",
+ "next": "Expert single-annotator resolves residual dossiers -> finalize adjudicated reference v6.1 -> rescore v6 (dual reference). WP2 joins adjudicated reference for primary endpoint.",
+ "icml_ready": false,
+ "formal_confirmation_authorized": false
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_a18cb4019bcc62c3056f68b4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a18cb4019bcc62c3056f68b4/direct.json",
+ "prompt_sha256": "9eeaf3f885c5247e91f0b5e8f151aa21d4b825cc3c058578d4d37d4d20eb8de8",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 8575,
+  "total_tokens": 12288,
+  "completion_tokens": 3713,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3160
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 3160,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:20",
+   "ordinal": 20,
+   "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826"
+  },
+  "submit": {
+   "event_id": "r1:step:21",
+   "ordinal": 21,
+   "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive order is unambiguous in the native chronology. The last successful source modification is r1:step:19 (ordinal 19), an edit to /sympy__sympy/sympy/core/mod.py with operation_succeeded=true and a visible 'File updated' confirmation (earlier edits at ordinals 5-7, 11, 16-18 failed and were not applied). Immediately afterward, r1:step:20 (ordinal 20) executed 'python reproduce.py' with fully visible, non-elided observation showing genuine runtime output of the modified code: 'Mod(3*i, 2)' now evaluates to 'Mod(i, 2)' and Test 3 returns True, in contrast to the pre-modification run at r1:step:14 (ordinal 14) which printed 'Mod(3*i, 2)' and 'False'. This output change across runs confirms a real execution of the modified source rather than generated test text. The terminal submit r1:step:21 (ordinal 21) follows the test. Elided text in step 19 covers only intermediate file-view content and is not decisive, since the edit success status and the complete test output at step 20 establish the required modification -> real test -> submit ordering. All C requirements are met: non-null last_modification, non-null submit terminal, and a real test/reproduction strictly between them."
+ }
+}

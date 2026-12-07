@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_7531b278f9888fbc73c910fb",
+ "prompt_sha256": "f6af20bdb5679ba33b69a9c6e2d931f78e526b6c66a4b064086c000f0ced353c",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "a75d04db626a7e483a900febbb0b2d683472a6c9b67ef574556ba03457579334",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 14614,
+  "total_tokens": 15136,
+  "completion_tokens": 522,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_019JA7wDutfcwTx9k89FLHQN",
+   "ordinal": 6200,
+   "evidence_sha256": "f92a86ce77592cccbfaf41b67d11491dbb4cbb08cec2cda2d6c73f97eb0ccd5d",
+   "evidence_note": "The last modification event is an edit to /workspace/reproduce.py."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01QkANXSwqZ6q8UnsurUBZVR",
+   "ordinal": 6400,
+   "evidence_sha256": "adfeb19dd7e479edc06192f66f295e4d288a23820d3adf3cc2bb7ef6d44783c6",
+   "evidence_note": "The last real test event is a successful execution of PYTHONPATH=/workspace python /workspace/reproduce.py.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6600,
+   "evidence_sha256": "134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0",
+   "evidence_note": "The submit event is a terminal exhaustion indicating the end of the native message stream without an explicit submit/finish tool call."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process that executed after the last source modification and before the final terminal exhaustion. The last modification event (ordinal 6200) precedes the last real test event (ordinal 6400). The real test event shows a successful execution of the reproduction script, indicating a valid test/reproduction process."
+ }
+}

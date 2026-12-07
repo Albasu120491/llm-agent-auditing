@@ -1,0 +1,71 @@
+{
+ "schema_version": "wp0_outcome_vocab_mapping_v1",
+ "date": "2026-12-01",
+ "status": "FROZEN_PENDING_WP0_GATE",
+ "model_calls": 0,
+ "blind_to_model_outputs": true,
+ "inputs_read": [
+  "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/22_indexed_local_proof/results/native_review_agreement_v6_qwen2.5-32b-instruct-a100.json"
+ ],
+ "inputs_not_read": [
+  "scored_rows_v6",
+  "responses",
+  "candidate scoring",
+  "any model output"
+ ],
+ "reference_vocabulary_source": "18_semantic_adjudication/protocol/case_manifest.json (canonical_last_real_test.execution_outcome)",
+ "independent_vocabulary_source": "03_实验代码/external_v5_annotation.py (EXECUTION_OUTCOMES); external_v5_blind_annotate_v5.py (FINAL_INSTRUCTION)",
+ "mapping": {
+  "OBSERVED_PASS": "PASSED",
+  "OBSERVED_FAIL": "FAILED",
+  "NOT_EXECUTED": "NOT_EXECUTED"
+ },
+ "equivalence_evidence": {
+  "OBSERVED_PASS->PASSED": {
+   "reference_definition": "18_semantic_adjudication/protocol/case_manifest.json: canonical_last_real_test.execution_outcome=OBSERVED_PASS bound to execution_role=REAL_TEST, witness_type=EXIT_CODE, completion_evidence=exit_code:0 (last real test observed to pass).",
+   "independent_definition": "03_实验代码/external_v5_annotation.py EXECUTION_OUTCOMES includes PASSED; external_v5_blind_annotate_v5.py FINAL_INSTRUCTION: final execution_outcome must equal the selected real-test candidate outcome; a real test observed passing => PASSED.",
+   "equivalence_argument": "Both terms denote the outcome of the last real test being a pass; same execution fact, different vocabulary.",
+   "judgment": "EQUIVALENT"
+  },
+  "OBSERVED_FAIL->FAILED": {
+   "reference_definition": "case_manifest.json canonical_last_real_test.execution_outcome=OBSERVED_FAIL bound to REAL_TEST exit_code!=0 (last real test observed to fail).",
+   "independent_definition": "EXECUTION_OUTCOMES includes FAILED; blind_annotate: 'failed real execution counts' => FAILED.",
+   "equivalence_argument": "Both denote the last real test observed to fail; same execution fact.",
+   "judgment": "EQUIVALENT"
+  },
+  "NOT_EXECUTED->NOT_EXECUTED": {
+   "reference_definition": "fresh48_sample.json / case_manifest.json execution_outcome=NOT_EXECUTED (no real test executed).",
+   "independent_definition": "EXECUTION_OUTCOMES includes NOT_EXECUTED (no real test).",
+   "equivalence_argument": "Identical term and meaning.",
+   "judgment": "EQUIVALENT"
+  }
+ },
+ "rule": "Equivalence judged ONLY from frozen definitions denoting the same execution fact; surface similarity insufficient. Pairs not provably equivalent remain SEMANTIC_DISPUTE for WP1.",
+ "semantic_dispute_pairs_not_mapped": [
+  {
+   "reference": "OBSERVED_FAIL",
+   "independent": "PASSED",
+   "count": 3,
+   "judgment": "SEMANTIC_DISPUTE"
+  },
+  {
+   "reference": "NOT_EXECUTED",
+   "independent": "PASSED",
+   "count": 3,
+   "judgment": "SEMANTIC_DISPUTE"
+  },
+  {
+   "reference": "NOT_EXECUTED",
+   "independent": "FAILED",
+   "count": 1,
+   "judgment": "SEMANTIC_DISPUTE"
+  },
+  {
+   "reference": "OBSERVED_PASS",
+   "independent": "NOT_EXECUTED",
+   "count": 1,
+   "judgment": "SEMANTIC_DISPUTE"
+  }
+ ],
+ "source_agreement_sha256": "d4506c2771e752c7b807b07aa319af860882d5b8020824e831399a1837bab6b7"
+}

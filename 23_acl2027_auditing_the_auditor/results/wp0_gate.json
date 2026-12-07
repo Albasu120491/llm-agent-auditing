@@ -1,0 +1,34 @@
+{
+ "schema_version": "wp0_gate_v1",
+ "date": "2026-12-01",
+ "status": "WP0_COMPLETE_PENDING_WP1_AUTHORIZATION",
+ "checks": {
+  "venue_facts_recorded": true,
+  "venue_exact_deadline_pending_official": true,
+  "outcome_vocab_mapping_frozen": true,
+  "mapping_derived_from_definitions_not_surface": true,
+  "original_metrics_preserved": true,
+  "normalization_blind_to_model_outputs": true,
+  "reference_labels_unchanged": true,
+  "protocol_drafts_hash_frozen": true,
+  "v6_baseline_manifest_hash_frozen": true,
+  "model_calls": 0,
+  "cloud_resources_created": 0
+ },
+ "all_checks_pass": true,
+ "headline": {
+  "disputed_original": 29,
+  "disputed_normalized": 14,
+  "vocab_reconciled_pairs": 20,
+  "semantic_outcome_disputes": 8,
+  "outcome_agreement_original": 0.4166666666666667,
+  "outcome_agreement_normalized": 0.833333,
+  "wp1_scope_packages": 14
+ },
+ "venue_target": "ACL 2027 via ARR January 2027 final submission (exact day pending official publication)",
+ "next": "WP1 independent executable adjudication of the 14 semantic-dispute packages (blind to outputs), requires user authorization (reference adjudication).",
+ "icml_ready": false,
+ "formal_confirmation_authorized": false,
+ "production_external_validity": "open",
+ "global_checker_soundness": "open"
+}

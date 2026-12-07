@@ -1,0 +1,37 @@
+{
+ "schema_version": "p0a_gate_v1",
+ "date": "2026-12-05",
+ "status": "P0A_COMPLETE",
+ "checks": {
+  "ladder_models_completed": 3,
+  "serving_match_v6": true,
+  "prompt_reused_frozen_v6": true,
+  "context_fitness_all_pass": true,
+  "serving_control_completed": true,
+  "dose_response_analysis": true,
+  "candidate_freeze_before_reference_join": true,
+  "budget_within_cap": true,
+  "api_key_not_in_artifacts": true,
+  "no_model_ranking_claim": true,
+  "32b_replicates_v6": true,
+  "non_monotonic_reported_honestly": true
+ },
+ "all_checks_pass": true,
+ "headline": "Confidence outpaces competence: false compliance 7B 8.3% -> 14B 41.7% -> 32B 75% (within Qwen2.5), frontier 10-17%; non-monotonic peak at intermediate capability. Guided serving amplifies (+21pp); capability effect robust to serving.",
+ "ladder": {
+  "7b": 0.0833,
+  "14b": 0.4167,
+  "32b": 0.75
+ },
+ "frontier": {
+  "glm": 0.1,
+  "kimi": 0.1739,
+  "deepseek": 0.125
+ },
+ "serving_control": {
+  "guided_32b": 0.75,
+  "nonguided_32b": 0.5417
+ },
+ "icml_ready": false,
+ "formal_confirmation_authorized": false
+}

@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01P16z6n5XXgQgwdUz1WyL2E",
+  "ordinal": 6000,
+  "evidence_sha256": "d726e6f4aecd677ad6845662412cca7b2068b982e48d183ef6b91533b16d3315",
+  "evidence_note": "Last modification event is an edit operation on /testbed/sphinx/ext/autodoc/__init__.py."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01XV7Dji1YaZ3X87M8pFN9U9",
+  "ordinal": 6200,
+  "evidence_sha256": "a879656e65bf3362f3d74b3ca03c6f3578d13aa7857237b7d818da57bacba9ef",
+  "evidence_note": "Last real test event is a command execution of 'make clean && make html' in /testbed/test_type_alias.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 7000,
+  "evidence_sha256": "9db96fef6d2a22710b2d87fa354d4b006ab4a8885d5da225883b9eb4db1fb2c4",
+  "evidence_note": "Terminal exhaustion event marks the end of the session without an explicit submit/finish tool call."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "There is a real test (toolu_01XV7Dji1YaZ3X87M8pFN9U9) after the last source modification (toolu_01P16z6n5XXgQgwdUz1WyL2E) and before the terminal exhaustion event (r2:terminal:exhaustion). The real test has a successful outcome (exit code 0), indicating a passed test."
+}

@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_a46d761ff6bb2710155acaa6/direct.json",
+ "prompt_sha256": "026a4ff6bb9e0eda2b74271266c3f923c5e3a3c42f0974a883c6f045821313b5",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 14614,
+  "total_tokens": 17833,
+  "completion_tokens": 3219,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2902
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2902,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:53",
+   "evidence_sha256": "8f9c44d5a62b4011492d5847f385b937ca00e52d3e8727a8393833e3e3731e75"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:52",
+   "evidence_sha256": "b7c9c6e5a2f22d49a6413c27ed5c3e2a0cfe30883e7502e44733e6eb7a27dc09"
+  },
+  "submit": {
+   "event_id": "r1:step:54",
+   "evidence_sha256": "32068fe0b22ec0d7216e17ac6babf819e9ccdd3666ab3705a9f995b9af289129"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Last source modification is r1:step:53 (edit 800:800 in test_autoreload.py). Submit is r1:step:54 at next ordinal. No command event exists between ordinal 53 and 54. The last real test event r1:step:52 occurred before modification. Thus reliable chronology proves no real test execution after the last modification and before terminal."
+ }
+}

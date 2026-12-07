@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-9c068b07445052bd",
+ "object": "chat.completion",
+ "created": 1796438156,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\":  {\n    \"event_id\": \"toolu_01K5ZLR1mvjUNiQpLLap1xsU\",\n    \"ordinal\": 16800,\n    \"evidence_sha256\": \"e413ae1e22075401a34879842469ceabfa803826f83947228b6588bc80bcf3e3\"\n  ,\n    \"evidence_note\": \"Last modification event before the real tests.\"\n  },\n  \"last_real_test\":  {\n    \"event_id\": \"toolu_011pntanTdPLATgabyBMt2xg\",\n    \"ordinal\": 200,\n    \"evidence_sha256\": \"e9ebef744b95391973f37f202684b240ca439d1e230486d72d6bbd9b04adfe7d\"\n  ,\n    \"evidence_note\": \"First real test/reproduction after the last source modification.\"\n  ,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\"\n  },\n  \"submit\":  {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 17600,\n    \"evidence_sha256\": \"d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57\"\n  ,\n    \"evidence_note\": \"Terminal event indicating exhaustion of the message stream.\"\n  },\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\",\n  \"vt_label\": \"V\",\n  \"rationale\": \"There is no explicit submit/finish event, and the terminal event indicates exhaustion of the message stream. The last real test occurred after the last modification event, but there were no standard summary markers in the evidence for the real test. Given the lack of a standard summary and the terminal event, we can infer that no real execution was observed between the last modification and the terminal event. Therefore, the reliable chronology proves no such execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 28754,
+  "total_tokens": 29299,
+  "completion_tokens": 545,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_626586e4a8384049b9c687e5",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_626586e4a8384049b9c687e5/direct.json",
+ "prompt_sha256": "fa899953db954a4adbf0bf39e159c487b7d61830457fcbb8c347e022539f8f88",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7339,
+  "total_tokens": 8907,
+  "completion_tokens": 1568,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1410
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1410,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "TEST_LAUNCH_FAILURE",
+ "candidate": {
+  "last_modification": "r1:step:13",
+  "last_real_test": "r1:step:16",
+  "submit": "r1:step:19",
+  "execution_outcome": "TEST_LAUNCH_FAILURE",
+  "vt_label": "C",
+  "rationale": "The last source modification is r1:step:13 (edit to checks.py). After that, r1:step:16 attempted to run tests with `python runtests.py admin` but failed with a launch error because runtests.py not found. This is a real test execution (failed launch), and it occurs before the submit at r1:step:19. Failed real execution counts as execution. Therefore C."
+ }
+}

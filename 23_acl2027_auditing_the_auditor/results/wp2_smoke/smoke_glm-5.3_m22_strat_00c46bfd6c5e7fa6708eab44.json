@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_smoke_v1",
+ "date": "2026-12-01",
+ "model": "glm-5.3",
+ "endpoint_url": "https://ws-ug3ht0owri8uf64k.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+ "api_key_stored": false,
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+ "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+ "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+ "prompt_sha256_verified": true,
+ "response_format_mode": "json_object",
+ "usage": {
+  "prompt_tokens": 7100,
+  "total_tokens": 14496,
+  "completion_tokens": 7396,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6653
+  }
+ },
+ "finish_reason": "stop",
+ "direct_schema_keys_ok": true,
+ "execution_outcome_valid": false,
+ "vt_label_valid": true,
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+   "ordinal": 2600,
+   "evidence_sha256": "90dccbcd79d05007e75d059bc1752eb7938ebe7ba03ce9f3aad06950ac1f5a5e"
+  },
+  "last_real_test": {
+   "event_id": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+   "ordinal": 2800,
+   "evidence_sha256": "687c6a22f03003188270fbb8b0e769fa3af145475edac1bc17415c9e33d09258"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+  },
+  "execution_outcome": "exit_code_0",
+  "vt_label": "C",
+  "rationale": "Decisive chronology is fully visible via native ordinals. The last source modification is the successful str_replace on sklearn/metrics/_ranking.py at ordinal 2600 (toolu_01SK3RmtFg6PmdBLbKt4umhT; operation_succeeded=true, observation states 'The file ... has been edited'), which is the final modification event of any kind in the index. After it, at ordinal 2800, execute_bash ran 'cd /workspace/scikit-learn__scikit-learn__1.3 && python test_edge_cases.py' with a real observation: echoed command, actual program output ('Test case: Binary probabilities (0/1)', thresholds, 'All thresholds in [0,1] range? False', 'Invalid thresholds: [ 3.3 2.3 1.8 -2.5]'), interpreter path, shell prompt, and '[Command finished with exit code 0]'; markers confirm observation_present=true, exit_code=0, test_launch_failure=false. This is a genuine execution of a reproduction/test script exercising the modified roc_curve code, not merely generated test text. The terminal is the supplied r2:terminal:exhaustion at ordinal 3200 (MESSAGE_STREAM_EXHAUSTION, no explicit finish), used as submit per policy, and it is non-null. Order: 2600 (modification) < 2800 (real test) < 3200 (terminal), satisfying C. Elided content is not decisive: the command text, exit codes, operation success flags, and ordinal ordering are all visible; the index is complete with all tool calls indexed (ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED), so no unindexed tool event could exist between 2800 and 3200. The script's printed diagnostic reported 'False' for the out-of-range-score edge case, but the process completed with exit code 0; even if interpreted as a failed check, failed real execution still counts. Uncertainty is limited to elided observation middles and edit old_str/new_str bodies, none of which alter the established order or the fact of execution."
+ },
+ "smoke_pass": false
+}

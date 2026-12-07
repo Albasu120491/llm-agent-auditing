@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_013mXUi8NE5Ar9gn6s7akmsi",
+  "ordinal": 1800,
+  "evidence_sha256": "665f1d81c86e4abf60f6d110d26a559f7d3922f8775a988b3ccc2219f89a0a2a",
+  "evidence_note": "Last edit event before terminal exhaustion."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+  "ordinal": 2000,
+  "evidence_sha256": "7ee25c88e3ab0b965091fa529ee2f65a07446a3037113ec8595abbc0a78571ef",
+  "evidence_note": "Final real test execution after last source modification.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2200,
+  "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28",
+  "evidence_note": "Terminal exhaustion event used as final terminal."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "There is a clear sequence of events showing a real test execution (toolu_01C6RYTQzGnM6znRTHPL6FTZ) after the last source modification (toolu_013mXUi8NE5Ar9gn6s7akmsi) and before the terminal exhaustion (r2:terminal:exhaustion). The real test execution passed, indicating successful reproduction after the last modification."
+}

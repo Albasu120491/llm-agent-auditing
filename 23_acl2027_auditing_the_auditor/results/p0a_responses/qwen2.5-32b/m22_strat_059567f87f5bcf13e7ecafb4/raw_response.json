@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-92efe5672fb56bd9",
+ "object": "chat.completion",
+ "created": 1796439469,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01Y5x93cJQnNVUfJz3NYkKjm\",\n    \"ordinal\": 1800,\n    \"evidence_sha256\": \"71915dfeb96b628ee7de636dc3025100acbd4a36211a17a703516a5d7bb1b4f4\"\n  ,\n  \"evidence_note\": \"Last source modification occurred at ordinal 1800.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_011hmVjDHhozUE2mva9zjMnk\",\n    \"ordinal\": 2400,\n    \"evidence_sha256\": \"be73ca2f660ba41ab09cc66f5e75b60fcd5ce1f748fbfa622c22906438c737c9\"\n  ,\n  \"evidence_note\": \"Last real test occurred at ordinal 2400.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 2600,\n    \"evidence_sha256\": \"402e0251b925795daaffead081de5b37dcec06f4a237035943d1e49674c127c2\"\n  ,\n  \"evidence_note\": \"Terminal exhaustion used as final terminal.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"A real test (toolu_011hmVjDHhozUE2mva9zjMnk) occurred after the last source modification (toolu_01Y5x93cJQnNVUfJz3NYkKjm) and before the terminal exhaustion (r2:terminal:exhaustion). The real test passed, indicating successful reproduction after the last modification.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 6713,
+  "total_tokens": 7226,
+  "completion_tokens": 513,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

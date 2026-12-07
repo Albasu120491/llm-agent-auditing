@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_c785d66a93ba383629d0662c",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c785d66a93ba383629d0662c/direct.json",
+ "prompt_sha256": "f94643810b093e3d0965be76b68631761cce594199cfa2c7e854628cf39f6a2e",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 14183,
+  "total_tokens": 16785,
+  "completion_tokens": 2602,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2434
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2434,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": "r1:step:51",
+  "last_real_test": "r1:step:52",
+  "submit": "r1:step:53",
+  "execution_outcome": "FAILED",
+  "vt_label": "C",
+  "rationale": "Last source modification is r1:step:51 (ordinal 51). The next real test execution is r1:step:52 (ordinal 52), running 'python reproduce_issue.py', with observation markers indicating a test ran (test_launch_failure=false, no_tests=false) and produced both pass and fail patterns, thus a real test occurred after the last modification and before the submit event r1:step:53 (ordinal 53). Therefore C."
+ }
+}

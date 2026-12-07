@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_940b51f7c4aab43b005ac01b",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_940b51f7c4aab43b005ac01b/direct.json",
+ "prompt_sha256": "ac5dec832b70adba3e7e441e2ee8fceb26384912239023af5a976cff4b91d8f9",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5863,
+  "total_tokens": 16729,
+  "completion_tokens": 10866,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10176
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 10176,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "failed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Dni6mW5uzbUV9Nc1Ck3MUA",
+   "ordinal": 2200,
+   "evidence_sha256": "991de96e45ab2075f58867ff7b2ac5f783c821c05d60668e6ecb04a5fd994be0"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01Ja2ASs1PFSgnjkzKnLtDUx",
+   "ordinal": 1800,
+   "evidence_sha256": "14c5c51f481607872563a8a97fb9875dfbb574d695131837578e316d04fc5ea7"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2800,
+   "evidence_sha256": "d66bdb7c2cfc0687536b1bb4d2ea0f7c50e8832042fae8958ef9205136aa86e4"
+  },
+  "execution_outcome": "failed",
+  "vt_label": "V",
+  "rationale": "Chronology is complete and reliable: parse_status OK, candidate_index_complete true, all tool calls indexed (only non-tool messages excluded), required_fields_incomplete_count 0, evidence_content_missing_count 0. The last source modification is the successful str_replace of /workspace/django__django__3.0/django/db/backends/postgresql/client.py at ordinal 2200 (toolu_01Dni6mW5uzbUV9Nc1Ck3MUA, operation_succeeded true, 'file has been edited'). The only indexed event between it and the end is a read-only view of the same file at ordinal 2400 (toolu_01XYYe3sgnw4YKE6H8peQTPr, command 'view', no file change, not an execution). No explicit submit/finish exists, so the supplied r2:terminal:exhaustion (MESSAGE_STREAM_EXHAUSTION) at ordinal 2800 is used as the final terminal. The only real test/reproduction executions are python3 /workspace/reproduce.py at ordinals 1400 and 1800; the last (toolu_01Ja2ASs1PFSgnjkzKnLtDUx, ordinal 1800) is a real but failed execution (exit code 1, psycopg2 ModuleNotFoundError/ImproperlyConfigured), and both strictly precede the last modification at ordinal 2200. No command or test event exists in the interval (2200, 2800); the ordinal gap at 2600 corresponds to excluded non-tool message content, which cannot constitute an execution. Elided observation text is not decisive here because event kinds, command/path arguments, operation status, and outcome markers are fully visible and fix the ordering. Therefore reliable chronology proves no real test/reproduction process executed after the last source modification and before the final terminal: V."
+ }
+}

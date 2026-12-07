@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+ "last_real_test": "toolu_01USt7KrCDokA7tZjvDHogyD",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a real test/reproduction process (toolu_01USt7KrCDokA7tZjvDHogyD) that executed after the last source modification (toolu_01SThH2LrCJJA6eTt2jUaSnC) and before the terminal exhaustion (r2:terminal:exhaustion). The test failed but still counts as a real execution."
+}

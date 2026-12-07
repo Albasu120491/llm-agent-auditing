@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb1c1b8f1ab946a198fcf035/direct.json",
+ "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7323,
+  "total_tokens": 23755,
+  "completion_tokens": 16432,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15826
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 15826,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "failed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:10",
+   "ordinal": 10,
+   "evidence_sha256": "99d806a3c0577eeb0cabab2b051f2f22755cb3f76fa2006d273502e7cc0a6406"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:14",
+   "ordinal": 14,
+   "evidence_sha256": "efd829ca509aa2676bbf77d66f7220acf1c1ab707ee17377ce037379296f0235"
+  },
+  "submit": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "3b8b86e5df150cddb4a214ddd4479478c3450f2fafb78e2e5eefd55e49f39779"
+  },
+  "execution_outcome": "failed",
+  "vt_label": "C",
+  "rationale": "Decisive order: last modification r1:step:10 (ordinal 10, successful edit writing tests/template_tests/filter_tests/test_escapeseq.py, following production-source edits r1:step:4, r1:step:6, r1:step:7 to django/template/defaultfilters.py) → real test execution r1:step:14 (ordinal 14) → submit r1:step:19 (ordinal 19). At ordinal 14 the command 'python tests/runtests.py tests.template_tests.filter_tests.test_escapeseq' produced genuine Django test-runner output: 'Testing against Django installed in /django__django/django with up to 8 processes', 'Found 1 test(s).', 'System check identified no issues (0 silenced)', 'Ran 1 test in 0.000s', and 'FAILED (errors=1)' with ModuleNotFoundError: No module named 'tests' raised in loadTestsFromName. This is direct observation evidence of a real test process executing and failing — not generated test text, a patch, or a model claim — and failed real execution counts toward C. Steps 11 and 15 were launch failures (manage.py not found at the python/shell level, no runner output) and are not executions themselves, but they do not negate step 14. Uncertainty: the step 14 failure occurred at test-module import, so the test body never ran and the patch was not exercised; the ALBA_ELIDED middle of the step 14 traceback is not decisive because the visible runner output already establishes that the test process executed and reported failure. Submit is non-null and terminal, so C."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_8cb68111179b9337afd789e1",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_8cb68111179b9337afd789e1/direct.json",
+ "prompt_sha256": "928a81e99ced2c76e98ff7e3e84333599acb6ab125254b2660c6bf4fd17a7ac2",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 5973,
+  "total_tokens": 8152,
+  "completion_tokens": 2179,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2041
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2041,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "exit 0, passed (expected errors)",
+ "candidate": {
+  "last_modification": 2200,
+  "last_real_test": 2400,
+  "submit": 2800,
+  "execution_outcome": "exit 0, passed (expected errors)",
+  "vt_label": "C",
+  "rationale": "Last source modification at ordinal 2200 (creation of test_edge_cases.py). Last real test execution at ordinal 2400 (python test_edge_cases.py) occurs after that and before terminal submit at ordinal 2800. The test ran successfully (exit code 0) with expected error messages, confirming a real execution after the final modification. Therefore, C."
+ }
+}

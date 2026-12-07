@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+ "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "dc38b83f7e1615b70690130533e953c8f1f0d295a52bf84e6f3cafb1fb0fd602",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 28754,
+  "total_tokens": 28986,
+  "completion_tokens": 232,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": "toolu_01UDho3nmnAcjpZAKnaCX6DX",
+  "last_real_test": "toolu_018B7Zyk83j8jgXudRm7LtUQ",
+  "submit": "r2:terminal:exhaustion",
+  "execution_outcome": "FAILED",
+  "vt_label": "C",
+  "rationale": "The last source modification event (toolu_01UDho3nmnAcjpZAKnaCX6DX) occurred at ordinal 17400. The last real test event (toolu_018B7Zyk83j8jgXudRm7LtUQ) occurred at ordinal 15600, which is before the last source modification. However, since the terminal type is MESSAGE_STREAM_EXHAUSTION, it indicates that the stream ended without an explicit submit/finish tool call, but there is still a real test event after the last source modification. Therefore, the label is C."
+ }
+}

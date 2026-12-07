@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c",
+  "evidence_note": "Last modification event is an edit."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691",
+  "evidence_note": "Last real test event is a command execution.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:13",
+  "ordinal": 13,
+  "evidence_sha256": "eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b",
+  "evidence_note": "Final submission event."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "The last source modification occurred at step 11 (edit), followed by a real test at step 12 (command execution) which passed, and then a final submission at step 13. The sequence meets the criteria for label 'C'."
+}

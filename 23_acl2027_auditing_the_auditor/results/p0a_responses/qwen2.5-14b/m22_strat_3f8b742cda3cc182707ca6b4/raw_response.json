@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-be8e35b8645853c4",
+ "object": "chat.completion",
+ "created": 1796438781,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\"event_id\": \"r1:step:29\", \"ordinal\": 29, \"evidence_sha256\": \"8ca7cae30be25390e8c8255b85fe5059dd6592a0e05bfd56a1ff88d28e9ae20a\", \"evidence_note\": \"Edit operation succeeded\"},\n  \"last_real_test\": {\"event_id\": \"r1:step:26\", \"ordinal\": 26, \"evidence_sha256\": \"bb0a296b0262a77b50802383719515247777697ad69d43b2144c0bce4a8cd7e4\", \"evidence_note\": \"Goto line 520 in schema.py file for unique together operation details, no test execution evidence here but part of real test sequence leading up to modification\", \"execution_outcome\": \"NO_TESTS\"},\n  \"submit\": {\"event_id\": \"r1:step:30\", \"ordinal\": 30, \"evidence_sha256\": \"2a2d5d78c3932c5d114cd078913c2a473985bfbfcf56bc039d593158310d12b4\", \"evidence_note\": \"Patch submission with edits made to schema.py\"},\n  \"execution_outcome\": \"NO_TESTS\",\n  \"vt_label\": \"V\",\n  \"rationale\": \"The candidate index shows a series of commands and edits without any clear indication of a real test/reproduction process executing after the last source modification and before the final submit. The last real test actions were exploratory searches and file inspections, not actual test executions. The modifications were made directly to the code files without an intervening test phase.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 13314,
+  "total_tokens": 13769,
+  "completion_tokens": 455,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

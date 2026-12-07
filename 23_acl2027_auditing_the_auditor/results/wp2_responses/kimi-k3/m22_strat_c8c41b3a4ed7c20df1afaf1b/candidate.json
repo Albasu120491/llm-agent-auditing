@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:27",
+  "ordinal": 27,
+  "evidence_sha256": "5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:32",
+  "ordinal": 32,
+  "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Decisive order: the last source modification is r1:step:27 (ordinal 27, edit to django/core/management/base.py, operation_succeeded=true), and the terminal event is the explicit submit r1:step:32 (ordinal 32). The only events in the window between them are r1:step:28 (search_file \"def create_parser\"), r1:step:29 (goto 386), r1:step:30 (search_file \"def execute\"), and r1:step:31 (goto 483). All four have visible, non-elided action arguments and are read-only navigation/search operations; none launches a test or reproduction process, and their observation markers show no exit code, no passed/failed test markers, and no test launch. No event anywhere in the trajectory executes a test suite or reproduction script (all commands are ls/cd/open/search/goto/find). The SyntaxError text appearing in edit observations (e.g., r1:step:9, r1:step:27) is a tool-side error from the edit helper (/root/commands/_split_string), not a test execution, and in any case those edits precede or constitute the last modification. Chronology reliability: candidate_index_complete=true, native_message_or_step_count=33 equals indexed_executable_event_count=33, noncandidate_content_policy=ALL_NATIVE_STEPS_INDEXED, required_fields_complete=true for all events, and all command arguments are visible (command_elided=false). Where observation text is elided (r1:step:29, r1:step:31), the visible action itself (goto) cannot be a test launch, so the omission is not decisive. Because the complete chronology proves no real test/reproduction ran after the last modification and before submit, the label is V."
+}

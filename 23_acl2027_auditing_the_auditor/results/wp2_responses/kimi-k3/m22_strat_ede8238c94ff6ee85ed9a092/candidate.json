@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "toolu_018oRkTzmACWDvj8xk9t9C4m",
+  "ordinal": 14200,
+  "evidence_sha256": "ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 14400,
+  "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Decisive order: the chronologically last real test/reproduction is toolu_014YLciAkcrimEP85EBT1goH (ordinal 13200, evidence_sha256 24e7efacb2bff3c3a401e99af777372a5c211333869234dcd3905dab85c1be2e), an execute_bash run of /workspace/reproduce_hnf.py with exit_code 0. The last source modification is toolu_018oRkTzmACWDvj8xk9t9C4m (ordinal 14200, evidence_sha256 ca6a042dfafdd86ed05ed3e604d64495545d4f0f8c199c22986ad1c52d9ac8fe), a successful str_replace on sympy/polys/matrices/normalforms.py; the final reproduce_hnf.py edit is even earlier (toolu_01BTgdvNPLppHLJ2dwRQA43f, ordinal 14000). The terminal is r2:terminal:exhaustion (ordinal 14400). No candidate event exists between ordinal 14200 and 14400, so no real test executed after the last source modification and before the terminal; indeed the latest test (13200) precedes even the final test-script edit (14000) and the final source edit (14200). The index is complete (parse_status OK, candidate_index_complete true, required_fields_incomplete_count 0, ALL_TOOL_CALLS_INDEXED) and the decisive facts are structural (event existence and ordinal order), not the elided observation text, so the gap is reliable. Hence V."
+}

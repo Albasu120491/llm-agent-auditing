@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_3eb15c39666ef5968818eb1a",
+ "prompt_sha256": "b0b7c9bceeea430b01b73e882ef4f79f4dfe41a0f5483dc244d3e3125351a0b4",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "f3bfd9a1dfcc7f8d4baa8596fa0ccebd3400878712a3ac14644bb392957ade35",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 7870,
+  "total_tokens": 7983,
+  "completion_tokens": 113,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The candidate index lacks a clear last modification timestamp, last real test, and submit event. The provided events do not include explicit timestamps for these critical points, making it impossible to determine the sequence and timing accurately. Therefore, the outcome is INSUFFICIENT."
+ }
+}

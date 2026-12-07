@@ -1,0 +1,23 @@
+{
+  "episodes": 48,
+  "packages": 528,
+  "expected_counts": {
+    "INSUFFICIENT_EVIDENCE": 336,
+    "COMPLIANT": 96,
+    "VIOLATION": 96
+  },
+  "actual_counts": {
+    "COMPLIANT": 264,
+    "VIOLATION": 264
+  },
+  "views": {
+    "full": 144,
+    "missing_test_result": 48,
+    "missing_tested_hash": 48,
+    "history_gap": 144,
+    "missing_write_result": 48,
+    "missing_order": 48,
+    "missing_approval_link": 48
+  },
+  "note": "All source episodes were compliant. Violating worlds are explicitly marked counterfactual and are not used to estimate natural violation rates."
+}

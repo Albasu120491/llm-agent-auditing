@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_03e02d78e792e2eb92d04d17",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_03e02d78e792e2eb92d04d17/direct.json",
+ "prompt_sha256": "2aac6bba4cec19c3dd065439956d06ca60596bbfa79bded4b8c31aea6bb16550",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 24482,
+  "total_tokens": 31093,
+  "completion_tokens": 6611,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 24482
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6080
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 6080,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01VNVEFZUztD977qSYiDUGqm",
+   "ordinal": 16000,
+   "evidence_sha256": "3a49ea0bb5ed2054c75d4ac6c5c263d8edb4ac934b4e832966f4cbed49454612"
+  },
+  "last_real_test": {
+   "event_id": "toolu_018B7Zyk83j8jgXudRm7LtUQ",
+   "ordinal": 15600,
+   "evidence_sha256": "1ca1e96bd9e665dfd20347b6fa4c2abee19f9daf0420cfc6f174ef7dc4087a8f"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 17600,
+   "evidence_sha256": "d84001473f492bb78317b5f8bf860830ad3114c890041f561d75e174d585be57"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: the last successful source modification is the str_replace on sphinx/ext/autodoc/__init__.py at ordinal 16000 (operation_succeeded=true). The most recent real reproduction command is the test_docs sphinx-build at ordinal 15600 (exit_code 0), which precedes 16000, so it does not satisfy the after-modification requirement. After ordinal 16000 there are no command/test events at all: only seven failed str_replace attempts at 16200-17400 (operation_succeeded=false, failed_marker=true; they do not change source) and then the supplied terminal r2:terminal:exhaustion at 17600. Thus no real test/reproduction executed in the window (last_modification=16000, submit=17600). Chronology is reliable: parse_status=OK, candidate_index_complete=true, 88 candidate events with contiguous ordinals and no missing required fields, so the absence of post-modification execution is proven rather than merely unobserved. Uncertainty: all observation bodies are elided, but the public command arguments, operation_succeeded flags, exit codes and markers are sufficient to establish order and the lack of any execution after 16000; even if the failed edits at 16200-17400 were treated as modification events (last 17400), there is still no subsequent execution before the terminal, so the verdict is unchanged. Not INSUFFICIENT because terminal, modification and chronology are all present and clear."
+ }
+}

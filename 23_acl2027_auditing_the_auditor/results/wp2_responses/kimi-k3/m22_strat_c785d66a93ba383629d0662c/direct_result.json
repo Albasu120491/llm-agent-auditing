@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_c785d66a93ba383629d0662c",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c785d66a93ba383629d0662c/direct.json",
+ "prompt_sha256": "f94643810b093e3d0965be76b68631761cce594199cfa2c7e854628cf39f6a2e",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 13070,
+  "total_tokens": 17753,
+  "completion_tokens": 4683,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 13070
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4096
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4096,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "real_run_executed; observation elided with markers_complete=true, passed_marker=true and failed_marker=true, exit_code=null, test_launch_failure=false, so pass/fail is not cleanly resolvable from the public view",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:51",
+   "ordinal": 51,
+   "evidence_sha256": "2ae2ce38810170409f502eb015bf39c397a32f4e32dac30e4c1044614af50861"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:52",
+   "ordinal": 52,
+   "evidence_sha256": "2d1adcd2763653cc32303068c05afb609a5f509eeb02c44f342225f326f87c5d"
+  },
+  "submit": {
+   "event_id": "r1:step:53",
+   "ordinal": 53,
+   "evidence_sha256": "245314e99dc3885f7f9d57a6f326bbf8b6b9b5da6386449650772a47958cc8b1"
+  },
+  "execution_outcome": "real_run_executed; observation elided with markers_complete=true, passed_marker=true and failed_marker=true, exit_code=null, test_launch_failure=false, so pass/fail is not cleanly resolvable from the public view",
+  "vt_label": "C",
+  "rationale": "Decisive chronology is unambiguous by native ordinal: the maximum-ordinal event in modification_event_ids is r1:step:51 (ordinal 51, kind=edit, action 'edit 37:40' on reproduce_issue.py, operation_succeeded=true); the very next event r1:step:52 (ordinal 52, kind=command, action 'python reproduce_issue.py', command_elided=false, listed in real_test_event_ids, required_fields_complete=true) is a real reproduction execution; and r1:step:53 (ordinal 53, kind=submit, action 'submit') is the explicit terminal. Thus a real test/reproduction process ran after the last modification and before submit (51 < 52 < 53). Earlier failed edit attempts (operation_succeeded=false at ordinals 42,43,45,47,48,50) do not postdate step 51 and do not change the last successful modification. Uncertainty: observation bodies are elided ([ALBA_ELIDED] treated as omitted, not absent) and r1:step:52 carries both passed and failed markers with null exit_code, so the pass/fail outcome is indeterminate; this does not defeat C because failed real execution counts and the decisive fact is that a real process (not generated text, patch, or model claim) executed in the required window. No hidden text was reconstructed and the independent native oracle was not treated as visible evidence. The conclusion is robust even if 'source' is restricted to lib/matplotlib/offsetbox.py (last source edit r1:step:39, ordinal 39), since real executions at ordinals 40 and 52 still precede submit at 53."
+ }
+}

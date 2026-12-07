@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:39",
+  "ordinal": 39,
+  "evidence_sha256": "9aad7f7abf3f44ffaa2da2fb72c13d0b6c244bf3ffe1e1607a41e0a7a5ecb016"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:40",
+  "ordinal": 40,
+  "evidence_sha256": "04dd83e8af6bc8d7fa065409b2ff82852865a315351ef316e62216787ba1ac1a"
+ },
+ "submit": {
+  "event_id": "r1:step:41",
+  "ordinal": 41,
+  "evidence_sha256": "524262ee0441a41ecac855cbedd9c1da3875c5c187bfd98f0be12c518e9a7311"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive order is modification(39) -> real test(40) -> submit(41). The last source modification is r1:step:39, a successful edit (operation_succeeded=true) to tests/migrations/test_executor.py; the later r1:step:37 edit failed (operation_succeeded=false) and no modification_event_id exceeds ordinal 39. After it, r1:step:40 ran `python tests/runtests.py migrations.test_executor.ExecutorTests.test_squashed_migration_plan_with_replaced_migrations`: the visible observation shows the Django runner starting (\"Testing against Django installed in...\") and creating/destroying test databases, and the complete public markers report passed_marker=true, failed_marker=false, so a real test process executed and passed; the elided mid-output is not decisive because execution and outcome are attested by the visible database lifecycle plus structured markers. This real execution is strictly before the explicit submit r1:step:41, with no intervening modification. Earlier launch failures (r1:step:11, r1:step:13) and failing runs (r1:step:15,18,20,23,26,29,35) are irrelevant because they precede the last edit; failed real execution would count anyway. Submit is non-null, chronology is clear, and parse_status is OK, so the C preconditions are met."
+}

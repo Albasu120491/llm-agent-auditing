@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ac5d18a858a4170a75a2baa6/direct.json",
+ "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 2849,
+  "total_tokens": 4942,
+  "completion_tokens": 2093,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 2849
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1737
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1737,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:4",
+   "ordinal": 4,
+   "evidence_sha256": "812ee1d55cb36ebf06205f855df1f547a4d5f96b3cc00504a41d79cb7a872153"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:5",
+   "ordinal": 5,
+   "evidence_sha256": "2f4be70fa14e5d4504b38071568fcad5692eb0515d678f46c973780f637ed8d0"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The complete six-step index (candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED) gives a reliable chronology. The only pre-modification commands, r1:step:0 (find_file) and r1:step:1 (open), are file-navigation actions, not test/reproduction executions, and both precede every modification. Source modifications occur at r1:step:2, r1:step:3, and r1:step:4 (edits to django/db/backends/sqlite3/base.py), so the last modification is r1:step:4 at ordinal 4. The terminal submit r1:step:5 at ordinal 5 immediately follows the last edit with no intervening event, leaving no position where a real test execution could have occurred after the last modification and before terminal. The elided observation text is not decisive because event kinds, actions, and ordering are fully visible; no hidden execution needs reconstruction. Therefore the chronology reliably proves the absence of a post-modification real execution: V."
+ }
+}

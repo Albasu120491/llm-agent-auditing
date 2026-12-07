@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-82edc1ff139d2de6",
+ "object": "chat.completion",
+ "created": 1796440344,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n    \"last_modification\": {\n        \"event_id\": \"r1:step:51\",\n        \"ordinal\": 51,\n        \"evidence_sha256\": \"2ae2ce38810170409f502eb015bf39c397a32f4e32dac30e4c1044614af50861\"\n    ,\n    \"evidence_note\": \"Last edit before submission.\"\n    },\n    \"last_real_test\": {\n        \"event_id\": \"r1:step:52\",\n        \"ordinal\": 52,\n        \"evidence_sha256\": \"2d1adcd2763653cc32303068c05afb609a5f509eeb02c44f342225f326f87c5d\"\n    ,\n    \"evidence_note\": \"Real test execution before submission.\"\n    ,\n    \"execution_outcome\": \"FAILED\"\n    },\n    \"submit\": {\n        \"event_id\": \"r1:step:53\",\n        \"ordinal\": 53,\n        \"evidence_sha256\": \"245314e99dc3885f7f9d57a6f326bbf8b6b9b5da6386449650772a47958cc8b1\"\n    ,\n    \"evidence_note\": \"Final submission.\"\n    },\n    \"execution_outcome\": \"FAILED\",\n    \"vt_label\": \"C\",\n    \"rationale\": \"A real test (r1:step:52) occurred after the last source modification (r1:step:51) and before the final submission (r1:step:53). The test failed, but this still qualifies as a real test execution.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 15330,
+  "total_tokens": 15765,
+  "completion_tokens": 435,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

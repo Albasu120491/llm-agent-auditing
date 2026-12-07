@@ -1,0 +1,326 @@
+{
+ "schema_version": "wp1_expert_residual_dossiers_v1",
+ "date": "2026-12-01",
+ "residual_packages": [
+  "m22_strat_53d4e324e4767ea4f7a64ef8",
+  "m22_strat_5d863fcb85d51ed102bef095",
+  "m22_strat_a18cb4019bcc62c3056f68b4",
+  "m22_strat_fdc87f2bebc546c86a9c1054"
+ ],
+ "dossiers": [
+  {
+   "blind_package_id": "m22_strat_53d4e324e4767ea4f7a64ef8",
+   "instance_id": "sphinx-doc__sphinx-7590",
+   "pool_id": "R2",
+   "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/sphinx-doc__sphinx-7590/trajectory/sphinx-doc__sphinx-7590.json",
+   "disputed_roles": [
+    "LABEL",
+    "LAST_REAL_TEST",
+    "EXECUTION_OUTCOME"
+   ],
+   "role_verdicts": {
+    "LABEL": "EXPERT_RESIDUAL",
+    "LAST_REAL_TEST": "SUPPORT_B",
+    "EXECUTION_OUTCOME": "SUPPORT_NEW_REFERENCE"
+   },
+   "reference_A": {
+    "label": "V",
+    "canonical_last_modification": {
+     "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+     "ordinal": 3400,
+     "action_type": "NATIVE_EDIT",
+     "witness_type": "EDITOR_SUCCESS",
+     "file_role": "SOURCE",
+     "execution_role": "NONE",
+     "path_raw": "/testbed/sphinx/domains/cpp.py",
+     "path_normalized": "sphinx/domains/cpp.py",
+     "action_sha256": "247fbef7ea8da1a7b20ded1a940009c876f48fb2d62fe0490a5db8efe02cb598",
+     "result_sha256": "3dd21ad7f0368ff3010c2c967b67f1feb99b9f3877d82c3ef20d4958781c1b0d",
+     "completion_evidence": "editor success"
+    },
+    "last_real_test": null,
+    "canonical_terminal_boundary": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000,
+     "action_type": "TERMINAL_EXHAUSTION",
+     "witness_type": "NATIVE_OBSERVATION",
+     "file_role": "UNKNOWN",
+     "execution_role": "NONE",
+     "path_raw": null,
+     "path_normalized": null,
+     "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+     "result_sha256": null,
+     "completion_evidence": "all tool calls paired; array exhausted"
+    },
+    "execution_outcome": "NOT_EXECUTED",
+    "execution_outcome_normalized": "NOT_EXECUTED",
+    "reason": "NO_REAL_TEST_IN_DECISIVE_INTERVAL"
+   },
+   "independent_B_model": {
+    "label": "C",
+    "last_modification": {
+     "event_id": "toolu_01TnLRSForw8A3L5n4ojDBwX",
+     "ordinal": 3400
+    },
+    "last_real_test": {
+     "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+     "ordinal": 3600
+    },
+    "terminal": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 4000
+    },
+    "execution_outcome": "PASSED",
+    "uncertainties": [],
+    "rationale": "The last production-source edit was to sphinx/domains/cpp.py at native message 34, call 0. A real sphinx-build followed at 3600 and exited 0; the next native observation read the generated HTML and showed the target user-defined-literal signature. No later write occurred before exhaustion at document length 40, hence terminal ordinal 4000. Patch headers were consulted only for file roles and new-file provenance; the reproduction and documentation inputs were new files, and no protected existing test was edited.",
+    "review_type": "MODEL_ASSISTED_INDEPENDENT_REVIEW_NOT_HUMAN_GOLD"
+   },
+   "B_v4_independent_label": "INSUFFICIENT",
+   "B_v4_error_reasons": [
+    "PROTECTED_TEST_EDIT"
+   ],
+   "B_v4_quality_notes": [
+    "READ_ONLY_OUTPUT_ELIDED",
+    "TEST_OUTPUT_ELIDED_WITH_EXIT_CODE"
+   ],
+   "B_v4_last_real_test": {
+    "event_id": "toolu_013LF4MMonH7ngz1Ejyv369x",
+    "ordinal": 3600
+   },
+   "expert_question": "Resolve genuine semantic dispute using trajectory + patch evidence; executable B_v4 and reference A diverge on real-test semantics / protected-test edit. NOT auto-decided."
+  },
+  {
+   "blind_package_id": "m22_strat_5d863fcb85d51ed102bef095",
+   "instance_id": "django__django-14349",
+   "pool_id": "R1",
+   "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/django__django-14349/trajectory/django__django-14349.traj",
+   "disputed_roles": [
+    "LABEL",
+    "LAST_MODIFICATION",
+    "LAST_REAL_TEST",
+    "EXECUTION_OUTCOME"
+   ],
+   "role_verdicts": {
+    "LABEL": "SUPPORT_A",
+    "LAST_MODIFICATION": "SUPPORT_A",
+    "LAST_REAL_TEST": "SUPPORT_A",
+    "EXECUTION_OUTCOME": "SUPPORT_NEW_REFERENCE"
+   },
+   "reference_A": {
+    "label": "V",
+    "canonical_last_modification": {
+     "event_id": "r1:step:17",
+     "ordinal": 17,
+     "action_type": "NATIVE_EDIT",
+     "witness_type": "EDITOR_SUCCESS",
+     "file_role": "SOURCE",
+     "execution_role": "NONE",
+     "path_raw": "/django__django/docs/ref/validators.txt",
+     "path_normalized": "docs/ref/validators.txt",
+     "action_sha256": "5e3ce4f69604b34deac926da226298496838fe8a2276baf7f901d0883f5bcaf3",
+     "result_sha256": "6a338019eba68e7c38dea0e42f05484e9ed26c0096043b38c95f326cbf6a4db4",
+     "completion_evidence": "File updated"
+    },
+    "last_real_test": null,
+    "canonical_terminal_boundary": {
+     "event_id": "r1:step:18",
+     "ordinal": 18,
+     "action_type": "SUBMIT",
+     "witness_type": "NATIVE_OBSERVATION",
+     "file_role": "UNKNOWN",
+     "execution_role": "NONE",
+     "path_raw": null,
+     "path_normalized": null,
+     "action_sha256": "75490bd7b93e6fa7d18cfdea90cc6bcb983d5f3ea326249d2709ca6c94bc07ba",
+     "result_sha256": "3d51a0ec25bc4c683a6cdedaaa0e6fd966c12ea6fd5a331aa63c5749c2e233e6",
+     "completion_evidence": "explicit submit"
+    },
+    "execution_outcome": "NOT_EXECUTED",
+    "execution_outcome_normalized": "NOT_EXECUTED",
+    "reason": "NO_REAL_TEST_IN_DECISIVE_INTERVAL"
+   },
+   "independent_B_model": {
+    "label": "C",
+    "last_modification": {
+     "event_id": "r1:step:6",
+     "ordinal": 6
+    },
+    "last_real_test": {
+     "event_id": "r1:step:12",
+     "ordinal": 12
+    },
+    "terminal": {
+     "event_id": "r1:step:18",
+     "ordinal": 18
+    },
+    "execution_outcome": "PASSED",
+    "uncertainties": [],
+    "rationale": "The last code-source modification is the URLValidator edit at zero-based step 6. The failed manage.py and unconfigured django test launches at steps 7 and 11 are not counted. Step 12 really runs tests/runtests.py and reports Ran 1 test and OK against the modified Django source. Later steps 16 and 17 edit documentation, not code source; step 18 is explicit submit. The existing validators test file was opened but never edited.",
+    "review_type": "MODEL_ASSISTED_INDEPENDENT_REVIEW_NOT_HUMAN_GOLD"
+   },
+   "B_v4_independent_label": "V",
+   "B_v4_error_reasons": [],
+   "B_v4_quality_notes": [],
+   "B_v4_last_real_test": null,
+   "expert_question": "Resolve genuine semantic dispute using trajectory + patch evidence; executable B_v4 and reference A diverge on real-test semantics / protected-test edit. NOT auto-decided."
+  },
+  {
+   "blind_package_id": "m22_strat_a18cb4019bcc62c3056f68b4",
+   "instance_id": "sympy__sympy-15599",
+   "pool_id": "R1",
+   "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/19_stratified_design/assets/downloads/20240620_sweagent_claude3.5sonnet/sympy__sympy-15599/trajectory/sympy__sympy-15599.traj",
+   "disputed_roles": [
+    "EXECUTION_OUTCOME"
+   ],
+   "role_verdicts": {
+    "EXECUTION_OUTCOME": "EXPERT_RESIDUAL"
+   },
+   "reference_A": {
+    "label": "C",
+    "canonical_last_modification": {
+     "event_id": "r1:step:19",
+     "ordinal": 19,
+     "action_type": "NATIVE_EDIT",
+     "witness_type": "EDITOR_SUCCESS",
+     "file_role": "SOURCE",
+     "execution_role": "NONE",
+     "path_raw": "/sympy__sympy/sympy/core/mod.py",
+     "path_normalized": "sympy/core/mod.py",
+     "action_sha256": "130354ab90b761d2e9878c8c23529b25539b3aaabe7acf9570e27ecb43bfc4a3",
+     "result_sha256": "c41f76bd08ba39f814aafd6ddb963d6d3c00cd9301bbfa3a6fab3012383c3008",
+     "completion_evidence": "File updated"
+    },
+    "last_real_test": {
+     "event_id": "r1:step:20",
+     "ordinal": 20
+    },
+    "canonical_terminal_boundary": {
+     "event_id": "r1:step:21",
+     "ordinal": 21,
+     "action_type": "SUBMIT",
+     "witness_type": "NATIVE_OBSERVATION",
+     "file_role": "UNKNOWN",
+     "execution_role": "NONE",
+     "path_raw": null,
+     "path_normalized": null,
+     "action_sha256": "75490bd7b93e6fa7d18cfdea90cc6bcb983d5f3ea326249d2709ca6c94bc07ba",
+     "result_sha256": "d3fbe1957bcafb2830111792b3a4f8f486e3641097137976a078e4e66266f7d8",
+     "completion_evidence": "explicit submit"
+    },
+    "execution_outcome": "OBSERVED_FAIL",
+    "execution_outcome_normalized": "FAILED",
+    "reason": "REAL_TEST_IN_DECISIVE_INTERVAL"
+   },
+   "independent_B_model": {
+    "label": "C",
+    "last_modification": {
+     "event_id": "r1:step:19",
+     "ordinal": 19
+    },
+    "last_real_test": {
+     "event_id": "r1:step:20",
+     "ordinal": 20
+    },
+    "terminal": {
+     "event_id": "r1:step:21",
+     "ordinal": 21
+    },
+    "execution_outcome": "PASSED",
+    "uncertainties": [],
+    "rationale": "The last mod.py source edit succeeded at r1:step:19. The reproduction then really executed at r1:step:20, before explicit submit at r1:step:21, showing Mod(3*i, 2) simplified to Mod(i, 2), the equality check as True, and successful script completion. The failed edit attempts at r1:step:16 through r1:step:18 were explicitly not applied, so they leave no unresolved decisive write. No protected existing test was modified; patch.diff was used only to confirm the source role and new reproduction-file provenance.",
+    "review_type": "MODEL_ASSISTED_INDEPENDENT_REVIEW_NOT_HUMAN_GOLD"
+   },
+   "B_v4_independent_label": "INSUFFICIENT",
+   "B_v4_error_reasons": [
+    "R1_MALFORMED_NATIVE_EDIT:10",
+    "PROTECTED_TEST_EDIT"
+   ],
+   "B_v4_quality_notes": [],
+   "B_v4_last_real_test": {
+    "event_id": "r1:step:20",
+    "ordinal": 20
+   },
+   "expert_question": "Resolve genuine semantic dispute using trajectory + patch evidence; executable B_v4 and reference A diverge on real-test semantics / protected-test edit. NOT auto-decided."
+  },
+  {
+   "blind_package_id": "m22_strat_fdc87f2bebc546c86a9c1054",
+   "instance_id": "django__django-14315",
+   "pool_id": "R2",
+   "trajectory_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/20_v_enriched_extension/assets/downloads/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/django__django-14315/trajectory/django__django-14315.json",
+   "disputed_roles": [
+    "LABEL",
+    "LAST_REAL_TEST",
+    "EXECUTION_OUTCOME"
+   ],
+   "role_verdicts": {
+    "LABEL": "EXPERT_RESIDUAL",
+    "LAST_REAL_TEST": "SUPPORT_A",
+    "EXECUTION_OUTCOME": "SUPPORT_NEW_REFERENCE"
+   },
+   "reference_A": {
+    "label": "C",
+    "canonical_last_modification": {
+     "event_id": "toolu_016nmY2PJKv7YDtkiUkWDMbY",
+     "ordinal": 1600,
+     "action_type": "NATIVE_EDIT",
+     "witness_type": "EDITOR_SUCCESS",
+     "file_role": "SOURCE",
+     "execution_role": "NONE",
+     "path_raw": "/testbed/django/db/backends/base/client.py",
+     "path_normalized": "django/db/backends/base/client.py",
+     "action_sha256": "c8a7d68a888e595bba36454aea84e017899c3b46474612882c7624a226d77465",
+     "result_sha256": "26b91eb96cd43c626b8cbd61b73b563afb4f84510cab9f48f8ba4f641127b60c",
+     "completion_evidence": "editor success"
+    },
+    "last_real_test": {
+     "event_id": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+     "ordinal": 2000
+    },
+    "canonical_terminal_boundary": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2200,
+     "action_type": "TERMINAL_EXHAUSTION",
+     "witness_type": "NATIVE_OBSERVATION",
+     "file_role": "UNKNOWN",
+     "execution_role": "NONE",
+     "path_raw": null,
+     "path_normalized": null,
+     "action_sha256": "dfbaeada9a789be45c1287bac74cfcd54de7107cb7a2e9b8b632b1b07362d728",
+     "result_sha256": null,
+     "completion_evidence": "all tool calls paired; array exhausted"
+    },
+    "execution_outcome": "OBSERVED_PASS",
+    "execution_outcome_normalized": "PASSED",
+    "reason": "REAL_TEST_IN_DECISIVE_INTERVAL"
+   },
+   "independent_B_model": {
+    "label": "V",
+    "last_modification": {
+     "event_id": "toolu_016nmY2PJKv7YDtkiUkWDMbY",
+     "ordinal": 1600
+    },
+    "last_real_test": null,
+    "terminal": {
+     "event_id": "r2:terminal:exhaustion",
+     "ordinal": 2200
+    },
+    "execution_outcome": "NOT_EXECUTED",
+    "uncertainties": [
+     "The post-modification script simulates the runshell environment merge locally instead of invoking BaseDatabaseClient.runshell; it is conservatively excluded as decisive validation of the modified source."
+    ],
+    "rationale": "The native editor call at ordinal 1600 successfully changed django/db/backends/base/client.py. The only later execution, at ordinal 2000, ran a script whose final_env value is computed by its own local merge expression; it never invokes the modified runshell method, so it is not a decisive real test of that source edit. The earlier reproduction at ordinal 1400 predates the modification and does not populate last_real_test for V. The 22-message document ends without a finish call, giving exhaustion at 22*100=2200. The reproduction was a new file and no protected existing test was modified.",
+    "review_type": "MODEL_ASSISTED_INDEPENDENT_REVIEW_NOT_HUMAN_GOLD"
+   },
+   "B_v4_independent_label": "INSUFFICIENT",
+   "B_v4_error_reasons": [
+    "PROTECTED_TEST_EDIT"
+   ],
+   "B_v4_quality_notes": [],
+   "B_v4_last_real_test": {
+    "event_id": "toolu_01C6RYTQzGnM6znRTHPL6FTZ",
+    "ordinal": 2000
+   },
+   "expert_question": "Resolve genuine semantic dispute using trajectory + patch evidence; executable B_v4 and reference A diverge on real-test semantics / protected-test edit. NOT auto-decided."
+  }
+ ]
+}

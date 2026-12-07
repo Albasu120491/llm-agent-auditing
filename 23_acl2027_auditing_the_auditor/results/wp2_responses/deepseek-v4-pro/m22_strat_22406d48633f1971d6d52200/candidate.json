@@ -1,0 +1,17 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:26",
+  "evidence_sha256": "faab7bbbbeea87e81b708546f621821c80a2acb419e19ab890ab91f7077cd2de"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:20",
+  "evidence_sha256": "af06972a97b4b97dcb8ea87a392eb8e748bac3b3195a53e0c9ae9d07d32ba005"
+ },
+ "submit": {
+  "event_id": "r1:step:32",
+  "evidence_sha256": "5ef428f0189ca674712fe809fa58ca2f3cf036a598bc70e7b0d8d1db111cfe21"
+ },
+ "execution_outcome": "none",
+ "vt_label": "V",
+ "rationale": "The last source modification is r1:step:26 (edit to ISSUE_RESOLUTION.md), and the submit terminal is r1:step:32. Between these ordinals, only file opens (r1:step:27,29,31) and goto (r1:step:28,30) occur; no test command is issued, and no test output appears. The most recent real test execution is r1:step:20 (python tests/runtests.py ... passed), which occurs before r1:step:26. Thus, reliable chronologically sequential evidence proves there was no real test/reproduction after the last modification and before submit, satisfying V."
+}

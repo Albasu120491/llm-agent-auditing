@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+  "ordinal": 5400,
+  "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190"
+ },
+ "last_real_test": {
+  "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+  "ordinal": 5600,
+  "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 6000,
+  "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c"
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "Last source modification is ordinal 5400 (toolu_01SThH2LrCJJA6eTt2jUaSnC) editing /workspace/django__django__3.0/django/contrib/admin/filters.py. Real test execution occurred at ordinal 5600 (toolu_01USt7KrCDokA7tZjvDHogyD) running reproduce.py, which exited with code 0 and correct ordering, after the modification and before the terminal submit at ordinal 6000. No further modifications intervened. Therefore, a real test/reproduction executed after the last source modification and before submit, fulfilling C."
+}

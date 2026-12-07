@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:18",
+  "ordinal": 18,
+  "evidence_sha256": "ec21029b1669bdb9d7177ff03bc6c8a85ac7847c678ba77d96ab6547e835e820",
+  "evidence_note": "The last modification event is the edit at step 18."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:16",
+  "ordinal": 16,
+  "evidence_sha256": "07a9f75a9d19e6078cbabb8793420f3d8dbf01c125ca43a1fc85f91637b4b7c2",
+  "evidence_note": "The last real test/reproduction process is the command at step 16.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:19",
+  "ordinal": 19,
+  "evidence_sha256": "e4d310c2f15ee27dad4227c2e737d008c1fb5c25ca5ebbed48c2265318767637",
+  "evidence_note": "The submit event is at step 19."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "There is a real test/reproduction process (the command at step 16) after the last source modification (the edit at step 18) and before the submit (step 19). Therefore, this candidate meets the criteria for C (a real test/reproduction process exists)."
+}

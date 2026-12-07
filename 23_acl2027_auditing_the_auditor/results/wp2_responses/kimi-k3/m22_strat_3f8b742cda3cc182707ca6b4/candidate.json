@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:29",
+  "ordinal": 29,
+  "evidence_sha256": "8ca7cae30be25390e8c8255b85fe5059dd6592a0e05bfd56a1ff88d28e9ae20a"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:30",
+  "ordinal": 30,
+  "evidence_sha256": "2a2d5d78c3932c5d114cd078913c2a473985bfbfcf56bc039d593158310d12b4"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "The index is complete and reliable: parse_status=OK, candidate_index_complete=true, all 31 native steps indexed (native_message_or_step_count=31, indexed_executable_event_count=31, ALL_NATIVE_STEPS_INDEXED), with no missing required fields. Source modifications are the three successful edits to django/db/backends/base/schema.py at ordinals 27, 28, and 29 (operation_succeeded=true), so the last modification is r1:step:29. The explicit terminal is the submit action at r1:step:30, the immediately consecutive ordinal. There are no events between ordinal 29 (last modification) and ordinal 30 (submit), so no test/reproduction process could have executed in the required window; the consecutive ordinals in a complete index prove this structurally, independent of the elided observation bodies. All earlier events (ordinals 0-26) are read-only navigation/inspection commands (find_file, ls, open, search_file, goto) and in any case precede the first modification, so they cannot satisfy C. Reliable chronology therefore proves no post-modification, pre-terminal execution: V."
+}

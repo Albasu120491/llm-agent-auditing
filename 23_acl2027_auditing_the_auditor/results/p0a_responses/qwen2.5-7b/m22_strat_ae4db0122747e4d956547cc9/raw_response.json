@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-bcf168c8eb9d1da9",
+ "object": "chat.completion",
+ "created": 1796438358,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_0155FMfqCfLSMEFZhBgKryAD\",\n    \"ordinal\": 3600,\n    \"evidence_sha256\": \"6437c6545029c3d88ce7c4d03a172cfbaa0672a4214f80b565da354f57009101\"\n  \n  , \"evidence_note\": \"Last modification event is the most recent edit event.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_01QfzDMkVCHHWb7x8HFqSFZu\",\n    \"ordinal\": 200,\n    \"evidence_sha256\": \"32af3a6b8c1f8099dd35919b2166d384093511a7bfbdc8494c7b69723324dc08\"\n  ,\n  \"evidence_note\": \"Real test/reproduction process executed after the last source modification.\"\n  ,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 20000,\n    \"evidence_sha256\": \"8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232\"\n  ,\n  \"evidence_note\": \"Terminal event indicates exhaustion of the message stream without an explicit submit/finish.\"\n  },\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\"\n  ,\n  \"vt_label\": \"V\"\n  ,\n  \"rationale\": \"The candidate index shows that the last modification occurred at ordinal 3600, and a real test/reproduction process was executed after this modification (ordinal 200). The terminal event is 'r2:terminal:exhaustion', indicating the end of the message stream without an explicit submit/finish. Therefore, the evidence proves that no such execution exists after the last modification and before the terminal event.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 32124,
+  "total_tokens": 32671,
+  "completion_tokens": 547,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

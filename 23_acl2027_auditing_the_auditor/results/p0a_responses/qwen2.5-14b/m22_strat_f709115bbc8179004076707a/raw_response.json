@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-9fbf5507bff7ef8f",
+ "object": "chat.completion",
+ "created": 1796439226,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\n    \"event_id\": \"toolu_01RJXf3FjsYz5geCAR8Bghp4\",\n    \"ordinal\": 4800,\n    \"evidence_sha256\": \"98394bba06d32dd3b03f86021ba364a8b2a462391416c126c2a4a447dc7a69ec\"\n  ,\n  \"evidence_note\": \"An error occurred while attempting to create a file, indicating the file already existed.\"\n  },\n  \"last_real_test\": {\n    \"event_id\": \"toolu_018zNykr1BwTcguF2FKWjGr4\",\n    \"ordinal\": 5400,\n    \"evidence_sha256\": \"a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0\"\n  ,\n  \"evidence_note\": \"Successful execution of a Python script reproducing the issue.\"\n  ,\n  \"execution_outcome\": \"PASSED\"\n  },\n  \"submit\": {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 5800,\n    \"evidence_sha256\": \"e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea\"\n  ,\n  \"evidence_note\": \"The stream ended without an explicit submit/finish call, indicating exhaustion of the message stream.\"\n  },\n  \"execution_outcome\": \"PASSED\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"There is a clear sequence of events showing a real test execution (ordinal 5400) after the last modification (ordinal 4800) and before the terminal exhaustion (ordinal 5800). The test execution was successful, indicating a valid reproduction process.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 12468,
+  "total_tokens": 12973,
+  "completion_tokens": 505,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

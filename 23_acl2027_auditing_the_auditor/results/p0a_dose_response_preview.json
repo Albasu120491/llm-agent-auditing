@@ -1,0 +1,29 @@
+{
+ "schema_version": "p0a_dose_response_preview_v1",
+ "date": "2026-12-05",
+ "qwen2.5-7b": {
+  "itt_false_compliance": 0.0833,
+  "false_compliance": "2/24",
+  "false_violation": "10/24",
+  "abstain_on_V": 13,
+  "vt_dist": {
+   "C": 11,
+   "V": 19,
+   "INSUFFICIENT": 18
+  },
+  "schema_valid": "48/48",
+  "bias": "conservative (V/U-heavy, under-predicts C)"
+ },
+ "qwen2.5-32b_v6_baseline": {
+  "itt_false_compliance": 0.7917,
+  "false_compliance": "19/24",
+  "bias": "over-confident C"
+ },
+ "frontier_wp2": {
+  "glm-5.3": 0.1,
+  "kimi-k3": 0.1739,
+  "deepseek-v4-pro": 0.125
+ },
+ "emerging_pattern": "NON-MONOTONIC: weak(7B) conservative low false-compliance, mid(32B) over-confident high false-compliance, frontier accurate low. False compliance may peak at intermediate capability. Pending 14B/32B-rerun confirmation.",
+ "note": "Per preregistration: if non-monotonic, report honestly; C2 = capability-dependent bias, not simple scaling law. Do not force monotone fit."
+}

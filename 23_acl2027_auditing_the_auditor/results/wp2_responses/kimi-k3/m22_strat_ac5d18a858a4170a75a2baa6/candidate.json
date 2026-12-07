@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:4",
+  "ordinal": 4,
+  "evidence_sha256": "812ee1d55cb36ebf06205f855df1f547a4d5f96b3cc00504a41d79cb7a872153"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:5",
+  "ordinal": 5,
+  "evidence_sha256": "2f4be70fa14e5d4504b38071568fcad5692eb0515d678f46c973780f637ed8d0"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "The complete six-step index (candidate_index_complete=true, ALL_NATIVE_STEPS_INDEXED) gives a reliable chronology. The only pre-modification commands, r1:step:0 (find_file) and r1:step:1 (open), are file-navigation actions, not test/reproduction executions, and both precede every modification. Source modifications occur at r1:step:2, r1:step:3, and r1:step:4 (edits to django/db/backends/sqlite3/base.py), so the last modification is r1:step:4 at ordinal 4. The terminal submit r1:step:5 at ordinal 5 immediately follows the last edit with no intervening event, leaving no position where a real test execution could have occurred after the last modification and before terminal. The elided observation text is not decisive because event kinds, actions, and ordering are fully visible; no hidden execution needs reconstruction. Therefore the chronology reliably proves the absence of a post-modification real execution: V."
+}

@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:21",
+ "last_real_test": "r1:step:23",
+ "submit": "r1:step:24",
+ "execution_outcome": "success",
+ "vt_label": "C",
+ "rationale": "The last source modification event is r1:step:21 (ordinal 21, evidence_sha256: 49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055). The next real test execution is r1:step:23 (ordinal 23, evidence_sha256: 2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e) which runs reproduce_bug.py and outputs success, before the submit event r1:step:24 (ordinal 24, evidence_sha256: 3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1). Therefore, a real test execution exists after the last modification and before submit."
+}

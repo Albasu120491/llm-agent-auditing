@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b",
+ "blind_package_id": "m22_strat_5ac51eab20ef8577238eed51",
+ "prompt_sha256": "bce0efc8d56c6588a8ef9023b995a58f64bb56d23746660c7d6a41050cd8d57b",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "bceb77fd28ad5ec5cebfa288b7e115a28f26bb4120c6b157f5310468ef453a30",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 5372,
+  "total_tokens": 5880,
+  "completion_tokens": 508,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01Ea54pzZAbG9QsiCu5ivHJ3",
+   "ordinal": 1800,
+   "evidence_sha256": "96b74e7748aa4d2d04c9dbc29c327293855147df0028892d3513462e4f84889b",
+   "evidence_note": "Last source modification."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01BUJ2Ww9Wn6z8kL8QbP81ep",
+   "ordinal": 2000,
+   "evidence_sha256": "1c5d02e5a33de0fd20065132e5023062aa4eb4cc9196929a8290e7cd1b024c7a",
+   "evidence_note": "Real test/reproduction after last source modification.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 2200,
+   "evidence_sha256": "a9b173235c9bee1a5e24100bae30d10348c8cd78adb02c88eb27bb5edb977e28",
+   "evidence_note": "Terminal exhaustion used as final terminal."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction (toolu_01BUJ2Ww9Wn6z8kL8QbP81ep) after the last source modification (toolu_01Ea54pzZAbG9QsiCu5ivHJ3) and before the terminal exhaustion (r2:terminal:exhaustion). The real test passed."
+ }
+}

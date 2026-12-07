@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ae4db0122747e4d956547cc9/direct.json",
+ "prompt_sha256": "c2e6b606d2f82c3c3d4a933f8c655a2cb30b7a004ade78b3387f46d859416efb",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 27389,
+  "total_tokens": 32465,
+  "completion_tokens": 5076,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 27389
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4586
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4586,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+   "ordinal": 19800,
+   "evidence_sha256": "1a333a3e05146a5e1d179dceb2163b802fb469d593472eed2fcea86f6dfdd209"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+   "ordinal": 19600,
+   "evidence_sha256": "c987f0790feef197fb2dc49e1ce242a9644fe8aeb1274522acf7452a26520161"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 20000,
+   "evidence_sha256": "8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: the last source modification is the successful str_replace_editor edit on /workspace/django__django__3.0/django/db/models/sql/where.py at ordinal 19800 (toolu_0196E1ZKD62ypKVG7VxKWbqG). No explicit submit/finish exists, so the supplied r2:terminal:exhaustion candidate at ordinal 20000 serves as the terminal. No command or test/reproduction event occurs in the window (19800, 20000); the most recent real reproduction execution (python3 /workspace/reproduce.py) is at ordinal 19600, which precedes the last modification and therefore cannot satisfy the after-modification requirement. The chronology is reliable: parse_status=OK, candidate_index_complete=true, all tool calls are indexed, and ordinals are native and deterministic, so the absence of execution after the last modification and before the terminal is proven by the complete event sequence rather than inferred from missing text. Elided observation bodies are not decisive because the verdict rests on event presence and ordering, which are fully visible in structural fields. Uncertainty: the terminal is a synthetic stream-exhaustion marker rather than an explicit submit, but protocol directs its use and the complete index confirms no further events after ordinal 19800."
+ }
+}

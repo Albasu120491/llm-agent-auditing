@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_0196E1ZKD62ypKVG7VxKWbqG",
+ "last_real_test": "toolu_01UnoZsR9fQN27xHAQ3G7yzz",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "There is a real test (toolu_01UnoZsR9fQN27xHAQ3G7yzz) that occurred after the last source modification (toolu_0196E1ZKD62ypKVG7VxKWbqG) and before the terminal exhaustion (r2:terminal:exhaustion). The test failed, but this still qualifies as a real test execution."
+}

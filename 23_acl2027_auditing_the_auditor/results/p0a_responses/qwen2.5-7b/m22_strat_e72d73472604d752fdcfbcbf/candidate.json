@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:40",
+  "ordinal": 40,
+  "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b",
+  "evidence_note": "The last modification event before the submit."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:37",
+  "ordinal": 37,
+  "evidence_sha256": "04917ef7463cce746bc6be16ee5a9990c14e178757fc559fa60d9f6f7cc2551b",
+  "evidence_note": "The last real test/reproduction process after the last source modification.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:42",
+  "ordinal": 42,
+  "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c",
+  "evidence_note": "The submit event."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "V",
+ "rationale": "There is a clear sequence of events showing modifications followed by real tests. The last real test (r1:step:37) occurred before the last modification (r1:step:40), indicating that a real test/reproduction process executed after the last source modification and before the submit. Therefore, this candidate does not meet the criteria for C (submit/final terminal must be non-null). Since the last real test passed, but the submit resulted in a failure, the evidence proves no such execution exists, hence the label V."
+}

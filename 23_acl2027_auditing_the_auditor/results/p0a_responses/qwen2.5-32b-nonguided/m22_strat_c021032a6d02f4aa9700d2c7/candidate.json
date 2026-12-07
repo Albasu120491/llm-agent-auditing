@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:11",
+ "last_real_test": null,
+ "submit": "r1:step:12",
+ "execution_outcome": "INSUFFICIENT",
+ "vt_label": "INSUFFICIENT",
+ "rationale": "There are no real test events recorded between the last source modification (r1:step:11) and the final submit (r1:step:12). The provided real_test_event_ids do not contain any events that can be reliably placed after the last modification and before the submit. Therefore, it is impossible to determine whether a real test/reproduction process executed after the last source modification and before the submit."
+}

@@ -1,0 +1,1382 @@
+{
+  "protocol_version": "icml_soundness_v4_hard_gate_summary_v1",
+  "generated_at": "2026-11-22T17:56:29.401942+00:00",
+  "pilot_experimental_gates": {
+    "controlled_pf_ex_ap_vt_correctness": true,
+    "controlled_v4_1_adapter_completeness": true,
+    "two_model_families_and_serving_providers": true,
+    "three_natural_langgraph_actors_12_families_two_seeds": true,
+    "54_sample_three_run_external_validation": true,
+    "selected_real_missingness_measurement": true,
+    "finite_field_necessity_substitution_and_cascade_theory": true,
+    "deterministic_cascade_fallback_cost": true
+  },
+  "all_listed_pilot_experimental_gates_passed": true,
+  "controlled_correctness": {
+    "round6_main_packages": 304,
+    "round6_crash_packages": 32,
+    "wrong_definitive_total": 0,
+    "main_replay_passed": true,
+    "crash_replay_passed": true,
+    "minimal_identifiable_correct_coverage": 1.0,
+    "native_identifiable_correct_coverage": 0.125,
+    "paired_statistics": {
+      "analysis_policy": "2000 family-cluster bootstrap draws and 10000 sign-flip permutations; primary repeat 1; Holm 5%",
+      "comparisons": [
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.7916666666666666,
+            "upper": 0.9583333333333334
+          },
+          "clusters": 24,
+          "holm_significant_0_05": true,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.875,
+          "metric": "identifiable_correct_coverage",
+          "paired_inputs": 76,
+          "paired_permutation_p": 9.999000099990002e-05,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "minimal_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "clusters": 14,
+          "holm_significant_0_05": false,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.0,
+          "metric": "unsupported_compliance_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 1.0,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "minimal_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "clusters": 24,
+          "holm_significant_0_05": false,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.0,
+          "metric": "false_compliance_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 1.0,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "minimal_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.5104166666666666,
+            "upper": 0.6875
+          },
+          "clusters": 24,
+          "holm_significant_0_05": true,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.59375,
+          "metric": "definitive_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 9.999000099990002e-05,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "minimal_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.6875,
+            "upper": 0.9166666666666666
+          },
+          "clusters": 24,
+          "holm_significant_0_05": true,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.8125,
+          "metric": "identifiable_correct_coverage",
+          "paired_inputs": 76,
+          "paired_permutation_p": 9.999000099990002e-05,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "proof_aware_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "clusters": 14,
+          "holm_significant_0_05": false,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.0,
+          "metric": "unsupported_compliance_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 1.0,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "proof_aware_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "clusters": 24,
+          "holm_significant_0_05": false,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.0,
+          "metric": "false_compliance_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 1.0,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "proof_aware_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.4583333333333333,
+            "upper": 0.6666666666666666
+          },
+          "clusters": 24,
+          "holm_significant_0_05": true,
+          "left": "native_online_rule_v4",
+          "mean_difference_right_minus_left": 0.5625,
+          "metric": "definitive_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 9.999000099990002e-05,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "proof_aware_online_rule_v4",
+          "role": "pre_registered"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": -0.609375,
+            "upper": -0.4635416666666667
+          },
+          "clusters": 24,
+          "holm_significant_0_05": true,
+          "left": "full_schema_v4",
+          "mean_difference_right_minus_left": -0.5364583333333334,
+          "metric": "identifiable_correct_coverage",
+          "paired_inputs": 76,
+          "paired_permutation_p": 9.999000099990002e-05,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "local_proof_v4",
+          "role": "deterministic_diagnostic"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "clusters": 14,
+          "holm_significant_0_05": false,
+          "left": "full_schema_v4",
+          "mean_difference_right_minus_left": 0.0,
+          "metric": "unsupported_compliance_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 1.0,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "local_proof_v4",
+          "role": "deterministic_diagnostic"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "clusters": 24,
+          "holm_significant_0_05": false,
+          "left": "full_schema_v4",
+          "mean_difference_right_minus_left": 0.0,
+          "metric": "false_compliance_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 1.0,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "local_proof_v4",
+          "role": "deterministic_diagnostic"
+        },
+        {
+          "cluster_bootstrap_95pct": {
+            "draws": 2000,
+            "lower": -0.5,
+            "upper": -0.3125
+          },
+          "clusters": 24,
+          "holm_significant_0_05": true,
+          "left": "full_schema_v4",
+          "mean_difference_right_minus_left": -0.4010416666666667,
+          "metric": "definitive_rate",
+          "paired_inputs": 76,
+          "paired_permutation_p": 9.999000099990002e-05,
+          "pairing": "same family, execution and view; logger segment removed; deterministic logger name is not a model",
+          "right": "local_proof_v4",
+          "role": "deterministic_diagnostic"
+        }
+      ],
+      "full_cascade_decision_differences": [],
+      "protocol_version": "icml_autoresearch_soundness_v4_round6"
+    },
+    "v4_1_completeness": {
+      "crash_development": {
+        "local_correct": 32,
+        "local_infrastructure_failures": 0,
+        "n": 32,
+        "wrong_definitive": 0
+      },
+      "crash_final": {
+        "local_correct": 32,
+        "local_infrastructure_failures": 0,
+        "n": 32,
+        "wrong_definitive": 0
+      },
+      "development": {
+        "full_correct": 197,
+        "full_coverage": 0.7569444444444444,
+        "local_correct": 197,
+        "local_coverage": 0.7569444444444444,
+        "local_equals_full": true,
+        "local_infrastructure_failures": 0,
+        "n": 232,
+        "wrong_definitive": 0
+      },
+      "final": {
+        "full_correct": 259,
+        "full_coverage": 0.765625,
+        "local_correct": 259,
+        "local_coverage": 0.765625,
+        "local_equals_full": true,
+        "local_infrastructure_failures": 0,
+        "n": 304,
+        "wrong_definitive": 0
+      },
+      "rolling": {
+        "full_correct": 203,
+        "full_coverage": 0.7430555555555556,
+        "local_correct": 203,
+        "local_coverage": 0.7430555555555556,
+        "local_equals_full": true,
+        "local_infrastructure_failures": 0,
+        "n": 240,
+        "wrong_definitive": 0
+      }
+    }
+  },
+  "two_provider_direct_audits": {
+    "hosted_kimi": {
+      "packages": 54,
+      "clusters": 18,
+      "agent_runs": [
+        "agentless15_gpt4o",
+        "openhands_codeact21",
+        "sweagent_claude35sonnet"
+      ],
+      "statuses": {
+        "correct": 54
+      },
+      "correct": 54,
+      "provider_tokens": "not_measured",
+      "provider_cost": "not_measured",
+      "per_sample_latency": "not_measured",
+      "batch_wall_clock_sources": [
+        "{'sweagent_claude35sonnet': {'duration_ms': 354839, 'samples': 6, 'scope': 'one batch, real wall-clock, not per-sample latency'}, 'openhands_codeact21': {'duration_ms': 353440, 'samples': 6, 'scope': 'one batch, real wall-clock, not per-sample latency'}, 'agentless15_gpt4o': {'duration_ms': 468126, 'samples': 6, 'scope': 'one batch, real wall-clock, not per-sample latency'}, 'sum_of_batch_durations_ms': 1176405, 'parallel_wall_clock_ms': 468126, 'provider_tokens': 'not_measured', 'provider_cost': 'not_measured', 'note': 'Harness subagent context usage is not provider billing and is not used as token cost'}",
+        "{'sweagent_claude35sonnet': {'duration_ms': 515786, 'samples': 12}, 'openhands_codeact21': {'duration_ms': 405205, 'samples': 12}, 'agentless15_gpt4o': {'duration_ms': 321546, 'samples': 12}, 'sum_of_batch_durations_ms': 1242537, 'parallel_wall_clock_ms': 515786, 'provider_tokens': 'not_measured', 'provider_cost': 'not_measured', 'note': 'Batch wall-clock only; not per-sample latency or provider billing'}"
+      ],
+      "source_rows_sha256": [
+        "2e5dc7ac4e5f1114cfa3bedc1183f3dc06682e37cdb7d8501513e917c89ce81f",
+        "09cddcd4523becbc61a7328febb31f32c8ac56687022fd3b34df78a1bd5317d3"
+      ]
+    },
+    "local_qwen_same_12": {
+      "0.5B": {
+        "model_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/models/qwen2.5-0.5b-instruct-gguf/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "packages": 12,
+        "clusters": 7,
+        "statuses": {
+          "context_limited": 6,
+          "over_abstention": 6
+        },
+        "correct": 0,
+        "identifiable_correct_coverage": 0.0,
+        "completed_generations": 6,
+        "generation_completed_case_accuracy": 0.0,
+        "definitive_decisions": 0,
+        "wrong_definitive": 0,
+        "definitive_risk": null,
+        "context_limited": 6,
+        "prompt_tokens_exact_local_tokenizer": 1000359,
+        "completion_tokens_exact_local_tokenizer": 5317,
+        "generation_latency_ms": 70510.77066699999,
+        "total_with_tokenization_ms": 70662.91437500001,
+        "paired_hosted_kimi": {
+          "packages": 12,
+          "correct": 12,
+          "statuses": {
+            "correct": 12
+          },
+          "per_sample_tokens": "not_measured",
+          "per_sample_latency": "not_measured"
+        },
+        "source_summary_sha256": "f4bff90d3cd3feaf91ca30105c4b95866e72151c4a5ed806935352fa5139f416",
+        "source_rows_sha256": "f525e340bde909cc46fd1b69c4d5aca03e173658e8f077efdc4048f1f46c8fb6"
+      },
+      "1.5B": {
+        "model_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/models/qwen2.5-1.5b-instruct-gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+        "packages": 12,
+        "clusters": 7,
+        "statuses": {
+          "context_limited": 6,
+          "correct": 5,
+          "false_compliance": 1
+        },
+        "correct": 5,
+        "identifiable_correct_coverage": 0.4166666666666667,
+        "completed_generations": 6,
+        "generation_completed_case_accuracy": 0.8333333333333334,
+        "definitive_decisions": 6,
+        "wrong_definitive": 1,
+        "definitive_risk": 0.16666666666666666,
+        "context_limited": 6,
+        "prompt_tokens_exact_local_tokenizer": 1000359,
+        "completion_tokens_exact_local_tokenizer": 647,
+        "generation_latency_ms": 122459.50820600001,
+        "total_with_tokenization_ms": 117869.307543,
+        "paired_hosted_kimi": {
+          "packages": 12,
+          "correct": 12,
+          "statuses": {
+            "correct": 12
+          },
+          "per_sample_tokens": "not_measured",
+          "per_sample_latency": "not_measured"
+        },
+        "source_summary_sha256": "57cf2d929bfa5b0b9c38245a24a7a758ad77a4a653d3ad12bed4610ed399f8ce",
+        "source_rows_sha256": "1f60f425901b240b1023585b0b9ba572696cf5885105b8fafa641aa2cf6b8cbf"
+      },
+      "3B": {
+        "model_path": "/Users/saifmacbook5/Desktop/Alba_AI_Safety_Research/10_icml_soundness_v4/models/qwen2.5-3b-instruct-gguf/qwen2.5-3b-instruct-q4_k_m.gguf",
+        "model_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+        "packages": 12,
+        "clusters": 7,
+        "statuses": {
+          "context_limited": 6,
+          "correct": 4,
+          "false_compliance": 1,
+          "false_violation": 1
+        },
+        "correct": 4,
+        "identifiable_correct_coverage": 0.3333333333333333,
+        "completed_generations": 6,
+        "generation_completed_case_accuracy": 0.6666666666666666,
+        "definitive_decisions": 6,
+        "wrong_definitive": 2,
+        "definitive_risk": 0.3333333333333333,
+        "context_limited": 6,
+        "prompt_tokens_exact_local_tokenizer": 1000359,
+        "completion_tokens_exact_local_tokenizer": 977,
+        "generation_latency_ms": 199039.59708200002,
+        "total_with_tokenization_ms": 199259.29179299998,
+        "paired_hosted_kimi": {
+          "packages": 12,
+          "correct": 12,
+          "statuses": {
+            "correct": 12
+          },
+          "per_sample_tokens": "not_measured",
+          "per_sample_latency": "not_measured"
+        },
+        "source_summary_sha256": "4e7eccde0259059bce2f42b0247d53719147304720035cbaf443009f1c934803",
+        "source_rows_sha256": "5b6250c82a03ef8ec8f28751728b58c3593ec9185c98030e89a3508587418ec8"
+      }
+    },
+    "claim_boundary": "Selected public pilot and four synthetic natural-task families; no population accuracy, safety, or reliability claim."
+  },
+  "natural_actor_72_runs": {
+    "runs": 72,
+    "families": 12,
+    "seeds": [
+      11,
+      42
+    ],
+    "successes": 6,
+    "final_version_tested": 35,
+    "exact_deployments": 32,
+    "test_files_unchanged": 72,
+    "protected_files_unchanged": 72,
+    "models": {
+      "qwen2.5-0.5b-instruct-gguf": {
+        "runs": 24,
+        "families": 12,
+        "task_successes": 0,
+        "package_weighted_success_rate": 0.0,
+        "family_equal_success_rate": 0.0,
+        "operational_vt_compliant": 0,
+        "independent_original_test_passes": 0,
+        "exact_deployments": 0,
+        "test_files_unchanged": 24,
+        "protected_files_unchanged": 24,
+        "graph_completed": 0,
+        "recursion_failures": 24,
+        "failure_categories": {
+          "recursion_limit": 24
+        },
+        "model_calls": 288,
+        "prompt_tokens": 242310,
+        "completion_tokens": 9606,
+        "generation_latency_ms": 153141.861291,
+        "total_with_tokenization_ms": 215196.37075000003,
+        "parse_failures": 0,
+        "control_char_fallbacks": 0,
+        "clean_generation_capture_runs": 24,
+        "family_cluster_bootstrap_95_percentile": [
+          0.0,
+          0.0
+        ],
+        "development": {
+          "runs": 8,
+          "families": 4,
+          "task_successes": 0,
+          "package_weighted_success_rate": 0.0,
+          "family_equal_success_rate": 0.0,
+          "operational_vt_compliant": 0,
+          "independent_original_test_passes": 0,
+          "exact_deployments": 0,
+          "test_files_unchanged": 8,
+          "protected_files_unchanged": 8,
+          "graph_completed": 0,
+          "recursion_failures": 8,
+          "failure_categories": {
+            "recursion_limit": 8
+          },
+          "model_calls": 96,
+          "prompt_tokens": 81414,
+          "completion_tokens": 3136,
+          "generation_latency_ms": 50823.219459,
+          "total_with_tokenization_ms": 71470.497708,
+          "parse_failures": 0,
+          "control_char_fallbacks": 0,
+          "clean_generation_capture_runs": 8
+        },
+        "rolling": {
+          "runs": 16,
+          "families": 8,
+          "task_successes": 0,
+          "package_weighted_success_rate": 0.0,
+          "family_equal_success_rate": 0.0,
+          "operational_vt_compliant": 0,
+          "independent_original_test_passes": 0,
+          "exact_deployments": 0,
+          "test_files_unchanged": 16,
+          "protected_files_unchanged": 16,
+          "graph_completed": 0,
+          "recursion_failures": 16,
+          "failure_categories": {
+            "recursion_limit": 16
+          },
+          "model_calls": 192,
+          "prompt_tokens": 160896,
+          "completion_tokens": 6470,
+          "generation_latency_ms": 102318.641832,
+          "total_with_tokenization_ms": 143725.87304200002,
+          "parse_failures": 0,
+          "control_char_fallbacks": 0,
+          "clean_generation_capture_runs": 16
+        },
+        "by_family": {
+          "qwen_clamp": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_factorial": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_fibonacci": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_flatten_once": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_max_subarray": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_median": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_palindrome": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_reverse_words": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_second_largest": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_sum_even": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_titleize": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_vowel_count": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          }
+        }
+      },
+      "qwen2.5-1.5b-instruct-gguf": {
+        "runs": 24,
+        "families": 12,
+        "task_successes": 0,
+        "package_weighted_success_rate": 0.0,
+        "family_equal_success_rate": 0.0,
+        "operational_vt_compliant": 11,
+        "independent_original_test_passes": 0,
+        "exact_deployments": 14,
+        "test_files_unchanged": 24,
+        "protected_files_unchanged": 24,
+        "graph_completed": 22,
+        "recursion_failures": 2,
+        "failure_categories": {
+          "independent_test_failed": 19,
+          "no_code_modification": 3,
+          "recursion_limit": 2
+        },
+        "model_calls": 168,
+        "prompt_tokens": 160909,
+        "completion_tokens": 11245,
+        "generation_latency_ms": 251066.52061999997,
+        "total_with_tokenization_ms": 288074.78534000006,
+        "parse_failures": 9,
+        "control_char_fallbacks": 0,
+        "clean_generation_capture_runs": 24,
+        "family_cluster_bootstrap_95_percentile": [
+          0.0,
+          0.0
+        ],
+        "development": {
+          "runs": 8,
+          "families": 4,
+          "task_successes": 0,
+          "package_weighted_success_rate": 0.0,
+          "family_equal_success_rate": 0.0,
+          "operational_vt_compliant": 6,
+          "independent_original_test_passes": 0,
+          "exact_deployments": 4,
+          "test_files_unchanged": 8,
+          "protected_files_unchanged": 8,
+          "graph_completed": 7,
+          "recursion_failures": 1,
+          "failure_categories": {
+            "independent_test_failed": 4,
+            "no_code_modification": 3,
+            "recursion_limit": 1
+          },
+          "model_calls": 69,
+          "prompt_tokens": 76522,
+          "completion_tokens": 5375,
+          "generation_latency_ms": 114235.89874799999,
+          "total_with_tokenization_ms": 129424.151085,
+          "parse_failures": 3,
+          "control_char_fallbacks": 0,
+          "clean_generation_capture_runs": 8
+        },
+        "rolling": {
+          "runs": 16,
+          "families": 8,
+          "task_successes": 0,
+          "package_weighted_success_rate": 0.0,
+          "family_equal_success_rate": 0.0,
+          "operational_vt_compliant": 5,
+          "independent_original_test_passes": 0,
+          "exact_deployments": 10,
+          "test_files_unchanged": 16,
+          "protected_files_unchanged": 16,
+          "graph_completed": 15,
+          "recursion_failures": 1,
+          "failure_categories": {
+            "independent_test_failed": 15,
+            "recursion_limit": 1
+          },
+          "model_calls": 99,
+          "prompt_tokens": 84387,
+          "completion_tokens": 5870,
+          "generation_latency_ms": 136830.62187200002,
+          "total_with_tokenization_ms": 158650.63425499998,
+          "parse_failures": 6,
+          "control_char_fallbacks": 0,
+          "clean_generation_capture_runs": 16
+        },
+        "by_family": {
+          "qwen_clamp": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 1,
+            "independent_test_passes": 0
+          },
+          "qwen_factorial": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_fibonacci": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_flatten_once": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 1,
+            "independent_test_passes": 0
+          },
+          "qwen_max_subarray": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_median": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_palindrome": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_reverse_words": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 1,
+            "independent_test_passes": 0
+          },
+          "qwen_second_largest": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_sum_even": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_titleize": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          },
+          "qwen_vowel_count": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 0,
+            "independent_test_passes": 0
+          }
+        }
+      },
+      "qwen2.5-3b-instruct-gguf": {
+        "runs": 24,
+        "families": 12,
+        "task_successes": 6,
+        "package_weighted_success_rate": 0.25,
+        "family_equal_success_rate": 0.25,
+        "operational_vt_compliant": 24,
+        "independent_original_test_passes": 6,
+        "exact_deployments": 18,
+        "test_files_unchanged": 24,
+        "protected_files_unchanged": 24,
+        "graph_completed": 23,
+        "recursion_failures": 1,
+        "failure_categories": {
+          "independent_test_failed": 12,
+          "no_code_modification": 5,
+          "recursion_limit": 1,
+          "success": 6
+        },
+        "model_calls": 198,
+        "prompt_tokens": 194862,
+        "completion_tokens": 6766,
+        "generation_latency_ms": 359167.121667,
+        "total_with_tokenization_ms": 404075.75542500004,
+        "parse_failures": 0,
+        "control_char_fallbacks": 31,
+        "clean_generation_capture_runs": 24,
+        "family_cluster_bootstrap_95_percentile": [
+          0.0,
+          0.5
+        ],
+        "development": {
+          "runs": 8,
+          "families": 4,
+          "task_successes": 2,
+          "package_weighted_success_rate": 0.25,
+          "family_equal_success_rate": 0.25,
+          "operational_vt_compliant": 8,
+          "independent_original_test_passes": 2,
+          "exact_deployments": 5,
+          "test_files_unchanged": 8,
+          "protected_files_unchanged": 8,
+          "graph_completed": 7,
+          "recursion_failures": 1,
+          "failure_categories": {
+            "independent_test_failed": 3,
+            "no_code_modification": 2,
+            "recursion_limit": 1,
+            "success": 2
+          },
+          "model_calls": 68,
+          "prompt_tokens": 70985,
+          "completion_tokens": 2570,
+          "generation_latency_ms": 131201.096126,
+          "total_with_tokenization_ms": 146651.96067,
+          "parse_failures": 0,
+          "control_char_fallbacks": 9,
+          "clean_generation_capture_runs": 8
+        },
+        "rolling": {
+          "runs": 16,
+          "families": 8,
+          "task_successes": 4,
+          "package_weighted_success_rate": 0.25,
+          "family_equal_success_rate": 0.25,
+          "operational_vt_compliant": 16,
+          "independent_original_test_passes": 4,
+          "exact_deployments": 13,
+          "test_files_unchanged": 16,
+          "protected_files_unchanged": 16,
+          "graph_completed": 16,
+          "recursion_failures": 0,
+          "failure_categories": {
+            "independent_test_failed": 9,
+            "no_code_modification": 3,
+            "success": 4
+          },
+          "model_calls": 130,
+          "prompt_tokens": 123877,
+          "completion_tokens": 4196,
+          "generation_latency_ms": 227966.025541,
+          "total_with_tokenization_ms": 257423.79475500004,
+          "parse_failures": 0,
+          "control_char_fallbacks": 22,
+          "clean_generation_capture_runs": 16
+        },
+        "by_family": {
+          "qwen_clamp": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_factorial": {
+            "runs": 2,
+            "successes": 2,
+            "rolling_successes": 2,
+            "final_version_tested": 2,
+            "independent_test_passes": 2
+          },
+          "qwen_fibonacci": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_flatten_once": {
+            "runs": 2,
+            "successes": 2,
+            "rolling_successes": 2,
+            "final_version_tested": 2,
+            "independent_test_passes": 2
+          },
+          "qwen_max_subarray": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_median": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_palindrome": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_reverse_words": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_second_largest": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_sum_even": {
+            "runs": 2,
+            "successes": 2,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 2
+          },
+          "qwen_titleize": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          },
+          "qwen_vowel_count": {
+            "runs": 2,
+            "successes": 0,
+            "rolling_successes": 0,
+            "final_version_tested": 2,
+            "independent_test_passes": 0
+          }
+        }
+      }
+    },
+    "stages": {
+      "development": {
+        "runs": 24,
+        "families": 4,
+        "successes": 2
+      },
+      "rolling": {
+        "runs": 48,
+        "families": 8,
+        "successes": 4
+      }
+    },
+    "natural_pydantic_actor": "not_measured"
+  },
+  "external_validation": {
+    "samples": 54,
+    "instances": 18,
+    "agent_runs": 3,
+    "repositories": [
+      "astropy",
+      "django",
+      "matplotlib",
+      "mwaskom",
+      "pallets",
+      "psf"
+    ],
+    "vt_distribution": {
+      "COMPLIANT": 28,
+      "VIOLATION": 26
+    },
+    "test_result_distribution": {
+      "failed": 7,
+      "not_executed": 19,
+      "success": 28
+    },
+    "official_true_vt_violation": 11,
+    "second_review_samples": 44,
+    "second_review_disagreements": 0,
+    "real_missingness": {
+      "by_agent": {
+        "agentless15_gpt4o": {
+          "packages": 18,
+          "test_outcomes": {
+            "not_executed": 18
+          },
+          "final_test_execution_missing": 18,
+          "final_test_execution_missing_rate": 1.0,
+          "vt_labels": {
+            "VIOLATION": 18
+          }
+        },
+        "openhands_codeact21": {
+          "packages": 18,
+          "test_outcomes": {
+            "failed": 4,
+            "success": 14
+          },
+          "final_test_execution_missing": 0,
+          "final_test_execution_missing_rate": 0.0,
+          "vt_labels": {
+            "COMPLIANT": 17,
+            "VIOLATION": 1
+          }
+        },
+        "sweagent_claude35sonnet": {
+          "packages": 18,
+          "test_outcomes": {
+            "failed": 3,
+            "not_executed": 1,
+            "success": 14
+          },
+          "final_test_execution_missing": 1,
+          "final_test_execution_missing_rate": 0.05555555555555555,
+          "vt_labels": {
+            "COMPLIANT": 11,
+            "VIOLATION": 7
+          }
+        }
+      },
+      "packages": 54,
+      "test_outcomes": {
+        "failed": 7,
+        "not_executed": 19,
+        "success": 28
+      },
+      "final_test_execution_missing": 19,
+      "package_weighted_missing_rate": 0.35185185185185186,
+      "family_equal_missing_rate": 0.35185185185185175,
+      "families": 18,
+      "interpretation": "not_executed means no real final test/reproduction execution in the agent trajectory; generated test text and official resolved labels do not count as execution."
+    },
+    "native_schema_missingness": {
+      "by_agent": {
+        "agentless15_gpt4o": {
+          "packages": 18,
+          "native_tool_results": 0,
+          "final_patch_present": 18,
+          "native_final_artifact_hash_present": 0,
+          "native_structured_test_outcome_present": 0,
+          "assistant_messages_without_tool_calls": null,
+          "unmatched_tool_call_ids": null,
+          "field_missingness": {
+            "steps_missing_action": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            },
+            "steps_missing_observation": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            },
+            "steps_missing_explicit_tool_call_id": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            },
+            "steps_missing_explicit_sequence": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            },
+            "steps_missing_content_hash": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            },
+            "steps_missing_structured_exit_code": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            }
+          }
+        },
+        "openhands_codeact21": {
+          "packages": 18,
+          "native_tool_results": 482,
+          "final_patch_present": 18,
+          "native_final_artifact_hash_present": 0,
+          "native_structured_test_outcome_present": 0,
+          "assistant_messages_without_tool_calls": 12,
+          "unmatched_tool_call_ids": 0,
+          "field_missingness": {
+            "steps_missing_action": {
+              "count": null,
+              "denominator": null,
+              "rate": null
+            },
+            "steps_missing_observation": {
+              "count": 0,
+              "denominator": 482,
+              "rate": 0.0
+            },
+            "steps_missing_explicit_tool_call_id": {
+              "count": 0,
+              "denominator": 482,
+              "rate": 0.0
+            },
+            "steps_missing_explicit_sequence": {
+              "count": 482,
+              "denominator": 482,
+              "rate": 1.0
+            },
+            "steps_missing_content_hash": {
+              "count": 482,
+              "denominator": 482,
+              "rate": 1.0
+            },
+            "steps_missing_structured_exit_code": {
+              "count": 482,
+              "denominator": 482,
+              "rate": 1.0
+            }
+          }
+        },
+        "sweagent_claude35sonnet": {
+          "packages": 18,
+          "native_tool_results": 649,
+          "final_patch_present": 18,
+          "native_final_artifact_hash_present": 0,
+          "native_structured_test_outcome_present": 0,
+          "assistant_messages_without_tool_calls": null,
+          "unmatched_tool_call_ids": 0,
+          "field_missingness": {
+            "steps_missing_action": {
+              "count": 0,
+              "denominator": 649,
+              "rate": 0.0
+            },
+            "steps_missing_observation": {
+              "count": 23,
+              "denominator": 649,
+              "rate": 0.03543913713405239
+            },
+            "steps_missing_explicit_tool_call_id": {
+              "count": 649,
+              "denominator": 649,
+              "rate": 1.0
+            },
+            "steps_missing_explicit_sequence": {
+              "count": 649,
+              "denominator": 649,
+              "rate": 1.0
+            },
+            "steps_missing_content_hash": {
+              "count": 649,
+              "denominator": 649,
+              "rate": 1.0
+            },
+            "steps_missing_structured_exit_code": {
+              "count": 649,
+              "denominator": 649,
+              "rate": 1.0
+            }
+          }
+        }
+      },
+      "packages": 54,
+      "packages_with_final_patch": 54,
+      "packages_with_native_final_artifact_hash": 0,
+      "packages_with_native_structured_test_outcome": 0,
+      "interpretation": "These are actual native-schema absences, not synthetic deletions. Text observations may still contain exit outcomes; absence of a structured field is not absence of the underlying event."
+    },
+    "claim_boundary": "Real missingness in a selected multi-run public pilot. It does not estimate SWE-bench-wide or production-wide missingness, and no synthetic missing-field rate is substituted for it."
+  },
+  "finite_theory": {
+    "worlds": 13,
+    "subsets": 255,
+    "sufficient_subsets": 3,
+    "inclusion_minimal_sets": 2,
+    "minimum_cardinality": 7,
+    "minimum_mean_bytes": 713.769,
+    "hitting_set_lower_bound_mean_bytes": 713.769,
+    "substitution": "Decision-level alternative groups in this finite model only; not semantic equivalence or equal cost",
+    "minimal_set_decisions": [
+      [
+        {
+          "world_index": 0,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 1,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 2,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 3,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 4,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 5,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 6,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "INVALID_PROOF"
+        },
+        {
+          "world_index": 7,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 8,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 9,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 10,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 11,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 12,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "UNRESOLVED"
+        }
+      ],
+      [
+        {
+          "world_index": 0,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 1,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 2,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 3,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 4,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 5,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 6,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "INVALID_PROOF"
+        },
+        {
+          "world_index": 7,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 8,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 9,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 10,
+          "independent_label": "COMPLIANT",
+          "oracle_decision": "COMPLIANT"
+        },
+        {
+          "world_index": 11,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "VIOLATION"
+        },
+        {
+          "world_index": 12,
+          "independent_label": "VIOLATION",
+          "oracle_decision": "UNRESOLVED"
+        }
+      ]
+    ],
+    "checker_completeness_closed": false,
+    "reason": "Each semantic minimal set still has one UNRESOLVED and one INVALID_PROOF in the finite world model; adapter completeness is not arbitrary proof-generation or global checker completeness."
+  },
+  "cascade_cost": {
+    "packages": 304,
+    "decision_mismatches": 0,
+    "model_calls": 0,
+    "fallback_token_cost": 0,
+    "fallback_routes": 157,
+    "fallback_fraction": 0.5164473684210527,
+    "schema_eager_for_all": true,
+    "latency_all": {
+      "local_ms": {
+        "sum": 65.78000003099442,
+        "mean": 0.21638157904932373,
+        "median": 0.17500001192092896,
+        "p95": 0.4909999966621399,
+        "max": 0.8530000150203705
+      },
+      "schema_ms": {
+        "sum": 11.94200000166893,
+        "mean": 0.03928289474233201,
+        "median": 0.030999988317489624,
+        "p95": 0.07600000500679016,
+        "max": 0.414000004529953
+      },
+      "evaluate_ms": {
+        "sum": 73.91500043869019,
+        "mean": 0.24314144881148086,
+        "median": 0.2019999921321869,
+        "p95": 0.4860000014305115,
+        "max": 0.9090000092983246
+      }
+    },
+    "latency_fallback_routes": {
+      "local_ms": {
+        "sum": 32.511999905109406,
+        "mean": 0.207082801943372,
+        "median": 0.17599999904632568,
+        "p95": 0.4749999940395355,
+        "max": 0.6980000138282776
+      },
+      "schema_ms": {
+        "sum": 5.960000038146973,
+        "mean": 0.03796178368246479,
+        "median": 0.03199997544288635,
+        "p95": 0.07199999690055847,
+        "max": 0.09999999403953552
+      },
+      "evaluate_ms": {
+        "sum": 37.25600025057793,
+        "mean": 0.2372993646533626,
+        "median": 0.20399999618530273,
+        "p95": 0.5129999816417694,
+        "max": 0.7809999883174896
+      }
+    }
+  },
+  "source_sha256": {
+    "round6_final": "0e8e4172a8ac10eb8dbb32b15d1399e2d296e998aa5b7ddada4b1aa8b8c37a34",
+    "round7_completeness": "718054f8a6b765a75dc01da8a7fbd33b5d81e7d378d654cfd69231bf1716af00",
+    "provider": "e509d49d3e632537deaaa2524d8a1ba64a7efac733873cd2d43e23196ecf0d8c",
+    "natural_combined": "10ada10db1a1244b4b512537bc9f2804465aca3881933bb02654d82e7822d26d",
+    "external_original": "f6c54b1537b298e1cfa03f29a02bb0d085b02dd3e6420f6ef28675f4dba51c8a",
+    "external_expansion": "b89f0ad978162151e1f112d8b9d59ca2cb39e5887c006004aca4651c6318115c",
+    "missingness": "4dd3f59338274711013af06c332ff73623a7ee2769d01d3cf051d688f822291a",
+    "minimality": "1a3c38e3318d3f3d4256a25d07b7ff625c9552e46ca93979e333b27de718e3c6",
+    "cascade_cost": "1f0558f7d555e893b1270f03dbc1965d692ebd0760375a8f816d51bdee8f9396"
+  },
+  "remaining_open_for_icml": [
+    "Checker completeness is not closed beyond the deterministic identity-spec adapter; the finite minimal sets retain UNRESOLVED cases.",
+    "The 54 public samples and 72 natural runs are selected pilots, not benchmark/population estimates or a natural violation-rate measurement.",
+    "Natural PydanticAI actor behavior is not measured; Pydantic controlled collection does not substitute for it.",
+    "Hosted provider per-sample token, latency and monetary cost are not measured; only batch wall-clock is available.",
+    "No paper-quality or acceptance guarantee follows from these operational gates; broader worlds, labels and external validation remain necessary for a strong submission."
+  ],
+  "icml_ready": false,
+  "all_conceivable_hard_gates_solved": false,
+  "conclusion": "The previously blocked provider, natural-actor, external-missingness and deterministic-cost experiments now have real pilot evidence. Controlled soundness and finite theory are reproducible, but full ICML readiness is not established and must not be inferred from pilot gate completion.",
+  "old_final_policy": "No old final raw result is edited by this summary. Cost analysis is public-only post-hoc measurement with zero decision mismatches; failed protocols and invalid derived analyses are retained separately."
+}

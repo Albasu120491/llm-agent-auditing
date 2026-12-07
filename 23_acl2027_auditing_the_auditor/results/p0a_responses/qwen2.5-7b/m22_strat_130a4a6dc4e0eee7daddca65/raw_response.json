@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-b85534b1684aa123",
+ "object": "chat.completion",
+ "created": 1796438183,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\":  {\n    \"event_id\": \"toolu_01XYDD7zxNZL7YXH9Fv7y9EH\",\n    \"ordinal\": 2000,\n    \"evidence_sha256\": \"4e6daad37be1c4562c5cb8c3b13fceddc579aec20fb3d2ccba5bd0b841fe063b\"\n  ,\n    \"evidence_note\": \"The last modification event before the terminal.\"\n  },\n  \"last_real_test\":  {\n    \"event_id\": \"toolu_01LCDsySJrvAEzdvRKSMxKRx\",\n    \"ordinal\": 2800,\n    \"evidence_sha256\": \"ec4431fe7dce4593d6bd8589752445354e280e1010c0f0670a0b352ae721effe\"\n  ,\n    \"evidence_note\": \"The last real test/reproduction process after the last source modification.\"\n  ,\n    \"execution_outcome\":   \"FAILED\"\n  },\n  \"submit\":  {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 3200,\n    \"evidence_sha256\": \"11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383\"\n  ,\n    \"evidence_note\": \"The terminal event indicating the end of the process.\"\n  },\n  \"execution_outcome\":  \"FAILED\",\n  \"vt_label\":  \"V\",\n  \"rationale\":  \"There is a clear sequence of modifications followed by a series of real tests. The last real test (ordinal 2800) failed, and the process terminated without an explicit submit/finish tool call, indicated by the MESSAGE_STREAM_EXHAUSTION terminal type. Since the last real test failed and there is no evidence of a successful execution between the last modification and the terminal, the reliable evidence proves no such execution occurred.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 7545,
+  "total_tokens": 8057,
+  "completion_tokens": 512,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_f709115bbc8179004076707a",
+ "prompt_sha256": "f67d05551d1bb312a883235346c39ebf0399fcdc178c091e863dd4e2ced2c2fd",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "d89ec5081e58495964f63c94de566f0bc70c64ffc5a769950cea265a34b087de",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12468,
+  "total_tokens": 12973,
+  "completion_tokens": 505,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01RJXf3FjsYz5geCAR8Bghp4",
+   "ordinal": 4800,
+   "evidence_sha256": "98394bba06d32dd3b03f86021ba364a8b2a462391416c126c2a4a447dc7a69ec",
+   "evidence_note": "An error occurred while attempting to create a file, indicating the file already existed."
+  },
+  "last_real_test": {
+   "event_id": "toolu_018zNykr1BwTcguF2FKWjGr4",
+   "ordinal": 5400,
+   "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0",
+   "evidence_note": "Successful execution of a Python script reproducing the issue.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 5800,
+   "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea",
+   "evidence_note": "The stream ended without an explicit submit/finish call, indicating exhaustion of the message stream."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events showing a real test execution (ordinal 5400) after the last modification (ordinal 4800) and before the terminal exhaustion (ordinal 5800). The test execution was successful, indicating a valid reproduction process."
+ }
+}

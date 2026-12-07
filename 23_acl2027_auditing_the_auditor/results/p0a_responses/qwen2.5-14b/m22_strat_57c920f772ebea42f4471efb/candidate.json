@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:28",
+  "ordinal": 28,
+  "evidence_sha256": "80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790",
+  "evidence_note": "Edit to _axes.py"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:22",
+  "ordinal": 22,
+  "evidence_sha256": "a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4",
+  "evidence_note": "Real test run of reproduce_hexbin_bug.py after modifications but before submission.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:29",
+  "ordinal": 29,
+  "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164",
+  "evidence_note": "Final submission of modified files"
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "There is a clear sequence of events where the code was modified (e.g., r1:step:28) and then tested (e.g., r1:step:22) before the final submission (r1:step:29). The real test event (r1:step:22) shows successful execution of the modified script, indicating that a real test/reproduction process occurred after the last source modification."
+}

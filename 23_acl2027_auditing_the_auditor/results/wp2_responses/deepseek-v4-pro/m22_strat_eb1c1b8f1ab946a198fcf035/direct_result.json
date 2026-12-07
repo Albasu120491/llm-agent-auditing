@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb1c1b8f1ab946a198fcf035/direct.json",
+ "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7833,
+  "total_tokens": 10922,
+  "completion_tokens": 3089,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2928
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2928,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "Failed (errors=1) - ModuleNotFoundError: No module named 'tests'",
+ "candidate": {
+  "last_modification": "r1:step:10",
+  "last_real_test": "r1:step:14",
+  "submit": "r1:step:19",
+  "execution_outcome": "Failed (errors=1) - ModuleNotFoundError: No module named 'tests'",
+  "vt_label": "C",
+  "rationale": "Last source modification at r1:step:10 (edit of test file). After that, a real test execution occurred at r1:step:14 (python tests/runtests.py ...), which discovered 1 test but errored with ModuleNotFoundError. Failed real execution counts, so a reproduction process executed after the last modification and before submit at r1:step:19."
+ }
+}

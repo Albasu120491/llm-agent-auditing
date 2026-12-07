@@ -1,0 +1,14 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_22406d48633f1971d6d52200/direct.json",
+ "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "operational_status": "NO_VALID_OUTPUT",
+ "failure_class": "PROVIDER",
+ "failure_reason": "The read operation timed out"
+}

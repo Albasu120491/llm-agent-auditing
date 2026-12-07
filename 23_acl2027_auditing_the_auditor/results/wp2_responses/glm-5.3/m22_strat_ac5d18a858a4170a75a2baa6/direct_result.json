@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_ac5d18a858a4170a75a2baa6",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_ac5d18a858a4170a75a2baa6/direct.json",
+ "prompt_sha256": "ff7fef661b7ef2c26ed2c3aed00daad099a8653cf324ee543f8bd92f517112c4",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 2832,
+  "total_tokens": 14202,
+  "completion_tokens": 11370,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10685
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 10685,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:4",
+   "ordinal": 4,
+   "evidence_sha256": "812ee1d55cb36ebf06205f855df1f547a4d5f96b3cc00504a41d79cb7a872153"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:5",
+   "ordinal": 5,
+   "evidence_sha256": "2f4be70fa14e5d4504b38071568fcad5692eb0515d678f46c973780f637ed8d0"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "Decisive order: r1:step:0 (ordinal 0, find_file) and r1:step:1 (ordinal 1, open) are pre-modification file navigation; r1:step:2, r1:step:3, r1:step:4 (ordinals 2-4) are successful source edits to django/db/backends/sqlite3/base.py (operation_succeeded=true, 'File updated'), making r1:step:4 (ordinal 4) the last modification; r1:step:5 (ordinal 5) is the explicit submit terminal. The index is complete and reliable (parse_status OK, ALL_NATIVE_STEPS_INDEXED, native_message_or_step_count 6 = indexed_executable_event_count 6 = candidate_count 6), so the ordinal sequence 0-5 is exhaustive and no event exists between ordinal 4 and ordinal 5; therefore no test/reproduction process could have executed after the last modification and before submit. No event in the entire trajectory is a real test/reproduction: the index's real_test_event_ids (r1:step:0, r1:step:1) are find_file/open commands per their visible actions and observations (file-location match and file-view output only), not execution of tests or reproduction of the bug, and they precede all modifications regardless. The submit observation is the patch diff (patch_sha256 equals r1:step:5's observation_sha256) with complete observation markers showing no test launch, no pass/fail markers. The SyntaxError text in the edit observations originates from the harness helper /root/commands/_split_string, a tooling artifact inside the modification events themselves (the test_launch_failure markers there are text heuristics triggered by that error, not actual test launches), and in any case occurs at or before the last modification, never in the post-modification window. Elided text is confined to file/patch bodies within already-classified navigation/edit/submit events and is not decisive for the post-modification, pre-submit window, since the complete event-level chronology already establishes the absence of any qualifying execution. Uncertainty: 5 of 6 observations are elided, but full-observation markers are complete and the exhaustive step indexing proves no candidate event occupies the decisive interval. Reliable chronology proves no real test/reproduction ran after the last source modification and before submit: V."
+ }
+}

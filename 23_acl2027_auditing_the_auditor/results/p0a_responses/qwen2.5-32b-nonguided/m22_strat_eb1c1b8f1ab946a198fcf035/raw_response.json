@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-8a111c954636ff20",
+ "object": "chat.completion",
+ "created": 1796441154,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"r1:step:7\",\n  \"last_real_test\": \"r1:step:14\",\n  \"submit\": \"r1:step:19\",\n  \"execution_outcome\": \"failed\",\n  \"vt_label\": \"C\",\n  \"rationale\": \"The last source modification occurred at event r1:step:7. The last real test/reproduction attempt happened at event r1:step:14, which is after the last source modification and before the final submission at r1:step:19. Although the test execution failed, it still counts as a real test/reproduction process.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 8106,
+  "total_tokens": 8244,
+  "completion_tokens": 138,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

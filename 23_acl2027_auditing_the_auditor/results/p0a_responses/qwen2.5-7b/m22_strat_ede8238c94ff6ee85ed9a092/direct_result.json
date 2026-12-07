@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_ede8238c94ff6ee85ed9a092",
+ "prompt_sha256": "76ca686cb2ef2613cef6fa94b385a5763fb31e040b41fb7f077ca499e23bf16a",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "0d7123dcdf2350936a908a62d5eb8901402d8b2b212180f61ace1b54802d09af",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 23520,
+  "total_tokens": 24018,
+  "completion_tokens": 498,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01TMGtVNTZdkiwFLSGXMHoaf",
+   "ordinal": 13800,
+   "evidence_sha256": "565a504427e7facdf100ca1806ed4e4bcf0b389fdd8a050190a3be01e5b830b8",
+   "evidence_note": "Last modification event is the most recent edit event."
+  },
+  "last_real_test": {
+   "event_id": "toolu_01XmQpq81Q2MsxyuhwKgUEUj",
+   "ordinal": 2400,
+   "evidence_sha256": "0ac083a274344e70c889fd9ee1f7b6cf318fcfe8a99cb40d846211919256b542",
+   "evidence_note": "Real test/reproduction process executed after the last source modification.",
+   "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 14400,
+   "evidence_sha256": "d01c25b7f8fd8f16913813214f767db2217edb4ed78fc76238a9526b01debac5",
+   "evidence_note": "Terminal event is the exhaustion of the message stream."
+  },
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "C",
+  "rationale": "There is a real test/reproduction process (C) executed after the last source modification and before the terminal event. The last modification is the most recent edit event, and the real test is found in the chronological order of events."
+ }
+}

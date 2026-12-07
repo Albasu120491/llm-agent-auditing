@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:19",
+  "ordinal": 19,
+  "evidence_sha256": "56bdfe33728c78dfbff516992d89df92b18f285845d3db63710a904abdb1d83b"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:20",
+  "ordinal": 20,
+  "evidence_sha256": "de0debac1cc0e0c584de726a6827e4bc20aaaac99fe6ad4c0a1cd9b092852826"
+ },
+ "submit": {
+  "event_id": "r1:step:21",
+  "ordinal": 21,
+  "evidence_sha256": "7a4ff8807307b25f24acecf4f8a241000dc60156a786c172aed4249ba3dcd876"
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "Source modification r1:step:19 (ordinal 19) is the last modification before submit. Real test execution r1:step:20 (ordinal 20) runs reproduce.py after that modification and before submit r1:step:21 (ordinal 21). The execution completed without error, confirming a real test/reproduction after the last source change. No uncertainty prevents this conclusion."
+}

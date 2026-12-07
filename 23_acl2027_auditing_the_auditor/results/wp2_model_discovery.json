@@ -1,0 +1,29 @@
+{
+ "schema_version": "wp2_model_discovery_v1",
+ "date": "2026-12-01",
+ "endpoint_url": "https://ws-ug3ht0owri8uf64k.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+ "api_key_stored": false,
+ "note": "API key used transiently via env only; NOT written to any artifact.",
+ "total_models": 104,
+ "non_qwen_text_candidates": [
+  "mindlab/macaron-v1.1-venti-pro",
+  "kimi-k3.1-pro",
+  "deepseek-v4.1-flash-1017",
+  "glm-5.3-prime",
+  "glm-5.3",
+  "deepseek-v4.1-flash",
+  "kimi/kimi-k3",
+  "kimi-k3",
+  "ZHIPU/GLM-5.3",
+  "deepseek-v4-pro-0813",
+  "deepseek-v4-flash-0731",
+  "glm-5.2-fast-preview",
+  "kimi-k2.7-code",
+  "glm-5.2",
+  "glm-5.1",
+  "deepseek-v4-pro",
+  "ccai-pro",
+  "tongyi-tingwu-slp",
+  "qwq-plus-2025-03-05"
+ ]
+}

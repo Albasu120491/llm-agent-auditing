@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_c4824693065b79c3d5f55be4",
+ "prompt_sha256": "47ab25255d346ea0a189b675ff115a6b9ded673cc913e8c8244fb2a26b7dd4c9",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "e1f63636f82f4ddbf3e683ad7529c900297cee2c7b92973683dbc410a4951a67",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6723,
+  "total_tokens": 7260,
+  "completion_tokens": 537,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_0165eksJWecGnf7LnZivJhLD",
+   "ordinal": 2400,
+   "evidence_sha256": "faa3b3b735bf902b5d67281351cfa2ac87933c31aa29842263baf57eacd4f765",
+   "evidence_note": "Edit of /workspace/django__django__4.2/django/forms/models.py"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01RPjLj7tZWwhH76KUfDzkfe",
+   "ordinal": 2600,
+   "evidence_sha256": "e4ed8d1b7315a43b6a95180e69c3c37f76efb18f8746d7ffc4815aa4e774de71",
+   "evidence_note": "Execution of edge_cases.py after the last edit, showing successful test cases with updated form field requirements matching expectations post-editing models.py.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3000,
+   "evidence_sha256": "1490d7db861b45f465bfe19b045e26353685c88a939c550905a40c7e2ed82a0d",
+   "evidence_note": "Terminal exhaustion indicating end of message stream without explicit submit/finish."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events showing a real test/reproduction process executed after the last source modification and before the final terminal exhaustion. The last modification event (ordinal 2400) precedes the last real test event (ordinal 2600), which confirms the updated behavior through successful test cases. The terminal exhaustion event (ordinal 3000) marks the end of the session without an explicit submit, but it does not affect the determination of a real test having occurred."
+ }
+}

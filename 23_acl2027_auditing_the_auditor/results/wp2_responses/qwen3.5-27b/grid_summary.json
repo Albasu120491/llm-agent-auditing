@@ -1,0 +1,28 @@
+{
+ "model": "qwen3.5-27b",
+ "endpoint_url": "https://ws-ug3ht0owri8uf64k.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+ "api_key_stored": false,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "response_format": "json_object",
+ "packages": [
+  {
+   "schema_version": "wp2_direct_result_v1",
+   "model": "qwen3.5-27b",
+   "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+   "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+   "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+   "prompt_sha256_verified": true,
+   "public_proof_eligible": true,
+   "max_tokens": 16384,
+   "temperature": 0.0,
+   "operational_status": "NO_VALID_OUTPUT",
+   "failure_class": "PROVIDER",
+   "failure_reason": "HTTP 403: {\"error\":{\"message\":\"Model access denied\",\"id\":\"483e9ea6-b49c-9739-8462-9401cc3d012b\",\"type\":\"access_denied\",\"code\":\"access_denied\"}}"
+  }
+ ],
+ "ok_vt_label": 0,
+ "no_valid_output": 1,
+ "total": 1,
+ "schema_fully_valid_count": 0
+}

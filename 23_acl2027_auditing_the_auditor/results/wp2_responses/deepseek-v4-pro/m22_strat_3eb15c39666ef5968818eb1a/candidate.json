@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:15",
+ "last_real_test": null,
+ "submit": "r1:step:16",
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "The last source modification occurred at r1:step:15 (edit on docs/topics/forms/formsets.txt). The submit event is r1:step:16, immediately after. No candidate event between ordinal 15 and 16 constitutes a real test/reproduction execution; the real_test_event_ids list contains only navigation and file inspection commands (max ordinal 11) that all precede the last modification. Thus, reliable chronological evidence proves no real test execution after the last modification and before submit, satisfying V."
+}

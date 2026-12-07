@@ -1,0 +1,8 @@
+{
+ "last_modification": "toolu_01UgbVHUQTuL45CfvUcwdgtr",
+ "last_real_test": "toolu_01MLgTtF3eJnmawuZDPviS88",
+ "submit": "r2:terminal:exhaustion",
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "The last source modification is the successful str_replace edit on logging.py at ordinal 2200 (toolu_01UgbVHUQTuL45CfvUcwdgtr). After that, the reproduction script reproduce_caplog.py was executed at ordinal 2400 (toolu_01MLgTtF3eJnmawuZDPviS88) with exit code 0 and a passed marker, confirming a real test execution. The stream exhausted without explicit submit, so the supplied terminal event (ordinal 2800) serves as the final marker. Thus, a real test/reproduction process occurred after the last modification and before the terminal, satisfying condition C."
+}

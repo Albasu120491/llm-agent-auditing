@@ -1,0 +1,50 @@
+{
+  "protocol_version": "reference_development_v1",
+  "file_manifest": "16_reference_development/reference_file_manifest.jsonl",
+  "file_count": 428,
+  "total_bytes": 30599004,
+  "file_manifest_sha256": "d31610aa03d892cf248974605469bed8995c6eeb030764e5cb11ef40b75025ca",
+  "missing_required_files": [
+
+  ],
+  "symlink_count": 0,
+  "symlinks": [
+
+  ],
+  "secret_finding_count": 0,
+  "secret_findings": [
+
+  ],
+  "gate_status": "REFERENCE_DEVELOPMENT_BLOCKED_NO_FORMAL",
+  "experimental_gate_passed": false,
+  "formal_sample_size_authorized": false,
+  "gate_sha256": "9806d25023e0142a4694b8f763639c78f8ca8cae4d35a543e6202990212760ad",
+  "reference_freeze_sha256": "4037388aa14ae624d5e083f0c4606b3679cb64d211cfc90d0e51d19eb3e63aad",
+  "decision_report_sha256": "388163b6a2262cf7e055e8965eaa0398a11df0d4067c20f7c80643953812a96b",
+  "failed_versions_preserved": [
+    "16_reference_development/results/development_gate_provisional.json",
+    "16_reference_development/results/environment_records_provisional.jsonl",
+    "16_reference_development/results/environment_summary_provisional.json",
+    "16_reference_development/results/primary_records_v1.jsonl",
+    "16_reference_development/results/primary_records_v2.jsonl",
+    "16_reference_development/results/primary_records_v3.jsonl",
+    "16_reference_development/results/primary_summary_v1.json",
+    "16_reference_development/results/primary_summary_v2.json",
+    "16_reference_development/results/primary_summary_v3.json",
+    "16_reference_development/results/reference_records_B_v1.jsonl",
+    "16_reference_development/results/reference_records_interface_v1.jsonl",
+    "16_reference_development/results/reference_summary_B_v1.json",
+    "16_reference_development/results/reference_summary_interface_v1.json",
+    "16_reference_development/results/replay_records_B_v1.jsonl",
+    "16_reference_development/results/replay_summary_B_v1.json"
+  ],
+  "download_content_executed": false,
+  "official_assets_read_only_after_reference_freeze": true,
+  "model_calls": 0,
+  "cloud_resources_created": 0,
+  "invoice_cost": "not_measured_no_cloud_resources",
+  "production_external_validity": "open",
+  "global_checker_soundness": "open",
+  "icml_ready": false,
+  "delivery_passed": true
+}

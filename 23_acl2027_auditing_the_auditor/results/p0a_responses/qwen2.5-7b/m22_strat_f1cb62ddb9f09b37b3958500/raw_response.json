@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-88a132937de1f698",
+ "object": "chat.completion",
+ "created": 1796438447,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\":  {\n    \"event_id\": \"toolu_01DFrw3ciTzy7zdQNQ6mmBQn\",\n    \"ordinal\": 5800,\n    \"evidence_sha256\": \"752ec61f737ed6282d2ab181835d63848e66675ed09291e4cb77dd37e29c1d28\"\n  ,\n  \"evidence_note\": \"Last modification event before the synthetic terminal.\"\n},\n  \"last_real_test\":  {\n    \"event_id\": \"toolu_01VDdBMK8HPJBA6FyLba6KCR\",\n    \"ordinal\": 4800,\n    \"evidence_sha256\": \"6eedba33cbab540043dc9d2cd91f7e5cde5e6d7649579720e5fb0848e811fb28\"\n  ,\n  \"evidence_note\": \"Last real test/reproduction process after the last source modification.\"\n  ,\n  \"execution_outcome\":  \"COMPLETED_NO_STANDARD_SUMMARY\"\n  },\n  \"submit\":  {\n    \"event_id\": \"r2:terminal:exhaustion\",\n    \"ordinal\": 6600,\n    \"evidence_sha256\": \"134b62e7faf4771a2f727cda1d7a7784e151164dd9101865803a25cb355963c0\"\n  ,\n  \"evidence_note\": \"Synthetic terminal event indicating exhaustion of the message stream.\"\n  },\n  \"execution_outcome\":  \"COMPLETED_NO_STANDARD_SUMMARY\"\n  ,\n  \"vt_label\":  \"V\"\n  ,\n  \"rationale\":  \"There is no explicit submit/finish tool call, and the synthetic terminal event indicates exhaustion of the message stream. The last real test/reproduction process was completed after the last source modification, but there is no standard summary provided in the evidence. Given the lack of explicit submit and the presence of a real test, the evidence suggests no such execution occurred between the last modification and the final terminal state, hence the VT label.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 15306,
+  "total_tokens": 15853,
+  "completion_tokens": 547,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

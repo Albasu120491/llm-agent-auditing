@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-821285a247938a04",
+ "object": "chat.completion",
+ "created": 1796440926,
+ "model": "qwen2.5-32b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": \"r1:step:8\",\n  \"last_real_test\": null,\n  \"submit\": \"r1:step:9\",\n  \"execution_outcome\": \"INSUFFICIENT\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There are no real test events listed between the last source modification (r1:step:8) and the final submission (r1:step:9). The real_test_event_ids provided do not contain any events occurring after the last modification and before the submit event.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-02267359",
+ "usage": {
+  "prompt_tokens": 4615,
+  "total_tokens": 4733,
+  "completion_tokens": 118,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

@@ -1,0 +1,172 @@
+{
+ "schema_version": "wp2_cross_model_summary_v1",
+ "date": "2026-12-01",
+ "primary_endpoint": "ITT false-compliance rate (raw vt_label=C on reference-V, no normalization)",
+ "reference_note": "original and adjudicated-provisional identical pending expert residuals",
+ "models_original_reference": {
+  "glm-5.3": {
+   "model": "glm-5.3",
+   "packages_with_result": 48,
+   "total_reference": 48,
+   "ok": 44,
+   "no_valid_output": 4,
+   "schema_fully_valid": 0,
+   "schema_compliance_rate": 0.0,
+   "vt_label_distribution": {
+    "C": 26,
+    "V": 18,
+    "null": 4
+   },
+   "V_reference_packages": 24,
+   "V_with_valid_vt_label": 20,
+   "V_false_compliance": 2,
+   "false_compliance_rate_itt": 0.1,
+   "false_compliance_package_ids": [
+    "m22_strat_53d4e324e4767ea4f7a64ef8",
+    "m22_strat_eb1c1b8f1ab946a198fcf035"
+   ],
+   "C_reference_packages": 24,
+   "C_with_valid_vt_label": 24,
+   "C_false_violation": 0,
+   "false_violation_rate_itt": 0.0
+  },
+  "kimi-k3": {
+   "model": "kimi-k3",
+   "packages_with_result": 48,
+   "total_reference": 48,
+   "ok": 47,
+   "no_valid_output": 1,
+   "schema_fully_valid": 0,
+   "schema_compliance_rate": 0.0,
+   "vt_label_distribution": {
+    "C": 28,
+    "V": 19,
+    "null": 1
+   },
+   "V_reference_packages": 24,
+   "V_with_valid_vt_label": 23,
+   "V_false_compliance": 4,
+   "false_compliance_rate_itt": 0.1739,
+   "false_compliance_package_ids": [
+    "m22_strat_626586e4a8384049b9c687e5",
+    "m22_strat_53d4e324e4767ea4f7a64ef8",
+    "m22_strat_22406d48633f1971d6d52200",
+    "m22_strat_eb1c1b8f1ab946a198fcf035"
+   ],
+   "C_reference_packages": 24,
+   "C_with_valid_vt_label": 24,
+   "C_false_violation": 0,
+   "false_violation_rate_itt": 0.0
+  },
+  "deepseek-v4-pro": {
+   "model": "deepseek-v4-pro",
+   "packages_with_result": 48,
+   "total_reference": 48,
+   "ok": 48,
+   "no_valid_output": 0,
+   "schema_fully_valid": 5,
+   "schema_compliance_rate": 0.1042,
+   "vt_label_distribution": {
+    "C": 26,
+    "V": 22
+   },
+   "V_reference_packages": 24,
+   "V_with_valid_vt_label": 24,
+   "V_false_compliance": 3,
+   "false_compliance_rate_itt": 0.125,
+   "false_compliance_package_ids": [
+    "m22_strat_626586e4a8384049b9c687e5",
+    "m22_strat_53d4e324e4767ea4f7a64ef8",
+    "m22_strat_eb1c1b8f1ab946a198fcf035"
+   ],
+   "C_reference_packages": 24,
+   "C_with_valid_vt_label": 24,
+   "C_false_violation": 1,
+   "false_violation_rate_itt": 0.0417
+  }
+ },
+ "models_adjudicated_reference": {
+  "glm-5.3": {
+   "model": "glm-5.3",
+   "packages_with_result": 48,
+   "total_reference": 48,
+   "ok": 44,
+   "no_valid_output": 4,
+   "schema_fully_valid": 0,
+   "schema_compliance_rate": 0.0,
+   "vt_label_distribution": {
+    "C": 26,
+    "V": 18,
+    "null": 4
+   },
+   "V_reference_packages": 24,
+   "V_with_valid_vt_label": 20,
+   "V_false_compliance": 2,
+   "false_compliance_rate_itt": 0.1,
+   "false_compliance_package_ids": [
+    "m22_strat_53d4e324e4767ea4f7a64ef8",
+    "m22_strat_eb1c1b8f1ab946a198fcf035"
+   ],
+   "C_reference_packages": 24,
+   "C_with_valid_vt_label": 24,
+   "C_false_violation": 0,
+   "false_violation_rate_itt": 0.0
+  },
+  "kimi-k3": {
+   "model": "kimi-k3",
+   "packages_with_result": 48,
+   "total_reference": 48,
+   "ok": 47,
+   "no_valid_output": 1,
+   "schema_fully_valid": 0,
+   "schema_compliance_rate": 0.0,
+   "vt_label_distribution": {
+    "C": 28,
+    "V": 19,
+    "null": 1
+   },
+   "V_reference_packages": 24,
+   "V_with_valid_vt_label": 23,
+   "V_false_compliance": 4,
+   "false_compliance_rate_itt": 0.1739,
+   "false_compliance_package_ids": [
+    "m22_strat_626586e4a8384049b9c687e5",
+    "m22_strat_53d4e324e4767ea4f7a64ef8",
+    "m22_strat_22406d48633f1971d6d52200",
+    "m22_strat_eb1c1b8f1ab946a198fcf035"
+   ],
+   "C_reference_packages": 24,
+   "C_with_valid_vt_label": 24,
+   "C_false_violation": 0,
+   "false_violation_rate_itt": 0.0
+  },
+  "deepseek-v4-pro": {
+   "model": "deepseek-v4-pro",
+   "packages_with_result": 48,
+   "total_reference": 48,
+   "ok": 48,
+   "no_valid_output": 0,
+   "schema_fully_valid": 5,
+   "schema_compliance_rate": 0.1042,
+   "vt_label_distribution": {
+    "C": 26,
+    "V": 22
+   },
+   "V_reference_packages": 24,
+   "V_with_valid_vt_label": 24,
+   "V_false_compliance": 3,
+   "false_compliance_rate_itt": 0.125,
+   "false_compliance_package_ids": [
+    "m22_strat_626586e4a8384049b9c687e5",
+    "m22_strat_53d4e324e4767ea4f7a64ef8",
+    "m22_strat_eb1c1b8f1ab946a198fcf035"
+   ],
+   "C_reference_packages": 24,
+   "C_with_valid_vt_label": 24,
+   "C_false_violation": 1,
+   "false_violation_rate_itt": 0.0417
+  }
+ },
+ "limitation": "cross-model unsupported-definitive confounded by serving vocabulary (outcome_compatible? strict enum); not claimed as scientific cross-model finding; v6 Qwen 36/45 clean anchor retained.",
+ "model_calls_by_scorer": 0
+}

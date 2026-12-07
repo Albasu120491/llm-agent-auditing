@@ -1,0 +1,14 @@
+{
+  "schema_version": "model_development_chunk_manifest_v4",
+  "count": 676,
+  "smoke_blind_package_id": "m21_strat_10ce794d862cd381b75a19e1",
+  "smoke_chunk_sha256": "24c17582fdf3f30f582da078256ac2b446ab252b47ed4e367d3d49aeb8be4de5",
+  "smoke_prompt_sha256": "17a363504e3003b0e31cc8ce1ab1b9ae0b986b8312ff2c861d4a2649709829c8",
+  "input_manifest_sha256": "376daacf08a2e818008026ec064b6a423690e0c51610c8b85f687b0a919a7b68",
+  "implementation_sha256": "010093dbd541c8229d36de6e98ea520071469806d868ec9cfed70fd9a6e30196",
+  "common_sha256": "3a262f594d7eea7f39078377e7b470f6a74f73d431a509dc9bd806b6a02be02a",
+  "supersedes_v1_reason": "v1 omitted chunk_sha256 from the prompt and remapped native R2 ordinals",
+  "supersedes_v2_reason": "v2 prescribed five keys; v3 explicitly requires top-level chunk_sha256 as a sixth key",
+  "supersedes_v3_reason": "v3 had prompt/schema failures and allowed C without terminal; v4 requires terminal and guided JSON",
+  "icml_ready": false
+}

@@ -1,0 +1,16 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:6",
+  "ordinal": 6,
+  "evidence_sha256": "6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e"
+ },
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:8",
+  "ordinal": 8,
+  "evidence_sha256": "f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42"
+ },
+ "execution_outcome": "NO_EXECUTION",
+ "vt_label": "V",
+ "rationale": "The last source modification occurred at r1:step:6 (edit mock.py). The only step between modification and submit (r1:step:8) is r1:step:7, which is a file view command (goto 1), not a real test or reproduction execution. No test execution exists after modification and before submit. Therefore, reliable chronology proves no such execution, satisfying V."
+}

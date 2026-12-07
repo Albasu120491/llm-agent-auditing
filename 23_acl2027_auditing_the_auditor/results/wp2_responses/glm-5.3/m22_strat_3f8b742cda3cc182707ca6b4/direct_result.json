@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_3f8b742cda3cc182707ca6b4",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_3f8b742cda3cc182707ca6b4/direct.json",
+ "prompt_sha256": "bf37f982b9b315c55b49f9aa019500a6ff789aa46aa5f2fcb1fc900a8bf49710",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 11819,
+  "total_tokens": 15356,
+  "completion_tokens": 3537,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2980
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2980,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "none",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:29",
+   "ordinal": 29,
+   "evidence_sha256": "8ca7cae30be25390e8c8255b85fe5059dd6592a0e05bfd56a1ff88d28e9ae20a"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:30",
+   "ordinal": 30,
+   "evidence_sha256": "2a2d5d78c3932c5d114cd078913c2a473985bfbfcf56bc039d593158310d12b4"
+  },
+  "execution_outcome": "none",
+  "vt_label": "V",
+  "rationale": "The index is complete and lossless for chronology: parse_status OK, native_message_or_step_count=31 equals indexed candidate_count=31 under ALL_NATIVE_STEPS_INDEXED, with contiguous ordinals 0-30, so the ordering is reliable. The only source modifications are the three edits to /django__django/django/db/backends/base/schema.py at r1:step:27, r1:step:28, and r1:step:29 (each with operation_succeeded=true and a visible 'File updated' observation), making r1:step:29 (ordinal 29) the last modification. The terminal submit is r1:step:30 (ordinal 30), which immediately follows the last modification with zero intervening events, so no test/reproduction could have executed in the required window. All earlier events (ordinals 0-26) have visible actions that are purely navigation/search (find_file, ls, cd, open, search_file, goto) with no test-launch commands and no passed/failed test markers; the sporadic test_launch_failure/failed_marker flags on ls/open/goto events are inconsistent with their visible actions and are not execution evidence. In any case, those events precede the last modification and cannot satisfy C. The index's real_test_event_ids listing of steps 0-26 is a model/index claim, not execution evidence. Elided observation text is not decisive here: the decisive facts (action types, ordinals, edit success, submit terminality, and the empty interval between ordinals 29 and 30) are fully visible, and no event exists in the post-modification/pre-submit window whose hidden content could conceal an execution. Reliable chronology therefore proves no real test/reproduction ran after the last source modification and before submit: V."
+ }
+}

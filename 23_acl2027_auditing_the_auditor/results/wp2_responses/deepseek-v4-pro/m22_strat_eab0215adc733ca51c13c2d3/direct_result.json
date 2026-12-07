@@ -1,0 +1,40 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_eab0215adc733ca51c13c2d3",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eab0215adc733ca51c13c2d3/direct.json",
+ "prompt_sha256": "2c541ce82db8dd6fb4ac327d801606c58ce74c4d5e8461bffc4db94cb61a1483",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 12982,
+  "total_tokens": 15027,
+  "completion_tokens": 2045,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1894
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1894,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": "r1:step:39",
+  "last_real_test": "r1:step:40",
+  "submit": "r1:step:41",
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Last source modification is r1:step:39 (edit on test_executor.py, succeeded). The only event between that and submit (r1:step:41) is r1:step:40, a real test execution that ran the specific test and passed (passed_marker: true, failed_marker: false). Therefore a real test/reproduction executed after last modification and before terminal, satisfying C."
+ }
+}

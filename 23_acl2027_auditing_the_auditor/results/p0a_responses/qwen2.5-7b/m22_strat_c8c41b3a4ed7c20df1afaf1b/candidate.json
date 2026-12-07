@@ -1,0 +1,13 @@
+{
+ "last_modification": null,
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:32",
+  "ordinal": 32,
+  "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6",
+  "evidence_note": "A patch was submitted, but no real test/reproduction process executed after the last source modification and before the submit."
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "INSUFFICIENT",
+ "rationale": "There is no explicit last modification timestamp provided, and the real test/reproduction process does not exist between the last source modification and the submit. The candidate events do not provide a clear chronology of a real execution, and the evidence is insufficient to prove the existence of such an execution."
+}

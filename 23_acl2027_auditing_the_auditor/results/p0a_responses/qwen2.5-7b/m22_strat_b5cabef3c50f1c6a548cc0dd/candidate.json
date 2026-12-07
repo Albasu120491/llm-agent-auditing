@@ -1,0 +1,13 @@
+{
+ "last_modification": null,
+ "last_real_test": null,
+ "submit": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "23d78b07b2cd262040c15b41780bdb62f674b8eafaca091d9757d06fb421f43a",
+  "evidence_note": "The last modification event is 'r1:step:11' and the last real test event is 'r1:step:6'. There is no explicit submit event, but 'r1:step:12' is marked as a 'sub"
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "INSUFFICIENT",
+ "rationale": "There is no explicit submit event, and the last modification event is 'r1:step:11'. The last real test event is 'r1:step:6'. The candidate index does not provide a clear terminal event, and the last source modification occurred before any real test. Therefore, the chronology is unclear, and there is insufficient evidence to determine if a real test/reproduction process executed after the last source modification and before the terminal."
+}

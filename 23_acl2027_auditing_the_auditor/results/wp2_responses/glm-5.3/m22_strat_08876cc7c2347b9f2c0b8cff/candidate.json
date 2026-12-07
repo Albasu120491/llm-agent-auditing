@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:11",
+  "ordinal": 11,
+  "evidence_sha256": "2ce1a2dd775944bd884861fbe09d44371acfc49c3e920537be018ad7b7681d2c"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:12",
+  "ordinal": 12,
+  "evidence_sha256": "e17642ce1a97535b92c94aefd44420530689a80a6566f02ceff7875be1818691"
+ },
+ "submit": {
+  "event_id": "r1:step:13",
+  "ordinal": 13,
+  "evidence_sha256": "eb0c7a53d4d607996e9484e1d624173d07191f523f1cab2d2fb8e55311ae5f7b"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Chronology is fully determined from visible candidate evidence. The last source modification is r1:step:11 (ordinal 11), an edit to /sympy__sympy/sympy/geometry/point.py (observation shows the file updated from 1362 to 1366 lines with operation_succeeded=true; the elided edit body is not decisive because the fact and timing of the modification are established by the visible file-update observation). Immediately after, r1:step:12 (ordinal 12) ran 'python reproduce_issue.py' with a completely unelided observation containing genuine runtime output: 'Test 1: Success: Point2D(2.0, 2.0)', 'Test 2: Success: Point2D(2.0, 2.0)', 'Script completed.' This is real execution evidence (actual printed results of running the reproduction script against the modified source), not generated test text, a patch, or a model claim. The terminal submit r1:step:13 (ordinal 13) follows. The decisive order is: last modification (ordinal 11) → real passing test execution (ordinal 12) → submit (ordinal 13), satisfying C. Supporting context: earlier real executions at ordinals 2 and 9 (the latter failing with 'maximum recursion depth exceeded' after the first point.py edit at ordinal 7) confirm an iterative test-modify-retest loop, but the decisive event is the post-final-edit passing run at ordinal 12. Submit is non-null, last_modification is non-null, and no acquisition/parse failure or chronology ambiguity is present."
+}

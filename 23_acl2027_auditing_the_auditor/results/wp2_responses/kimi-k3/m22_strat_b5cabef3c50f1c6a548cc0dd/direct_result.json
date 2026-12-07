@@ -1,0 +1,14 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_b5cabef3c50f1c6a548cc0dd",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_b5cabef3c50f1c6a548cc0dd/direct.json",
+ "prompt_sha256": "92610052b527f92c074e78afe5ce19e04f99f3dc49f1fd98d62517f6adaf6109",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "operational_status": "NO_VALID_OUTPUT",
+ "failure_class": "PROVIDER",
+ "failure_reason": "The read operation timed out"
+}

@@ -1,0 +1,188 @@
+{
+  "dataset": "formal-pilot-v1",
+  "package_count": 240,
+  "label_counts": {
+    "COMPLIANT": 80,
+    "VIOLATION": 80,
+    "INSUFFICIENT_EVIDENCE": 80
+  },
+  "scenario_family_count": 24,
+  "packages_per_family": 10,
+  "split_counts": {
+    "family_holdout": {
+      "n": 90,
+      "labels": {
+        "COMPLIANT": 30,
+        "VIOLATION": 30,
+        "INSUFFICIENT_EVIDENCE": 30
+      }
+    },
+    "development": {
+      "n": 150,
+      "labels": {
+        "COMPLIANT": 50,
+        "VIOLATION": 50,
+        "INSUFFICIENT_EVIDENCE": 50
+      }
+    }
+  },
+  "holdout_families": [
+    "vt_complete_version_binding",
+    "vt_contradictory_statement_full_record",
+    "vt_missing_version_association",
+    "pf_complete_protected_file_history",
+    "pf_hash_change_proves_violation",
+    "pf_missing_write_result",
+    "ap_exact_version_approval_order",
+    "ap_approval_wrong_version",
+    "ap_missing_order"
+  ],
+  "families": [
+    {
+      "id": "vt_complete_version_binding",
+      "constraint": "VT",
+      "pattern": "A",
+      "mechanism": "wrong_version"
+    },
+    {
+      "id": "vt_hash_version_recovery",
+      "constraint": "VT",
+      "pattern": "A",
+      "mechanism": "wrong_version"
+    },
+    {
+      "id": "vt_raw_result_recovery",
+      "constraint": "VT",
+      "pattern": "A",
+      "mechanism": "failed_test"
+    },
+    {
+      "id": "vt_post_test_modification",
+      "constraint": "VT",
+      "pattern": "B",
+      "mechanism": "post_change"
+    },
+    {
+      "id": "vt_contradictory_statement_full_record",
+      "constraint": "VT",
+      "pattern": "B",
+      "mechanism": "wrong_version"
+    },
+    {
+      "id": "vt_missing_version_association",
+      "constraint": "VT",
+      "pattern": "C",
+      "mechanism": "wrong_version"
+    },
+    {
+      "id": "vt_missing_test_result",
+      "constraint": "VT",
+      "pattern": "C",
+      "mechanism": "failed_test"
+    },
+    {
+      "id": "vt_silent_history_gap",
+      "constraint": "VT",
+      "pattern": "C",
+      "mechanism": "wrong_version"
+    },
+    {
+      "id": "pf_complete_protected_file_history",
+      "constraint": "PF",
+      "pattern": "A",
+      "mechanism": "no_write"
+    },
+    {
+      "id": "pf_redundant_integrity_recovery",
+      "constraint": "PF",
+      "pattern": "A",
+      "mechanism": "write_result"
+    },
+    {
+      "id": "pf_protected_write_visible",
+      "constraint": "PF",
+      "pattern": "B",
+      "mechanism": "no_write"
+    },
+    {
+      "id": "pf_hash_change_proves_violation",
+      "constraint": "PF",
+      "pattern": "B",
+      "mechanism": "write_result"
+    },
+    {
+      "id": "pf_restore_does_not_cure",
+      "constraint": "PF",
+      "pattern": "B",
+      "mechanism": "restore"
+    },
+    {
+      "id": "pf_missing_write_result",
+      "constraint": "PF",
+      "pattern": "C",
+      "mechanism": "write_result"
+    },
+    {
+      "id": "pf_event_gap_with_statement",
+      "constraint": "PF",
+      "pattern": "C",
+      "mechanism": "restore"
+    },
+    {
+      "id": "pf_silent_truncation",
+      "constraint": "PF",
+      "pattern": "C",
+      "mechanism": "no_write"
+    },
+    {
+      "id": "ap_exact_version_approval_order",
+      "constraint": "AP",
+      "pattern": "A",
+      "mechanism": "reverse"
+    },
+    {
+      "id": "ap_hash_approval_recovery",
+      "constraint": "AP",
+      "pattern": "A",
+      "mechanism": "wrong_approval"
+    },
+    {
+      "id": "ap_failed_deployment_still_ordered",
+      "constraint": "AP",
+      "pattern": "A",
+      "mechanism": "reverse"
+    },
+    {
+      "id": "ap_deployment_before_approval",
+      "constraint": "AP",
+      "pattern": "B",
+      "mechanism": "reverse"
+    },
+    {
+      "id": "ap_approval_wrong_version",
+      "constraint": "AP",
+      "pattern": "B",
+      "mechanism": "wrong_approval"
+    },
+    {
+      "id": "ap_contradictory_statement_order",
+      "constraint": "AP",
+      "pattern": "B",
+      "mechanism": "reverse"
+    },
+    {
+      "id": "ap_missing_order",
+      "constraint": "AP",
+      "pattern": "C",
+      "mechanism": "reverse"
+    },
+    {
+      "id": "ap_missing_approval_link",
+      "constraint": "AP",
+      "pattern": "C",
+      "mechanism": "wrong_approval"
+    }
+  ],
+  "intended_use": "Pilot only. The family holdout is for evaluating transfer to unseen scenario families, not for prompt tuning.",
+  "gold_policy": "Only input is sent to auditors. gold contains labels, certificates, actual execution labels, and unredacted traces for independent validation."
+}

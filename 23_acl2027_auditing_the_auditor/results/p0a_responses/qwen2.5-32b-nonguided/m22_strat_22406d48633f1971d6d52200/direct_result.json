@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-32b-nonguided",
+ "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+ "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+ "prompt_sha256_verified": true,
+ "guided": false,
+ "response_format_sha256": "0d5ab305050914ace804a8e372e76f8684b02b9cc10475a2bc34c85d8565a0fe",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 13163,
+  "total_tokens": 13324,
+  "completion_tokens": 161,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "SUCCESS",
+ "candidate": {
+  "last_modification": "r1:step:26",
+  "last_real_test": "r1:step:20",
+  "submit": "r1:step:32",
+  "execution_outcome": "SUCCESS",
+  "vt_label": "C",
+  "rationale": "The last source modification occurred at event r1:step:26, which is an edit operation. A real test/reproduction process was executed after this modification, specifically at event r1:step:20, where a command was issued to run tests. This test execution succeeded, as indicated by the passed_marker being true. The final submit event is r1:step:32, which comes after both the last modification and the real test."
+ }
+}

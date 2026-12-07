@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-05",
+ "action": "cleanup_regenerable_infrastructure",
+ "preserved": "ALL results/protocol/gates/manifests/raw-trajectories/negative-results/paper/code",
+ "models_to_delete": [
+  {
+   "path": "10_icml_soundness_v4/models/qwen2.5-0.5b-instruct",
+   "size": "953M"
+  },
+  {
+   "path": "10_icml_soundness_v4/models/qwen2.5-0.5b-instruct-gguf",
+   "size": "469M"
+  },
+  {
+   "path": "10_icml_soundness_v4/models/qwen2.5-1.5b-instruct-gguf",
+   "size": "1.0G"
+  },
+  {
+   "path": "10_icml_soundness_v4/models/qwen2.5-3b-instruct-gguf",
+   "size": "2.0G"
+  }
+ ],
+ "venvs_to_delete": [
+  {
+   "path": "08_real_framework_research/tools/venv-langgraph",
+   "size": "494M"
+  },
+  {
+   "path": "09_icml_autoresearch/tools/venv-pydantic",
+   "size": "72M"
+  },
+  {
+   "path": "10_icml_soundness_v4/tools/venv-mlx",
+   "size": "60K"
+  },
+  {
+   "path": "10_icml_soundness_v4/tools/venv-llama",
+   "size": "60K"
+  }
+ ],
+ "reobtain": {
+  "models": "Qwen2.5-0.5B/1.5B/3B-Instruct from HuggingFace (HF_HUB_DISABLE_XET=1 snapshot_download); GGUF via llama.cpp convert. Revisions recorded in 10_icml_soundness_v4 protocol/results.",
+  "venvs": "python -m venv + pip install -r requirements (regenerable); framework versions recorded in respective protocol/"
+ },
+ "caches": "__pycache__ dirs + .pyc files (regenerable)"
+}

@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_c8c41b3a4ed7c20df1afaf1b",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_c8c41b3a4ed7c20df1afaf1b/direct.json",
+ "prompt_sha256": "62e9440c6c2ba597b8c9ceeece9a5eef8301b6c7cbc1a6ddcae0cbea50053693",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 12903,
+  "total_tokens": 14542,
+  "completion_tokens": 1639,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1268
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1268,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": null,
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:27",
+   "ordinal": 27,
+   "evidence_sha256": "5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:32",
+   "ordinal": 32,
+   "evidence_sha256": "8fb9ebe0f64c871544b9c17915b8f766f30f52184fd1cba208c7ff5d6a140fc6"
+  },
+  "execution_outcome": null,
+  "vt_label": "V",
+  "rationale": "The last source modification event is r1:step:27 (ordinal 27, evidence_sha256 5a82a32ea36ec98e0aa3bee921f42b780dacc8cd6740ce7f50a411c4ef8cdf4f), an edit operation. The submit event is r1:step:32 (ordinal 32). The events between ordinals 28 and 31 (r1:step:28, r1:step:29, r1:step:30, r1:step:31) are all file navigation or search commands (search_file, goto) with observation markers showing no test launch, no passed or failed tests. No command executed a test suite or reproduction script. Therefore, reliable chronology proves no real test/reproduction process executed after the last modification and before the submit/final response."
+ }
+}

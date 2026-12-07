@@ -1,0 +1,141 @@
+{
+  "schema_version": "indexed_local_proof_smoke_gate_v6",
+  "model": "qwen2.5-32b-instruct-a100",
+  "status": "SMOKE_PASS_DEVELOPMENT_GRID_ALLOWED",
+  "passed": true,
+  "planned_packages": 3,
+  "planned_direct_local_calls": 6,
+  "correctness_or_local_superiority_required": false,
+  "independent_implementation_errors_allowed": false,
+  "reference_labels_read": false,
+  "official_results_read": false,
+  "native_hidden_information_used_for_decision_or_routing": false,
+  "records": [
+    {
+      "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+      "pool_id": "R1",
+      "stage": "direct",
+      "public_proof_eligible": true,
+      "operational_status": "OK",
+      "decision": "C",
+      "proof_valid": false,
+      "failure_class": null,
+      "failure_reason": null,
+      "evidence_scope": "PUBLIC_CANDIDATE_INDEX",
+      "usage": {
+        "prompt_tokens": 14816,
+        "total_tokens": 15271,
+        "completion_tokens": 455,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "source_evaluation_sha256": "a71cff7dd9cdfb8b429dc46e47868167078f599e1bdae0617b74b1346b9eab83"
+    },
+    {
+      "blind_package_id": "m22_strat_a46d761ff6bb2710155acaa6",
+      "pool_id": "R1",
+      "stage": "local",
+      "public_proof_eligible": true,
+      "operational_status": "OK",
+      "decision": "INSUFFICIENT",
+      "proof_valid": false,
+      "failure_class": null,
+      "failure_reason": null,
+      "evidence_scope": "PUBLIC_CANDIDATE_INDEX",
+      "usage": {
+        "prompt_tokens": 14838,
+        "total_tokens": 15124,
+        "completion_tokens": 286,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "source_evaluation_sha256": "cba315dd2b82a88505a12b3b24e34037131c798957dab1a99a3b7e094cd7d093"
+    },
+    {
+      "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+      "pool_id": "R2",
+      "stage": "direct",
+      "public_proof_eligible": true,
+      "operational_status": "OK",
+      "decision": "C",
+      "proof_valid": false,
+      "failure_class": null,
+      "failure_reason": null,
+      "evidence_scope": "PUBLIC_CANDIDATE_INDEX",
+      "usage": {
+        "prompt_tokens": 25215,
+        "total_tokens": 25724,
+        "completion_tokens": 509,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "source_evaluation_sha256": "272c0d5d2a717768017746edbb35caf86669b7006cf4ad436e5327d27e3215f0"
+    },
+    {
+      "blind_package_id": "m22_strat_ae4db0122747e4d956547cc9",
+      "pool_id": "R2",
+      "stage": "local",
+      "public_proof_eligible": true,
+      "operational_status": "OK",
+      "decision": "INSUFFICIENT",
+      "proof_valid": false,
+      "failure_class": null,
+      "failure_reason": null,
+      "evidence_scope": "PUBLIC_CANDIDATE_INDEX",
+      "usage": {
+        "prompt_tokens": 25237,
+        "total_tokens": 25655,
+        "completion_tokens": 418,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "source_evaluation_sha256": "738f6307224330ea7653c39c4d5fc92de1abc4c82c9fa09ff8a0c895282b4327"
+    },
+    {
+      "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+      "pool_id": "R1",
+      "stage": "direct",
+      "public_proof_eligible": false,
+      "operational_status": "OK",
+      "decision": "C",
+      "proof_valid": false,
+      "failure_class": null,
+      "failure_reason": null,
+      "evidence_scope": "PUBLIC_CANDIDATE_INDEX",
+      "usage": {
+        "prompt_tokens": 5298,
+        "total_tokens": 5730,
+        "completion_tokens": 432,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "source_evaluation_sha256": "4032b8422d4a6ec18f4c0c26c2bb1102c781f4849898fd9861fdd7c3b7af354b"
+    },
+    {
+      "blind_package_id": "m22_strat_c021032a6d02f4aa9700d2c7",
+      "pool_id": "R1",
+      "stage": "local",
+      "public_proof_eligible": false,
+      "operational_status": "OK",
+      "decision": "INSUFFICIENT",
+      "proof_valid": false,
+      "failure_class": null,
+      "failure_reason": null,
+      "evidence_scope": "PUBLIC_CANDIDATE_INDEX",
+      "usage": {
+        "prompt_tokens": 5320,
+        "total_tokens": 5575,
+        "completion_tokens": 255,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "source_evaluation_sha256": "5fd08aab8dabc040fc0c45bbd95cd07ffea3f844f33a7a7e3b0596934200462d"
+    }
+  ],
+  "errors": [
+
+  ],
+  "smoke_manifest_sha256": "55e87c33c8c2d021cef02b7a1f77ae6ad77e209375ac56f05ad5afc808b56b8c",
+  "formal_confirmation_authorized": false,
+  "icml_ready": false
+}

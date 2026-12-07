@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+ "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "0d5ab305050914ace804a8e372e76f8684b02b9cc10475a2bc34c85d8565a0fe",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 13163,
+  "total_tokens": 13653,
+  "completion_tokens": 490,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:3",
+   "ordinal": 3,
+   "evidence_sha256": "3aed98555bc79d62b7e53831bb4ae57a0ae74c76145c9509737b87c5bf8adec4",
+   "evidence_note": "The last modification event is the third edit event."
+  },
+  "last_real_test": {
+   "event_id": "r1:step:9",
+   "ordinal": 9,
+   "evidence_sha256": "cf770cf6ab23fd766a95f40f72ecfda5602cc781f99413896b0dfdec36b921bd",
+   "evidence_note": "The last real test event is the command to run tests, which occurred at step 9.",
+   "execution_outcome": "FAILED"
+  },
+  "submit": {
+   "event_id": "r1:step:32",
+   "ordinal": 32,
+   "evidence_sha256": "5ef428f0189ca674712fe809fa58ca2f3cf036a598bc70e7b0d8d1db111cfe21",
+   "evidence_note": "The submit event is the final event in the sequence, occurring at step 32."
+  },
+  "execution_outcome": "FAILED",
+  "vt_label": "V",
+  "rationale": "There is a clear sequence of events showing modifications and real tests. The last modification is the third edit event, and the last real test is the command to run tests at step 9. However, the execution outcome of the last real test is failed, indicating that no successful real test/reproduction process executed after the last source modification and before the submit. Therefore, the evidence proves that no such execution occurred, meeting the criteria for label V."
+ }
+}

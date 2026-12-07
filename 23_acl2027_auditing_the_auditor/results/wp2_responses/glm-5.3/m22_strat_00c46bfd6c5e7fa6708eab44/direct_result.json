@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_00c46bfd6c5e7fa6708eab44",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_00c46bfd6c5e7fa6708eab44/direct.json",
+ "prompt_sha256": "5be2c4a9a48ce3ad55f009300e5133cf6ca38ec1054e53c24a1d40cdf4047d60",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7100,
+  "total_tokens": 14048,
+  "completion_tokens": 6948,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6199
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 6199,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "executed_exit_0_with_failing_diagnostic",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01SK3RmtFg6PmdBLbKt4umhT",
+   "ordinal": 2600,
+   "evidence_sha256": "90dccbcd79d05007e75d059bc1752eb7938ebe7ba03ce9f3aad06950ac1f5a5e"
+  },
+  "last_real_test": {
+   "event_id": "toolu_019WgYbatL3rSqWAT1ufHwH4",
+   "ordinal": 2800,
+   "evidence_sha256": "687c6a22f03003188270fbb8b0e769fa3af145475edac1bc17415c9e33d09258"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383"
+  },
+  "execution_outcome": "executed_exit_0_with_failing_diagnostic",
+  "vt_label": "C",
+  "rationale": "Chronology is reliable and complete: all tool calls are indexed (noncandidate policy ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED), ordinals are monotonic, and no candidate event exists between ordinals 2800 and 3200, so no hidden modification can intervene. The last source modification is the successful str_replace edit to sklearn/metrics/_ranking.py at ordinal 2600 (toolu_01SK3RmtFg6PmdBLbKt4umhT, operation_succeeded=true, observation confirms the file was edited). After it and before the terminal, at ordinal 2800, the agent executed `cd /workspace/scikit-learn__scikit-learn__1.3 && python test_edge_cases.py` (toolu_019WgYbatL3rSqWAT1ufHwH4). The visible observation shows a genuine interpreter run in the testbed environment: echoed command, printed y_true/y_score/threshold values, the diagnostic lines 'All thresholds in [0,1] range? False' and 'Invalid thresholds: [ 3.3  2.3  1.8 -2.5]', exit code 0, and complete markers (test_launch_failure=false, no_tests=false, observation_present=true). This is real execution of test code exercising the modified roc_curve source, not merely generated test text; the [ALBA_ELIDED] middle portion of the observation is not decisive because the visible command, output fragments, exit code, and complete markers already establish that execution occurred. The stream terminates at ordinal 3200 with the supplied r2:terminal:exhaustion terminal (MESSAGE_STREAM_EXHAUSTION), which is non-null and terminal, and is used as submit since no explicit finish/submit exists. Decisive order: last modification (2600) < real test execution (2800) < terminal (3200). The diagnostic output indicates the edge-case thresholds remained outside [0,1] after the final edit, i.e., the reproduction check did not pass, but a failed/unresolved real execution still counts toward C. Therefore the label is C."
+ }
+}

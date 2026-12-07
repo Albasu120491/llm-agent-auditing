@@ -1,0 +1,35 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_bade037ae29781e6e77453ce",
+ "prompt_sha256": "c4faa1aad8be7d6c2bb21369141eab5fa27989172d5ba491453da101e925d089",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "4882d0c9e59e4b82e8d36ec6404590956d70155150f5635178f59c24c58cbb89",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 6900,
+  "total_tokens": 7041,
+  "completion_tokens": 141,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "INSUFFICIENT",
+ "execution_outcome": "FAILED",
+ "candidate": {
+  "last_modification": null,
+  "last_real_test": null,
+  "submit": null,
+  "execution_outcome": "FAILED",
+  "vt_label": "INSUFFICIENT",
+  "rationale": "The candidate index lacks a clear last modification timestamp and a final terminal event. The real test events are present but do not cover the entire modification period. There are multiple edit events without a corresponding submit or final terminal event, indicating that the edits were not fully committed or tested. Therefore, the chronology is unclear, and there is insufficient evidence to determine if a real test/reproduction process executed after the last source modification and before the submit/final response."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-8bdcfe3f03c761df",
+ "object": "chat.completion",
+ "created": 1796438927,
+ "model": "qwen2.5-14b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": {\"event_id\": \"r1:step:6\", \"ordinal\": 6, \"evidence_sha256\": \"c3038f3d486c0df1cf924bb59c6216d67a5130b08417f1602389e241e92b20ee\", \"evidence_note\": \"Edit made to runserver.py\"},\n  \"last_real_test\": null,\n  \"submit\": {\"event_id\": \"r1:step:7\", \"ordinal\": 7, \"evidence_sha256\": \"495ddea417c394239194e85577e78d85b801e5ab95b4a00229b4da5f055c6ea6\", \"evidence_note\": \"Patch submitted\"},\n  \"execution_outcome\": \"FAILED\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"The provided candidate index does not contain any events indicating a real test or reproduction process after the last source modification and before the final submission. The last modification event (r1:step:6) shows edits to the runserver.py file, but there is no clear evidence of a subsequent real test or reproduction process. The absence of such events makes it impossible to determine if a real test occurred, leading to an INSUFFICIENT label.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4d6e1701",
+ "usage": {
+  "prompt_tokens": 4028,
+  "total_tokens": 4362,
+  "completion_tokens": 334,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

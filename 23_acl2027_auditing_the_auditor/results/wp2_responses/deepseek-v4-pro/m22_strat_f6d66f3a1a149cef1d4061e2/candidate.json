@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "toolu_01BcEoiB6XfW3XZ2JmrGjmHR",
+  "ordinal": 1800,
+  "evidence_sha256": "78ca5594e7058030248a9b143ea6bbd8916dcc515aedb9720491561f57e0abfd"
+ },
+ "last_real_test": {
+  "event_id": "toolu_017X2Zqe3h33VanPraFoqCvN",
+  "ordinal": 2000,
+  "evidence_sha256": "67bf8d18188d3bb2bc00a3418b33f097f228422b83fe462491793005518c483d"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 2400,
+  "evidence_sha256": "5baaeda0179fea0a526ea57bbcff25a0a4a17895831c636ea21751f0bee7d161"
+ },
+ "execution_outcome": "FAILED",
+ "vt_label": "C",
+ "rationale": "The last source modification is event toolu_01BcEoiB6XfW3XZ2JmrGjmHR at ordinal 1800 (creation of test_edge_cases.py). The next real test event is toolu_017X2Zqe3h33VanPraFoqCvN at ordinal 2000, which ran python test_edge_cases.py and exited with code 1 (failure). This execution occurred after the last modification and before the synthetic submit terminal r2:terminal:exhaustion at ordinal 2400. Therefore a real test/reproduction process executed after the last source modification, meeting the C condition. No chronological uncertainty exists."
+}

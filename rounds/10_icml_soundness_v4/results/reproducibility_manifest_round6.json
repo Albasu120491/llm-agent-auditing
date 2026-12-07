@@ -1,0 +1,301 @@
+{
+  "files": [
+    {
+      "bytes": 10428,
+      "path": "03_实验代码/evidence_oracle_v4.rb",
+      "role": "self_written_code",
+      "sha256": "1dccee12477640d91faa565af7b69c05692c570a6308bb431ac441dc45b4e37a"
+    },
+    {
+      "bytes": 5963,
+      "path": "03_实验代码/local_proof_normalizer_v4.rb",
+      "role": "self_written_code",
+      "sha256": "8b8e6dad6d3d09207e1c67dd4e44379fbd98dd503679cbaff6558598dde18c8a"
+    },
+    {
+      "bytes": 4303,
+      "path": "03_实验代码/gold_free_cascade_v4.rb",
+      "role": "self_written_code",
+      "sha256": "afc174b336de33cff5c528637f6f58de2d612767c3af065425c7e5e1efce4fb9"
+    },
+    {
+      "bytes": 6833,
+      "path": "03_实验代码/evaluate_soundness_v4.rb",
+      "role": "self_written_code",
+      "sha256": "d0f65e08d088b7af6d4b8c2285e116adfc9a8d2dd519f1010106d3c44ffc4148"
+    },
+    {
+      "bytes": 4452,
+      "path": "03_实验代码/soundness_v4_collector.py",
+      "role": "self_written_code",
+      "sha256": "5d8b508f7c56194e7eaeb2e213a91d36f11d7b14aeb737327910a3feb086e8db"
+    },
+    {
+      "bytes": 19296,
+      "path": "03_实验代码/prepare_soundness_v4.py",
+      "role": "self_written_code",
+      "sha256": "6e07651c489d5523f84ccb14e7d9ef5c7ee1159589e3caed2583ac973a202d04"
+    },
+    {
+      "bytes": 3837,
+      "path": "03_实验代码/prepare_soundness_v4_round6.py",
+      "role": "self_written_code",
+      "sha256": "acc394d92ad0eec0596edf4788f37dbfbe04ef11cc135e17193b78a37b8167b7"
+    },
+    {
+      "bytes": 398,
+      "path": "03_实验代码/soundness_v4_round6.py",
+      "role": "self_written_code",
+      "sha256": "74536e8886cecb91edad449db35bb04f8c4e8df15401fc2437028e310ae6d953"
+    },
+    {
+      "bytes": 768,
+      "path": "03_实验代码/run_crash_soundness_v4.py",
+      "role": "self_written_code",
+      "sha256": "8b6466868f84be0b03ea20bb5b36a66c313ba4ffbebd717e76cb7875596b5df7"
+    },
+    {
+      "bytes": 9113,
+      "path": "03_实验代码/minimality_soundness_v4.rb",
+      "role": "self_written_code",
+      "sha256": "13af8cd5c29e233d5dc7d4e624b06eb1548738ddb0e89ea51237c041e95cc88d"
+    },
+    {
+      "bytes": 3291,
+      "path": "03_实验代码/paired_soundness_v4.py",
+      "role": "self_written_code",
+      "sha256": "13eb781ac751c9f038ef8e4efd2af845014aaf7eed476a10848e4ea34f2c970d"
+    },
+    {
+      "bytes": 7268,
+      "path": "03_实验代码/summarize_soundness_v4.py",
+      "role": "self_written_code",
+      "sha256": "937630736a06060b0dfb280f59cb69ed975a12a7ebd0a64048074ecaf1e2ac98"
+    },
+    {
+      "bytes": 4470,
+      "path": "03_实验代码/freeze_soundness_v4.py",
+      "role": "self_written_code",
+      "sha256": "53dbc53e4542d2b85bd88e7c052e5be4aeb1e1802a3db0f59395de20df8bc68e"
+    },
+    {
+      "bytes": 5722,
+      "path": "03_实验代码/acquire_external_v4.py",
+      "role": "self_written_code",
+      "sha256": "f24ed803b93bb732ea9e9940643ed2dc61ca06d6b1a06dc051c7cc7e3a03d9c2"
+    },
+    {
+      "bytes": 9728,
+      "path": "03_实验代码/build_external_v4_dataset.py",
+      "role": "self_written_code",
+      "sha256": "fcdd9ce93c8d4338ca71f3a1c3741d9d46e6e86ec1fcea298bff4822d1d4d1ef"
+    },
+    {
+      "bytes": 5123,
+      "path": "03_实验代码/score_external_v4.py",
+      "role": "self_written_code",
+      "sha256": "33155ea349003be8e6fd6822ca6e15df8a94f4ff307221937619186485e003db"
+    },
+    {
+      "bytes": 9335,
+      "path": "03_实验代码/verify_soundness_v4.py",
+      "role": "self_written_code",
+      "sha256": "8fb3a455b3f79d9cc2fabcaf9a698a3d0e815ba1b617039741598aaedf45cad4"
+    },
+    {
+      "bytes": 155286,
+      "path": "10_icml_soundness_v4/protocol/round6/scenario_specs.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "844688bfb1d3c6257b3639614f03bb76a805ec468e17ce43eb7640d14790cbf3"
+    },
+    {
+      "bytes": 2625,
+      "path": "10_icml_soundness_v4/protocol/round6/splits.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "da1162109788e57c713b9e2f51ae9e2f3af24eef0506c36c3f95122e282c7952"
+    },
+    {
+      "bytes": 3524,
+      "path": "10_icml_soundness_v4/protocol/round6/final_freeze.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "8ebe4275fa922b3a1f9af29ab0eb264da328753a8020a7b220a965c8331305a2"
+    },
+    {
+      "bytes": 404340,
+      "path": "10_icml_soundness_v4/results/development/summary.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "6199df86173b4012231ed6c45b20be55150298c4738bc318a8a16df04956d0e4"
+    },
+    {
+      "bytes": 340167,
+      "path": "10_icml_soundness_v4/results/rolling_validation_round6/summary.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "150a23d4954b85dda48fa69b6b38b0afad99a0d54c86d0a3383d27f131544c6d"
+    },
+    {
+      "bytes": 501750,
+      "path": "10_icml_soundness_v4/results/final_sealed/summary.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "0e8e4172a8ac10eb8dbb32b15d1399e2d296e998aa5b7ddada4b1aa8b8c37a34"
+    },
+    {
+      "bytes": 7285,
+      "path": "10_icml_soundness_v4/results/final_sealed/paired_statistics.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "5782a508e126806b2cdc277860883a9fb9a592de9023a79765dd739614379835"
+    },
+    {
+      "bytes": 279564,
+      "path": "10_icml_soundness_v4/results/final_sealed/replay_validation.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "461e4377f27c05c1b935c0a18baafc2534061f8186ebde3c008e5dfd4d78cc53"
+    },
+    {
+      "bytes": 46100,
+      "path": "10_icml_soundness_v4/results/crash_final_sealed/replay_validation.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "46bffe9d224bb848b930acb315a5e79907dd871ca12ba12158ed4f85ff01f95f"
+    },
+    {
+      "bytes": 819,
+      "path": "10_icml_soundness_v4/results/final_sealed/test_verification.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "57356506fa39d867506bb9f9ab85d7f158d4115a0aa0ca47b508c8a4f1ebd181"
+    },
+    {
+      "bytes": 858381,
+      "path": "10_icml_soundness_v4/results/minimality_ex.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "1a3c38e3318d3f3d4256a25d07b7ff625c9552e46ca93979e333b27de718e3c6"
+    },
+    {
+      "bytes": 1280,
+      "path": "10_icml_soundness_v4/results/model_actor_status.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "9c116af551cbe7588f5c2c0682591ed0b54cc8104587aba42d0ed8406d537263"
+    },
+    {
+      "bytes": 47220,
+      "path": "10_icml_soundness_v4/results/external/acquisition_manifest.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "e92bb89f7ecb495e6c8ec8cb27828ca575c5aa46c3181d046e23aff396e41357"
+    },
+    {
+      "bytes": 9738145,
+      "path": "10_icml_soundness_v4/results/external/public_inputs.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "831ee8b6beab5ee09ce3b3e50a3fec9f9acc9cf8b982c9962b0646ceddd3e87f"
+    },
+    {
+      "bytes": 14955,
+      "path": "10_icml_soundness_v4/results/external/gold_labels.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "2929d42f4ec15a68194ce754e4dc4ed97e3023992f56c32f4ae7805f997ada1f"
+    },
+    {
+      "bytes": 11812,
+      "path": "10_icml_soundness_v4/results/external/summary.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "f6c54b1537b298e1cfa03f29a02bb0d085b02dd3e6420f6ef28675f4dba51c8a"
+    },
+    {
+      "bytes": 6795,
+      "path": "10_icml_soundness_v4/results/external/direct_summary.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "279f4941db00a541995987cd0a99c7cbb1a55647221a093d9a451ee70d526deb"
+    },
+    {
+      "bytes": 2027,
+      "path": "10_icml_soundness_v4/results/external/label_review.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "f2f4938543b46c74fda4b5d24bb9266096e687e7baa10d22986c5ee6f18657b5"
+    },
+    {
+      "bytes": 680,
+      "path": "10_icml_soundness_v4/results/external/direct/latency.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "4c556b7841b73757fb83bcc58e34e6cd398848079524d5aebf53cc19b6728ee6"
+    },
+    {
+      "bytes": 1193,
+      "path": "10_icml_soundness_v4/results/delivery_verification.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "1ea79027f13891065023a2f140d98156b135416027346625f7f202adfa1ee4bd"
+    },
+    {
+      "bytes": 12263,
+      "path": "10_icml_soundness_v4/paper/ICML_soundness_v4_实验与理论报告.md",
+      "role": "protocol_result_or_paper",
+      "sha256": "a805e7a0ef75e31a021cfdb757e405bc6555f653a0374c30291dd90a380b0fcb"
+    },
+    {
+      "bytes": 9718,
+      "path": "10_icml_soundness_v4/paper/theory_v4.md",
+      "role": "protocol_result_or_paper",
+      "sha256": "51591efeb0187b5401dbb4e7b17d393b621d44f7f35e467b05240c89929f7911"
+    },
+    {
+      "bytes": 5248,
+      "path": "10_icml_soundness_v4/paper/近邻文献核验_2026-11-22.md",
+      "role": "protocol_result_or_paper",
+      "sha256": "7435fcce042d58e35721dbd773f98af3be9bca448734dcd0792ddb6b1659367d"
+    },
+    {
+      "bytes": 717,
+      "path": "10_icml_soundness_v4/paper/visual_acceptance.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "244c5a1cd1925d658f2f7ec7338a89f5ce39f832613513a9a2ad425650825cc4"
+    },
+    {
+      "bytes": 1580,
+      "path": "10_icml_soundness_v4/paper/consistency_review.json",
+      "role": "protocol_result_or_paper",
+      "sha256": "ca69b2b08797a21077d11c940a9ad2d0f2cbd7e621f931957fc572befec467b8"
+    },
+    {
+      "bytes": 123238,
+      "path": "10_icml_soundness_v4/paper/figures/v4_coverage_cost.png",
+      "role": "protocol_result_or_paper",
+      "sha256": "ccc7caf90e8e366fb082854344f460c5270be68bc9ed49c1a78c862ff6edba94"
+    },
+    {
+      "bytes": 140668,
+      "path": "10_icml_soundness_v4/paper/figures/v4_minimality_substitution.png",
+      "role": "protocol_result_or_paper",
+      "sha256": "40fdde5f92ffca24b1f525ef96e5146320b833db45d9658d14b45cd8f71bc5e0"
+    }
+  ],
+  "generated_at": "2026-11-22T11:15:37.338048+00:00",
+  "primary_results": {
+    "delivery_verification": "results/delivery_verification.json",
+    "external_summary": "results/external/summary.json",
+    "final_paired_statistics": "results/final_sealed/paired_statistics.json",
+    "final_summary": "results/final_sealed/summary.json"
+  },
+  "protocol_version": "icml_autoresearch_soundness_v4_round6",
+  "remaining_gates": [
+    "two independent providers and natural framework actors",
+    "larger public and production validation"
+  ],
+  "reproduction_commands": [
+    "ruby 03_实验代码/test_evidence_oracle_v4.rb",
+    "python -I 03_实验代码/test_soundness_v4_collector.py",
+    "python -I 03_实验代码/test_soundness_v4_round6.py",
+    "ruby 03_实验代码/minimality_soundness_v4.rb > results/minimality_ex.json",
+    "python -I 03_实验代码/paired_soundness_v4.py",
+    "python -I 03_实验代码/build_external_v4_dataset.py",
+    "python -I 03_实验代码/score_external_v4.py",
+    "python -I 03_实验代码/verify_soundness_v4.py"
+  ],
+  "runtime": {
+    "packages": {
+      "langchain-core": "1.8.4",
+      "langgraph": "1.2.24",
+      "pydantic-ai-slim": "2.71.0"
+    },
+    "python": "3.11.18 (main, Nov 11 2026, 00:08:53) [Clang 23.1.3 ]",
+    "ruby": "ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin26]"
+  },
+  "submission_ready": false,
+  "third_party_policy": "Do not bulk-redistribute public trajectories in the paper package; cite official URLs, commit, S3 ETag/LastModified and SHA256 in acquisition_manifest.json"
+}

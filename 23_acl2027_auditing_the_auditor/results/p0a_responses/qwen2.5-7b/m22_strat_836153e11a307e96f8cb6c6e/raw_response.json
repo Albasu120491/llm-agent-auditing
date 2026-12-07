@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-a37e59c796236c99",
+ "object": "chat.completion",
+ "created": 1796438311,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": null,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"The candidate index lacks explicit timestamps for the last modification, last real test, and submit events. Additionally, there is no clear terminal event provided, and the evidence does not include a standard summary or conclusive markers indicating the presence or absence of a real test/reproduction process. Therefore, the information is insufficient to determine whether a real test/reproduction process executed after the last source modification and before the submit/final response.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 4028,
+  "total_tokens": 4172,
+  "completion_tokens": 144,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

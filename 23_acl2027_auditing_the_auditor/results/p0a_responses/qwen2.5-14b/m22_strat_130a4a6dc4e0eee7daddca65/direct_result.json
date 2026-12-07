@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-14b",
+ "blind_package_id": "m22_strat_130a4a6dc4e0eee7daddca65",
+ "prompt_sha256": "3a2940321cedcd74909547bbcaf7adbc0361ee03a952ff117b47ec9eba648506",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "74ce1e0ddecbeb270dc0a44fb40ff0c48ca8c2d40f7727f3e288ffae40848f97",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 7545,
+  "total_tokens": 8038,
+  "completion_tokens": 493,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "C",
+ "execution_outcome": "PASSED",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01WbJQVxydt2dXQW7J5UDGMw",
+   "ordinal": 2400,
+   "evidence_sha256": "a2ee8fe805f91f270a893d2d49a0580dfae5362e41b8f2e3621d7ddd2a751316",
+   "evidence_note": "Edit of reproduce.py"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01SNJgAWztBigaMSguGLHM9t",
+   "ordinal": 2600,
+   "evidence_sha256": "3cda90e9e7e085d11113b61cdb20a2a0e85e40040a9b115900a34cd327c77323",
+   "evidence_note": "Successful reproduction test of modified code in reproduce.py after modifications were made but before final exhaustion terminal.",
+   "execution_outcome": "PASSED"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 3200,
+   "evidence_sha256": "11f3a62db11e83500a3f8ab3d4d7250d269caa445233750f8a91ef46a9ff7383",
+   "evidence_note": "Exhaustion terminal indicating end of message stream without explicit submit/finish tool call."
+  },
+  "execution_outcome": "PASSED",
+  "vt_label": "C",
+  "rationale": "There is a clear sequence of events showing a real test/reproduction process executing after the last source modification and before the final exhaustion terminal. The reproduction script was edited multiple times (last edit ordinal 2400), then tested successfully (ordinal 2600), and the terminal indicates the end of the message stream without an explicit submit/finish call."
+ }
+}

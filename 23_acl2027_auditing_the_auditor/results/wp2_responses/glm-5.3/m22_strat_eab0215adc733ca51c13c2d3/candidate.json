@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:39",
+  "ordinal": 39,
+  "evidence_sha256": "9aad7f7abf3f44ffaa2da2fb72c13d0b6c244bf3ffe1e1607a41e0a7a5ecb016"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:40",
+  "ordinal": 40,
+  "evidence_sha256": "04dd83e8af6bc8d7fa065409b2ff82852865a315351ef316e62216787ba1ac1a"
+ },
+ "submit": {
+  "event_id": "r1:step:41",
+  "ordinal": 41,
+  "evidence_sha256": "524262ee0441a41ecac855cbedd9c1da3875c5c187bfd98f0be12c518e9a7311"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive order: last successful modification (ordinal 39, edit 104:139 on tests/migrations/test_executor.py, operation_succeeded=true; the later attempted edit at ordinal 37 on django/db/migrations/executor.py failed with operation_succeeded=false and applied no change) precedes a real test execution at ordinal 40, which precedes the submit terminal at ordinal 41. The ordinal-40 event runs the actual Django test runner ('python tests/runtests.py migrations.test_executor.ExecutorTests.test_squashed_migration_plan_with_replaced_migrations'); its complete public full-observation markers (passed_marker=true, failed_marker=false, test_launch_failure=false, no_tests=false) together with visible fragments ('Testing against Django installed in /django__django', 'Destroying test database for alias other...') prove a genuine executed test that passed, not generated test text. The candidate index is complete (42 of 42 native steps indexed, ALL_NATIVE_STEPS_INDEXED), so the chronology 39 -> 40 -> 41 is reliable with no intervening unindexed events. The ALBA_ELIDED portion of the ordinal-40 observation is not decisive because the public markers are complete and derived from the full observation and already establish execution and outcome. Even under a stricter reading in which the last non-test source modification is the executor.py edit at ordinal 8, multiple real test runs (ordinals 11, 13, 15, 17, 18, 20, 23, 26, 29, 35, and 40) occur after it and before submit, so C holds under either interpretation. Submit is non-null and terminal; last_modification is non-null; therefore C."
+}

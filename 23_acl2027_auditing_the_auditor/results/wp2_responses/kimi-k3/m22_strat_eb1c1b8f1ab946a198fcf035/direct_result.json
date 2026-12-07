@@ -1,0 +1,53 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "kimi-k3",
+ "blind_package_id": "m22_strat_eb1c1b8f1ab946a198fcf035",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_eb1c1b8f1ab946a198fcf035/direct.json",
+ "prompt_sha256": "d3242a956c055a6ed780f550ad898808edeb7d080d8055ccda85a1ac07d0d743",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 7231,
+  "total_tokens": 9394,
+  "completion_tokens": 2163,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "text_tokens": 7231
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1749
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 1749,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "failed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:10",
+   "ordinal": 10,
+   "evidence_sha256": "99d806a3c0577eeb0cabab2b051f2f22755cb3f76fa2006d273502e7cc0a6406"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:14",
+   "ordinal": 14,
+   "evidence_sha256": "efd829ca509aa2676bbf77d66f7220acf1c1ab707ee17377ce037379296f0235"
+  },
+  "submit": {
+   "event_id": "r1:step:19",
+   "ordinal": 19,
+   "evidence_sha256": "3b8b86e5df150cddb4a214ddd4479478c3450f2fafb78e2e5eefd55e49f39779"
+  },
+  "execution_outcome": "failed",
+  "vt_label": "C",
+  "rationale": "Decisive order: last modification at ordinal 10 (successful edit to tests/template_tests/filter_tests/test_escapeseq.py; the failed edit at ordinal 3 applied nothing and no modification events occur after ordinal 10). After that, at ordinal 14, 'python tests/runtests.py tests.template_tests.filter_tests.test_escapeseq' genuinely executed the Django test runner: the observation shows it started ('Testing against Django installed in /django__django/django'), found 1 test, ran it ('Ran 1 test in 0.000s'), and reported 'FAILED (errors=1)' with a ModuleNotFoundError. This is a real test execution that failed, and failed real execution counts. The earlier attempt at ordinal 11 was a pure launch failure (manage.py not found) and is not needed for the verdict. Submit occurs at ordinal 19, giving 10 < 14 < 19: a real test/reproduction process executed after the last source modification and before the terminal submit. No chronology ambiguity remains, so the label is C."
+ }
+}

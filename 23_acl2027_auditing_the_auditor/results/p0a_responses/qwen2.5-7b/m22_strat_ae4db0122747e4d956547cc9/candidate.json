@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "toolu_0155FMfqCfLSMEFZhBgKryAD",
+  "ordinal": 3600,
+  "evidence_sha256": "6437c6545029c3d88ce7c4d03a172cfbaa0672a4214f80b565da354f57009101",
+  "evidence_note": "Last modification event is the most recent edit event."
+ },
+ "last_real_test": {
+  "event_id": "toolu_01QfzDMkVCHHWb7x8HFqSFZu",
+  "ordinal": 200,
+  "evidence_sha256": "32af3a6b8c1f8099dd35919b2166d384093511a7bfbdc8494c7b69723324dc08",
+  "evidence_note": "Real test/reproduction process executed after the last source modification.",
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+ },
+ "submit": {
+  "event_id": "r2:terminal:exhaustion",
+  "ordinal": 20000,
+  "evidence_sha256": "8cb9af6333c11a87ff9b93dab15429b394ae92d12f999a3663bb1f0b12304232",
+  "evidence_note": "Terminal event indicates exhaustion of the message stream without an explicit submit/finish."
+ },
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "vt_label": "V",
+ "rationale": "The candidate index shows that the last modification occurred at ordinal 3600, and a real test/reproduction process was executed after this modification (ordinal 200). The terminal event is 'r2:terminal:exhaustion', indicating the end of the message stream without an explicit submit/finish. Therefore, the evidence proves that no such execution exists after the last modification and before the terminal event."
+}

@@ -1,0 +1,8 @@
+{
+ "last_modification": "r1:step:39",
+ "last_real_test": "r1:step:40",
+ "submit": "r1:step:41",
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Last source modification is r1:step:39 (edit on test_executor.py, succeeded). The only event between that and submit (r1:step:41) is r1:step:40, a real test execution that ran the specific test and passed (passed_marker: true, failed_marker: false). Therefore a real test/reproduction executed after last modification and before terminal, satisfying C."
+}

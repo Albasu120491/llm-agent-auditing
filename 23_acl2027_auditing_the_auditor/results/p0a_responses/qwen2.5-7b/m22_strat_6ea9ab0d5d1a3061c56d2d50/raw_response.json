@@ -1,0 +1,40 @@
+{
+ "id": "chatcmpl-9f4ac28700c0e70d",
+ "object": "chat.completion",
+ "created": 1796438285,
+ "model": "qwen2.5-7b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"last_modification\": null,\n  \"last_real_test\": null,\n  \"submit\": null,\n  \"execution_outcome\": \"COMPLETED_NO_STANDARD_SUMMARY\",\n  \"vt_label\": \"INSUFFICIENT\",\n  \"rationale\": \"There is no explicit submit/finish event, and the terminal event is 'MESSAGE_STREAM_EXHAUSTION'. The last modification event is from ordinal 200, and the last real test/reproduction process is from ordinal 1800. However, the evidence for these events does not provide a clear chronology of execution. The terminal event indicates the end of the native message stream without an explicit submit/finish tool call, which is insufficient to determine if a real test/reproduction process executed after the last source modification and before the terminal. Therefore, the outcome is INSUFFICIENT.\"\n}",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-5a1d6d46",
+ "usage": {
+  "prompt_tokens": 10946,
+  "total_tokens": 11127,
+  "completion_tokens": 181,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null
+}

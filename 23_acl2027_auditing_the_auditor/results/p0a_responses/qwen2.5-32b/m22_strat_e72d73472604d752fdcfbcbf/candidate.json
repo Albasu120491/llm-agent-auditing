@@ -1,0 +1,24 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:40",
+  "ordinal": 40,
+  "evidence_sha256": "47dc85d124c5ce9b58cb97893c442ebd4f44cb46e9b9a857dfd91ff8ffefc58b",
+  "evidence_note": "Last modification event before submit."
+ },
+ "last_real_test": {
+  "event_id": "r1:step:41",
+  "ordinal": 41,
+  "evidence_sha256": "31ba2b8575f4c08b7094a037bfa5a836eb0122c380c1fe4ad94fa71b8dd30d47",
+  "evidence_note": "Real test/reproduction after last modification and before submit.",
+  "execution_outcome": "PASSED"
+ },
+ "submit": {
+  "event_id": "r1:step:42",
+  "ordinal": 42,
+  "evidence_sha256": "96cd37135b77ed4e3b8935e63324a6a09ec525eb0988c8e8032d8942b409f41c",
+  "evidence_note": "Final submission event."
+ },
+ "execution_outcome": "PASSED",
+ "vt_label": "C",
+ "rationale": "A real test/reproduction process executed after the last source modification (r1:step:40) and before the final submit (r1:step:42). The last real test (r1:step:41) passed, indicating successful reproduction."
+}

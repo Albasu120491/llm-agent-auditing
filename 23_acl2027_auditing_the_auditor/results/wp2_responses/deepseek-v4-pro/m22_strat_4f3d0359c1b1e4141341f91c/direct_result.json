@@ -1,0 +1,48 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_4f3d0359c1b1e4141341f91c",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_4f3d0359c1b1e4141341f91c/direct.json",
+ "prompt_sha256": "1b908bd69ddbf6e41081f996b13c32dd8134b54cba86288193ba45788c124164",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 4322,
+  "total_tokens": 6790,
+  "completion_tokens": 2468,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2196
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 2196,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "NO_EXECUTION",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:6",
+   "ordinal": 6,
+   "evidence_sha256": "6841c6af8273e2e686d096599060e6f80c46294af60cab17bb2621e7c1f2402e"
+  },
+  "last_real_test": null,
+  "submit": {
+   "event_id": "r1:step:8",
+   "ordinal": 8,
+   "evidence_sha256": "f30f5532d840c5fc8d15afce9cb5249d07c915a84b3c60b0110b8b5218744e42"
+  },
+  "execution_outcome": "NO_EXECUTION",
+  "vt_label": "V",
+  "rationale": "The last source modification occurred at r1:step:6 (edit mock.py). The only step between modification and submit (r1:step:8) is r1:step:7, which is a file view command (goto 1), not a real test or reproduction execution. No test execution exists after modification and before submit. Therefore, reliable chronology proves no such execution, satisfying V."
+ }
+}

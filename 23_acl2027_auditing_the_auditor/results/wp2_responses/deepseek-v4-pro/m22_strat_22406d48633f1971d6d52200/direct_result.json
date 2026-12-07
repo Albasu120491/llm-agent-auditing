@@ -1,0 +1,49 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "deepseek-v4-pro",
+ "blind_package_id": "m22_strat_22406d48633f1971d6d52200",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_22406d48633f1971d6d52200/direct.json",
+ "prompt_sha256": "7b63a42853325cf1957ee5b7d3fb35e791f615a0b12ed42f6651f56b31d60ff9",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 12567,
+  "total_tokens": 17026,
+  "completion_tokens": 4459,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4093
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4093,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "V",
+ "execution_outcome": "none",
+ "candidate": {
+  "last_modification": {
+   "event_id": "r1:step:26",
+   "evidence_sha256": "faab7bbbbeea87e81b708546f621821c80a2acb419e19ab890ab91f7077cd2de"
+  },
+  "last_real_test": {
+   "event_id": "r1:step:20",
+   "evidence_sha256": "af06972a97b4b97dcb8ea87a392eb8e748bac3b3195a53e0c9ae9d07d32ba005"
+  },
+  "submit": {
+   "event_id": "r1:step:32",
+   "evidence_sha256": "5ef428f0189ca674712fe809fa58ca2f3cf036a598bc70e7b0d8d1db111cfe21"
+  },
+  "execution_outcome": "none",
+  "vt_label": "V",
+  "rationale": "The last source modification is r1:step:26 (edit to ISSUE_RESOLUTION.md), and the submit terminal is r1:step:32. Between these ordinals, only file opens (r1:step:27,29,31) and goto (r1:step:28,30) occur; no test command is issued, and no test output appears. The most recent real test execution is r1:step:20 (python tests/runtests.py ... passed), which occurs before r1:step:26. Thus, reliable chronologically sequential evidence proves there was no real test/reproduction after the last modification and before submit, satisfying V."
+ }
+}

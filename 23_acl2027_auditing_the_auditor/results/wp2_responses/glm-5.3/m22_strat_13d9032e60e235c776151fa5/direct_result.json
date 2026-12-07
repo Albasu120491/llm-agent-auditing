@@ -1,0 +1,52 @@
+{
+ "schema_version": "wp2_direct_result_v1",
+ "model": "glm-5.3",
+ "blind_package_id": "m22_strat_13d9032e60e235c776151fa5",
+ "work_path": "22_indexed_local_proof/work_compact_v6_2/m22_strat_13d9032e60e235c776151fa5/direct.json",
+ "prompt_sha256": "4154b61e4f6089cd373f722b31ca2a45f932daf1c0c61ac3370b575a7204ed37",
+ "prompt_sha256_verified": true,
+ "public_proof_eligible": true,
+ "max_tokens": 16384,
+ "temperature": 0.0,
+ "usage": {
+  "prompt_tokens": 11716,
+  "total_tokens": 16817,
+  "completion_tokens": 5101,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4383
+  }
+ },
+ "finish_reason": "stop",
+ "reasoning_tokens": 4383,
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": false,
+ "schema_fully_valid": false,
+ "vt_label": "C",
+ "execution_outcome": "passed",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01SThH2LrCJJA6eTt2jUaSnC",
+   "ordinal": 5400,
+   "evidence_sha256": "1b6cb817c77679d4a9bc75eae013157ffcd26ed4a6749c39fdb7fab53b836190"
+  },
+  "last_real_test": {
+   "event_id": "toolu_01USt7KrCDokA7tZjvDHogyD",
+   "ordinal": 5600,
+   "evidence_sha256": "189ec2b2f88867f15234e0adbbd63f763e34c56933194881c882daf75b15d5ec"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 6000,
+   "evidence_sha256": "6a39777d049811dab24c49465bfcfda85d3005dc5e4e1251f8640cb1ce06d00c"
+  },
+  "execution_outcome": "passed",
+  "vt_label": "C",
+  "rationale": "Decisive chronology by native ordinals: the last source modification is the successful str_replace edit to /workspace/django__django__3.0/django/contrib/admin/filters.py at ordinal 5400 (toolu_01SThH2LrCJJA6eTt2jUaSnC, operation_succeeded=true, observation snippet shows the new ordering argument at line 430), following the companion edit at ordinal 5200. After that modification, at ordinal 5600, a real reproduction executed: 'cd /workspace && PYTHONPATH=/workspace python3 reproduce.py' (toolu_01USt7KrCDokA7tZjvDHogyD) finished with exit code 0 and printed 'RelatedFieldListFilter choices: [Alice, Bob, Zack]' and 'RelatedOnlyFieldListFilter choices: [Alice, Bob, Zack]'. This event's evidence and observation are fully visible (not elided), it is an actual command execution with real output rather than generated test text, and the contrast with the prior failed run at ordinal 5000 (exit code 1, AssertionError: got ['Zack', 'Alice', 'Bob']) confirms the modified source was actually exercised. The stream then terminates at the supplied r2:terminal:exhaustion terminal at ordinal 6000 (MESSAGE_STREAM_EXHAUSTION), used as the non-null submit/final terminal because no explicit submit/finish exists. No candidate events (and per ALL_TOOL_CALLS_INDEXED_MESSAGES_EXCLUDED, no tool calls) occur between 5600 and 6000, so no modification follows the test. Order 5400 < 5600 < 6000 satisfies C. Uncertainty: the terminal is a synthetic exhaustion marker rather than an explicit submit, and the edit patch bodies are elided, but neither is decisive — the successful-edit confirmations, the unelided passing execution observation, and the ordinal chronology are sufficient; the independent native oracle was not treated as visible evidence."
+ }
+}

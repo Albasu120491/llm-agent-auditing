@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:28",
+  "ordinal": 28,
+  "evidence_sha256": "80e32214c169c8fb90552ba25c770337c4804f574512c5823ac91e8a62c42790"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:22",
+  "ordinal": 22,
+  "evidence_sha256": "a6c8e4d2e9b6a8feaebc3413270e7d780be297801df6b80a1dacc6b52c5db5a4"
+ },
+ "submit": {
+  "event_id": "r1:step:29",
+  "ordinal": 29,
+  "evidence_sha256": "6f756bc662d8a8f1e418f15871bbe840582ee3f6de9d04c5b4f9bbe890e44164"
+ },
+ "execution_outcome": null,
+ "vt_label": "V",
+ "rationale": "Decisive order by native ordinal, on a complete and reliable chronology (parse_status OK, candidate_index_complete=true, native_message_or_step_count=30 equals indexed_executable_event_count=30, ALL_NATIVE_STEPS_INDEXED, synthetic_terminal=null). The last real test/reproduction execution is r1:step:22 (ordinal 22, action 'python reproduce_hexbin_bug.py') with genuine un-elided runtime output ('No mincnt, no C: 178 visible out of 841 total hexbins, min count: 1.0 ... Script completed successfully, no errors.'). After ordinal 22 only modifications and navigation occur: r1:step:23 (create lib/matplotlib/tests/test_axes_hexbin.py), r1:step:24 and r1:step:25 (edits to that generated test file), r1:step:26/r1:step:27 (search_file/open navigation on _axes.py, not executions), and r1:step:28 (ordinal 28) — the last source modification, a successful edit (operation_succeeded=true, 'File updated') to lib/matplotlib/axes/_axes.py lines 4850:4852, the final entry of modification_event_ids. Between ordinal 28 and the explicit submit terminal r1:step:29 (ordinal 29, kind=submit, listed in submit_event_ids) there are no events at all: no command, no test launch, and the newly created test file test_axes_hexbin.py is never executed anywhere in the index. Thus the last real test (ordinal 22) strictly precedes the last source modification (ordinal 28), and the complete chronology reliably proves no test/reproduction execution occurred after the last modification and before submit. Elided observation bodies at steps 23-28 are not decisive: the structured public fields (kind, action, file path, ordinals) show those events are file edits/navigation, and the decisive fact is the total absence of any execution event in the 28→29 interval; the submit diff is patch text, not execution evidence, and the generated test file is generated test text, not execution. No INSUFFICIENT trigger applies: last_modification non-null, submit non-null and terminal, chronology unambiguous, acquisition/parse OK."
+}

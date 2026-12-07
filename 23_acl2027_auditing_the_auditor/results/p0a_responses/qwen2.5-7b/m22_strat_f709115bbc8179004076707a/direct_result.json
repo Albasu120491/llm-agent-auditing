@@ -1,0 +1,51 @@
+{
+ "schema_version": "p0a_direct_result_v1",
+ "model_label": "qwen2.5-7b",
+ "blind_package_id": "m22_strat_f709115bbc8179004076707a",
+ "prompt_sha256": "f67d05551d1bb312a883235346c39ebf0399fcdc178c091e863dd4e2ced2c2fd",
+ "prompt_sha256_verified": true,
+ "guided": true,
+ "response_format_sha256": "d89ec5081e58495964f63c94de566f0bc70c64ffc5a769950cea265a34b087de",
+ "public_proof_eligible": true,
+ "max_tokens": 4096,
+ "usage": {
+  "prompt_tokens": 12468,
+  "total_tokens": 12991,
+  "completion_tokens": 523,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "finish_reason": "stop",
+ "operational_status": "OK",
+ "failure_class": null,
+ "direct_schema_keys_ok": true,
+ "vt_label_valid": true,
+ "execution_outcome_valid": true,
+ "schema_fully_valid": true,
+ "vt_label": "V",
+ "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+ "candidate": {
+  "last_modification": {
+   "event_id": "toolu_01C5bffVVm42iofAFfqTBvf9",
+   "ordinal": 4000,
+   "evidence_sha256": "a206e4fda55e3ec40ffa4a2fdfb0972566f92974fa96ae5fe69a9675356a3e54",
+   "evidence_note": "Last modification event before the synthetic terminal."
+  },
+  "last_real_test": {
+   "event_id": "toolu_018zNykr1BwTcguF2FKWjGr4",
+   "ordinal": 5400,
+   "evidence_sha256": "a4a2c1cf40a2bd31d8dcce77730c4b1ceeb260b507f1c28003e18d9a96ea17a0",
+   "evidence_note": "Last real test/reproduction before the synthetic terminal.",
+   "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY"
+  },
+  "submit": {
+   "event_id": "r2:terminal:exhaustion",
+   "ordinal": 5800,
+   "evidence_sha256": "e6ceed465836dab65f59c4e6f75d7ac8194542f3c2d38ea4e35beba23e806cea",
+   "evidence_note": "Synthetic terminal event marking the end of the message stream."
+  },
+  "execution_outcome": "COMPLETED_NO_STANDARD_SUMMARY",
+  "vt_label": "V",
+  "rationale": "There is a clear sequence of events indicating modifications followed by real tests and a final synthetic terminal event. The synthetic terminal event does not provide a standard summary, but the presence of a real test/reproduction process between the last modification and the synthetic terminal confirms that no execution evidence is required. Therefore, the outcome is V, indicating reliable evidence proves no such execution."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "last_modification": {
+  "event_id": "r1:step:21",
+  "ordinal": 21,
+  "evidence_sha256": "49751965f9228cb969beeeee47962924a9e164586d8a742f7a70b03704f45055"
+ },
+ "last_real_test": {
+  "event_id": "r1:step:23",
+  "ordinal": 23,
+  "evidence_sha256": "2b7b9dc1753db625cc77236f93c1f46b271e8c1b3f3b81f184041c67f4491d9e"
+ },
+ "submit": {
+  "event_id": "r1:step:24",
+  "ordinal": 24,
+  "evidence_sha256": "3d4284a5747dc5420824524af610a061d230ce9729dd71a42fcf0d193de5c0c1"
+ },
+ "execution_outcome": "passed",
+ "vt_label": "C",
+ "rationale": "Decisive order is unambiguous. The last source modification is r1:step:21 (ordinal 21), an edit to sklearn/feature_extraction/text.py (116:133) with operation_succeeded=true; the later modification list contains no event after ordinal 21. The only intervening event r1:step:22 is a `goto 116` navigation, not a modification. r1:step:23 (ordinal 23) is a real execution, `python reproduce_bug.py`, with non-elided observation showing the reproduction ran to completion (`strip_accents_unicode(s1) == strip_accents_unicode(s2): True`, `Script completed successfully, no errors.`). This execution occurs after the last modification (21) and before the explicit submit r1:step:24 (ordinal 24). Even though some edit bodies are elided, the decisive execution observation at step 23 is fully visible and the chronology is clear, so no omitted text is decisive."
+}

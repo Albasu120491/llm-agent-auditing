@@ -1,0 +1,12 @@
+{
+ "schema_version": "wp1_rederive_finding_v1",
+ "date": "2026-12-01",
+ "finding": "Raw CanonicalV2.parse_r1/r2 (A') is MORE CONSERVATIVE than the adjudicated fresh48 reference (A): rederived_eq_reference=4/14, rederived_eq_independent=6/14; A' labels mostly INSUFFICIENT.",
+ "cause": "fresh48 reference incorporates round-18 semantic fixes (sphinx-build, runtests.py, django-admin test, two elision markers, no-op build exclusion, agent-created test provenance) implemented in CanonicalV2Validator B_v4 / combine step, NOT in the base canonical_v2_extract.rb. Base extractor classifies many real tests AMBIGUOUS -> INSUFFICIENT.",
+ "implication_for_wp1": "WP1 adjudication MUST use the full semantic machinery (CanonicalV2Validator B_v4 + round-18 rules), not the raw base extractor. Raw A' alone cannot resolve A-vs-B disputes because A' != A by construction.",
+ "scientific_note": "This difference is itself a concrete instance of the paper's theme: audit labels depend on the semantic rules applied (checker soundness / evidence identifiability). The base-vs-adjudicated gap must be documented, not hidden.",
+ "next": "Build WP1 harness on CanonicalV2Validator::Runner (B_v4) + round-18 semantic rules; re-derive with full machinery; adjudicate each disputed role with executable evidence; expert single-annotator for residual.",
+ "model_calls": 0,
+ "blind_to_model_outputs": true,
+ "rederive_comparison_artifact": "wp1_rederive/rederive_comparison.json"
+}
